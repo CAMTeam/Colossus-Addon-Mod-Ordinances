@@ -1,10 +1,10 @@
 City funded promotion incenting Sims to carpool to work.  Can help reduce traffic congestion due to commuting.
-Monthly Cost : 50 § + 0.005 § per person  ||  Air Pollution Effect : 0.98 (- 2%)  ||  Traffic Air Pollution Effect : 0.9 (- 10%)  ||  R§ Travel Strategy : +15 for Mass transit / -15 for cars  ||  R§§ Travel Strategy : + 5 for Mass transit / -15 for cars  ||  R§§§ Travel Strategy : +25 for Mass transit / -25 for cars
+Monthly Cost : 50 § + 0.005 § per person  ||  Air Pollution Effect : 0.98 (- 2%)  ||  Traffic Air Pollution Effect : 0.9 (- 10%)  ||  R§ Travel Strategy : +15 for Mass transit / -15 for cars  ||  R§§ Travel Strategy : +15 for Mass transit / -15 for cars  ||  R§§§ Travel Strategy : +25 for Mass transit / -25 for cars
 Effects :
 Enactment Cost :
-20 §
+800 §
 Retractment Cost :
-10 §
+100 §
 Monthly Cost :
 50 § + 0.005 § per person
 Air Pollution Effect :
@@ -14,6 +14,6 @@ Traffic Air Pollution Effect :
 R§ Travel Strategy :
 +15 for Mass transit / -15 for cars
 R§§ Travel Strategy :
-+ 5 for Mass transit / -15 for cars
++15 for Mass transit / -15 for cars
 R§§§ Travel Strategy :
 +25 for Mass transit / -25 for cars

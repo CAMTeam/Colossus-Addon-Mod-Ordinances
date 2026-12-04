@@ -1,16 +1,16 @@
 City funded program aimed at reducing the smog emissions from automobiles.  Lowers the air pollution in heavily congested cities.
-Monthly Cost : 50 § + 0.004 § per person  ||  Air Pollution Effect : 0.95 (- 5%)  ||  Traffic Air Pollution Effect : 0.8 (-20%)  ||  Health Quotient Boost Effect : 102 (+ 2%)  ||  Mayor Rating : +2
+Monthly Cost : 50 § + 0.004 § per person  ||  Air Pollution Effect : 0.95 (- 5%)  ||  Traffic Air Pollution Effect : 0.9 (-10%)  ||  Health Quotient Boost Effect : 102 (+ 2%)  ||  Mayor Rating : +2
 Effects :
 Enactment Cost :
-20 §
+200 §
 Retractment Cost :
-10 §
+100 §
 Monthly Cost :
 50 § + 0.004 § per person
 Air Pollution Effect :
 0.95 (- 5%)
 Traffic Air Pollution Effect :
-0.8 (-20%)
+0.9 (-10%)
 Health Quotient Boost Effect :
 102 (+ 2%)
 Mayor Rating :

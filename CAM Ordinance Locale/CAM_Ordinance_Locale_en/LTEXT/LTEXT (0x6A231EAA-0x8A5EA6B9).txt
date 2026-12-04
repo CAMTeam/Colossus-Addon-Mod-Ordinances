@@ -1,19 +1,19 @@
 City enforced youth curfew program.  An extreme measure for reducing crime in the city.
-Monthly Cost : 250 § + 0.004 § per person  ||  Flammability Effect : 110 (+ 10%)  ||  School EQ Boost Effect : 90 (- 10%)  ||  Health Quotient Boost Effect : 90 (- 10%)  ||  Crime Effect : 0.30 (- 70%)  ||  Mayor Rating : -25
+Monthly Cost : 250 § + 0.004 § per person  ||  Flammability Effect : 1.1 (+ 10%)  ||  School EQ Boost Effect : 90 (- 10%)  ||  Health Capacity Effect : 90 (- 10%)  ||  Crime Effect : 0.35 (- 65%)  ||  Mayor Rating : -20
 Effects :
 Enactment Cost :
-10 §
+1000 §
 Retractment Cost :
-10 §
+150 §
 Monthly Cost :
 250 § + 0.004 § per person
 Flammability Effect :
-110 (+ 10%)
+1.1 (+ 10%)
 School EQ Boost Effect :
 90 (- 10%)
-Health Quotient Boost Effect :
+Health Capacity Effect :
 90 (- 10%)
 Crime Effect :
-0.3 (- 70%)
+0.35 (- 65%)
 Mayor Rating :
--25
+-20

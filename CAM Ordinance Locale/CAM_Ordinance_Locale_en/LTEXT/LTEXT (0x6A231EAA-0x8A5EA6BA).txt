@@ -1,12 +1,12 @@
 City program to encourage the recycling of old tires.  Reduces pollution and unsightly use of these as childrens' swings or doggie chew toys.
-Monthly Cost : 50 § + 0.001 § per person  ||  Garbage Effect : 0.95 (- 5%)  ||  Water Pollution : 0.95 (- 5%)
+Monthly Cost : 20 § + 0.001 § per person  ||  Garbage Effect : 0.95 (- 5%)  ||  Water Pollution : 0.95 (- 5%)
 Effects :
 Enactment Cost :
-20 §
+250 §
 Retractment Cost :
-10 §
+100 §
 Monthly Cost :
-50 § + 0.001 § per person
+20 § + 0.001 § per person
 Garbage Effect :
 0.95 (- 5%)
 Water Pollution :

@@ -2,9 +2,9 @@ City funded program to bring health services to the needy.  Will improve the hea
 Monthly Cost : 150 § + 0.005 § per 1 § funding of Medical Clinics  ||  Health Quotient Boost Effect : 115 (+ 15%)  ||  Health Quotient Decay Effect : 200 (+100%)  ||  Health Capacity Effect : 115 (+ 15%)  ||  Health Coverage Radius Effect : 115 (+ 15%)
 Effects :
 Enactment Cost :
-10 §
+150 §
 Retractment Cost :
-10 §
+50 §
 Monthly Cost :
 150 § + 0.005 § per 1 § funding of Medical Clinics
 Health Quotient Boost Effect :

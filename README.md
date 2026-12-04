@@ -23,6 +23,7 @@
 - [File format](#file-format)
 - [Building the .dat files](#building-the-dat-files)
 - [Releases](#releases)
+- [Changelog](CHANGELOG.md)
 - [Requirements](#requirements)
 - [Installation](#installation)
 - [Contributing](#contributing)
@@ -34,6 +35,8 @@
 **Colossus Addon Mod – Ordinances** is the essential mod that enhances the original SimCity 4 ordinances and expands them with new ones. It is a dependency for CAM players, but it can also be used by SPAM and pure vanilla players to enhance their gameplay.
 
 The mod changes the Maxis ordinances by introducing new effects and revising the existing ones, giving ordinances a more influential role in the growth of the city. It also adds new ordinances that let you steer development through the ordinances you choose: some promote urban development, others earn you money at the expense of influence.
+
+The player and modder documentation is online at **[camteam.github.io](https://camteam.github.io/docs/feature-guides/ordinances/)**; the readme in the release archive opens it.
 
 This repository stores the content of the mod's `.dat` files as **plain text**, so every change can be reviewed, compared and tracked with Git instead of being hidden inside a binary package. The release archive is built automatically from these sources.
 
@@ -69,9 +72,7 @@ Each `.dat` file is stored as a folder with the same name, with one subfolder pe
 │   └── CAM_Ordinance_Locale_en/           → a_CAM/CAM Ordinance Locale/CAM_Ordinance_Locale_en.dat
 │       └── LTEXT/
 ├── package/                               → copied unchanged into the release archive
-│   ├── readme.css
-│   ├── readme_Colossus_Addon_Mod_Ordinances.html
-│   └── ~Documents/
+│   └── readme_Colossus_Addon_Mod_Ordinances.html   opens the online documentation
 ├── tools/
 │   ├── build_dat.py                       builds the .dat files
 │   └── make_package.py                    assembles the release folder
@@ -176,7 +177,7 @@ The workflows in `.github/workflows` run only for the `master` branch:
   that are not in `master`, tags that do not match the [`VERSION`](VERSION) file and a release readme that does not
   show the same version. Then the reusable workflow of [sc4-dll-actions](https://github.com/memo33/sc4-dll-actions)
   builds `Colossus_Addon_Mod_-_Ordinances_V_<version>.zip`, with the same layout as the hand-made archives
-  (`Colossus Addon Mod - Ordinances (V <version>)/` with `a_CAM/`, the readme and `~Documents/`), attests the zip and
+  (`Colossus Addon Mod - Ordinances (V <version>)/` with `a_CAM/` and the readme), attests the zip and
   the `.dat` files, and leaves them in a draft release. A `.0` patch is left out of the names: `3.3.0` gives `V 3.3`.
 
 To release, bump `VERSION` and the version in `package/readme_Colossus_Addon_Mod_Ordinances.html`, merge `staging`
@@ -184,13 +185,13 @@ into `master`, then tag the merge commit and push the tag:
 
 ```sh
 git checkout master && git merge staging && git push origin master
-git tag v3.3.0 && git push origin v3.3.0
+git tag v3.3.1 && git push origin v3.3.1
 ```
 
 Anyone can check a download:
 
 ```sh
-gh attestation verify Colossus_Addon_Mod_-_Ordinances_V_3.3.zip --repo CAMTeam/Colossus-Addon-Mod-Ordinances \
+gh attestation verify Colossus_Addon_Mod_-_Ordinances_V_3.3.1.zip --repo CAMTeam/Colossus-Addon-Mod-Ordinances \
   --deny-self-hosted-runners --signer-repo memo33/sc4-dll-actions \
   --signer-digest c7aa3d2d748a9bd52a573a79f1f6ba78dde6f25f
 ```
