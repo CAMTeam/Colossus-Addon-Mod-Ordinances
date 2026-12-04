@@ -1,0 +1,12 @@
+City funded program to bring sports to the youth of the city.  Helps reduce crime and increase the effectiveness of the city's schools.
+Monthly Cost : 100 § + 0.003 § per 1 § funding of Parks  ||  Crime Effect : 0.85 (- 15%)  ||  Park required
+Effects :
+Enactment Cost :
+20 §
+Retractment Cost :
+10 §
+Monthly Cost :
+100 § + 0.003 § per 1 § funding of Parks
+Crime Effect :
+0.85 (- 15%)
+Park required

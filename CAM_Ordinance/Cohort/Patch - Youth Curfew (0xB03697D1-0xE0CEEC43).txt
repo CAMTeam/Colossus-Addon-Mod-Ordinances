@@ -1,0 +1,14 @@
+CQZT1###
+ParentCohort=Key:{0x00000000,0x00000000,0x00000000}
+PropCount=0x0000000B
+0x0062E78A:{"Exemplar Patch Targets"}=Uint32:2:{0xA9C2C209,0xC2BF1DC5}
+0x092D909B:{"Health Capacity Effect"}=Float32:0:{90}
+0x28EBBC36:{"Monthly Chance"}=Float32:0:{0.005}
+0x28EBBC37:{"Enactment Income"}=Sint32:0:{0xFFFFFC18}
+0x28EBBC38:{"Retractment Income"}=Sint32:0:{0xFFFFFF6A}
+0x28EBBC39:{"Monthly Constant Income"}=Sint32:0:{0xFFFFFF06}
+0x28EBBC3A:{"Monthly Income Factor"}=Float32:0:{-0.004}
+0x28ED0380:{"Crime Effect"}=Float32:0:{0.35}
+0x28F42AA0:{"Flammability Effect"}=Float32:0:{110}
+0xA92D9D7A:{"School EQ Boost Effect"}=Float32:0:{90}
+0xAA5B8407:{"Mayor Rating"}=Sint32:0:{0xFFFFFFEC}

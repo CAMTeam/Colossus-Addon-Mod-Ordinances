@@ -1,0 +1,18 @@
+EQZT1###
+ParentCohort=Key:{0x00000000,0x00000000,0x00000000}
+PropCount=0x0000000F
+0x00000010:{"Exemplar Type"}=Uint32:0:{0x0000000E}
+0x00000020:{"Exemplar Name"}=String:1:{"Ordinance - Nuclear Free Zone"}
+0x28EBBC30:{"ID"}=Uint32:0:{0xE0D0722E}
+0x28EBBC35:{"Year Available"}=Uint32:0:{0x00000000}
+0x28EBBC36:{"Monthly Chance"}=Float32:0:{0.005}
+0x28EBBC37:{"Enactment Income"}=Sint32:0:{0x00000000}
+0x28EBBC38:{"Retractment Income"}=Sint32:0:{0xFFFFFF9C}
+0x28EBBC39:{"Monthly Constant Income"}=Sint32:0:{0xFFFFFFCE}
+0x28EBBC3A:{"Monthly Income Factor"}=Float32:0:{-0.001}
+0x28EBBC3B:{"Advisor ID"}=Uint32:0:{0x00000000}
+0x2A654100:{"Demand Effect:IR"}=Float32:0:{1.05}
+0x2A654400:{"Demand Effect:IHT"}=Float32:0:{0.9}
+0x6A416B21:{"Name Key"}=Uint32:3:{0x2026960B,0x6A231EAA,0x2A7DF2C1}
+0xAA5B8407:{"Mayor Rating"}=Sint32:0:{0x00000005}
+0xCA416B2A:{"Description Key"}=Uint32:3:{0x2026960B,0x6A231EAA,0x2A7DF3C1}

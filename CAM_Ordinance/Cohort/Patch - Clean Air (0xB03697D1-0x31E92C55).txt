@@ -1,0 +1,15 @@
+CQZT1###
+ParentCohort=Key:{0x00000000,0x00000000,0x00000000}
+PropCount=0x0000000C
+0x0062E78A:{"Exemplar Patch Targets"}=Uint32:2:{0xA9C2C209,0xA2BF1E43}
+0x08F79B8E:{"Air Effect"}=Float32:0:{0.8}
+0x28EBBC36:{"Monthly Chance"}=Float32:0:{0.005}
+0x28EBBC37:{"Enactment Income"}=Sint32:0:{0xFFFFFE0C}
+0x28EBBC38:{"Retractment Income"}=Sint32:0:{0x0000015E}
+0x28EBBC39:{"Monthly Constant Income"}=Sint32:0:{0xFFFFFF38}
+0x28EBBC3A:{"Monthly Income Factor"}=Float32:0:{-0.008}
+0x2A654200:{"Demand Effect:ID"}=Float32:0:{0.85}
+0x2A654400:{"Demand Effect:IHT"}=Float32:0:{1.05}
+0x8A612FEE:{"Travel Strategy Modifier"}=Sint32:9:{0x00000000,0xFFFFFFFB,0x00000000,0x00000000,0xFFFFFFFB,0x00000000,0x00000000,0xFFFFFFFB,0x00000000}
+0x8A67E374:{"Water Effect by zone type"}=Float32:16:{0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5}
+0x8A67E378:{"Traffic Air Pollution Effect"}=Float32:0:{0.6}

@@ -1,0 +1,12 @@
+CQZT1###
+ParentCohort=Key:{0x00000000,0x00000000,0x00000000}
+PropCount=0x00000009
+0x0062E78A:{"Exemplar Patch Targets"}=Uint32:2:{0xA9C2C209,0x22F6E81B}
+0x28EBBC36:{"Monthly Chance"}=Float32:0:{0.005}
+0x28EBBC37:{"Enactment Income"}=Sint32:0:{0xFFFFFF06}
+0x28EBBC38:{"Retractment Income"}=Sint32:0:{0xFFFFFFCE}
+0x28EBBC39:{"Monthly Constant Income"}=Sint32:0:{0xFFFFFFEC}
+0x28EBBC3A:{"Monthly Income Factor"}=Float32:0:{-0.0035}
+0x2A653320:{"Demand Effect:Co$$"}=Float32:0:{0.99}
+0x2A653330:{"Demand Effect:Co$$$"}=Float32:0:{0.99}
+0xE8F79C90:{"Garbage Effect"}=Float32:0:{0.85}

@@ -1,0 +1,21 @@
+City funded program promoting the conservation of water.  Reduces water consumption city-wide and, therefore, the load on the city's water system.
+Monthly Cost : 50 §+ 0.005 § per person  ||  Water Use Reduction : 0.75 (- 25%)  ||  I-Ag Demand Effect : 0.95 (- 5%)  ||  I-D Demand Effect : 0.98 (- 2%)  ||  I-M Demand Effect : 0.98 (- 2%)  ||  I-Ht Demand Effect : 1.02 (+ 2%)  ||  Mayor Rating : -2
+Effetcs :
+Enactment Cost :
+10 §
+Retractment Cost :
+10 §
+Monthly Cost :
+50 §+ 0.005 § per person
+Water Use Reduction :
+0.75 (- 25%)
+I-Ag Demand Effect :
+0.95 (- 5%)
+I-D Demand Effect :
+0.98 (- 2%)
+I-M Demand Effect :
+0.98 (- 2%)
+I-Ht Demand Effect :
+1.02 (+ 2%)
+Mayor Rating :
+-2

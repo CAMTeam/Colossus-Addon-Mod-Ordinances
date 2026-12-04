@@ -1,0 +1,19 @@
+EQZT1###
+ParentCohort=Key:{0x00000000,0x00000000,0x00000000}
+PropCount=0x00000010
+0x00000010:{"Exemplar Type"}=Uint32:0:{0x0000000E}
+0x00000020:{"Exemplar Name"}=String:1:{"Ordinance - Paying Parking"}
+0x28EBBC30:{"ID"}=Uint32:0:{0x97D76F6E}
+0x28EBBC35:{"Year Available"}=Uint32:0:{0x00000000}
+0x28EBBC36:{"Monthly Chance"}=Float32:0:{0.005}
+0x28EBBC37:{"Enactment Income"}=Sint32:0:{0xFFFFFF6A}
+0x28EBBC38:{"Retractment Income"}=Sint32:0:{0x00000000}
+0x28EBBC39:{"Monthly Constant Income"}=Sint32:0:{0x00000000}
+0x28EBBC3A:{"Monthly Income Factor"}=Float32:0:{0.015}
+0x28EBBC3B:{"Advisor ID"}=Uint32:0:{0x00000000}
+0x28EBBC3C:{"Income Ordinance"}=Bool:0:{True}
+0x6A416B21:{"Name Key"}=Uint32:3:{0x2026960B,0x6A231EAA,0x119E3854}
+0x8A612FEE:{"Travel Strategy Modifier"}=Sint32:9:{0x00000005,0xFFFFFFFB,0x00000000,0x00000005,0xFFFFFFFB,0x00000000,0x00000005,0xFFFFFFFB,0x00000000}
+0x8A67E378:{"Traffic Air Pollution Effect"}=Float32:0:{1.05}
+0xAA5B8407:{"Mayor Rating"}=Sint32:1:{0xFFFFFFF6}
+0xCA416B2A:{"Description Key"}=Uint32:3:{0x2026960B,0x6A231EAA,0xDE7FFE0E}
