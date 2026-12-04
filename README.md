@@ -103,7 +103,7 @@ Each property line follows the pattern `0xPROPERTYID:{"Name"}=Type:Reps:{values}
 
 ### Exemplar Patch
 
-The cohorts in `CAM_Ordinance/Cohort` use the **Exemplar Patch Targets** property (`0x0062E78A`) to list the Group/Instance pairs of the ordinance exemplars they modify. At load time the [Submenus DLL](https://community.simtropolis.com/files/file/36142-submenus-dll/) merges their properties into the target exemplars, so the CAM effects are applied without replacing the whole ordinance.
+The cohorts in `CAM_Ordinance/Cohort` use the **Exemplar Patch Targets** property (`0x0062E78A`) to list the Group/Instance pairs of the ordinance exemplars they modify. At load time the [Resource Loading Hooks DLL](https://github.com/0xC0000054/sc4-resource-loading-hooks) merges their properties into the target exemplars, so the CAM effects are applied without replacing the whole ordinance.
 
 ### LTEXT
 
@@ -173,7 +173,7 @@ The version is read from the [`VERSION`](VERSION) file. To publish a new release
 | Dependency | Purpose |
 |---|---|
 | [Custom Ordinance Exemplar Host DLL](https://community.simtropolis.com/files/file/36860-custom-ordinance-exemplar-host-dll/) | Required for the new ordinances to work |
-| [Submenus DLL](https://community.simtropolis.com/files/file/36142-submenus-dll/) | Required to run Exemplar Patch |
+| [Resource Loading Hooks DLL](https://github.com/0xC0000054/sc4-resource-loading-hooks) | Required to run Exemplar Patch |
 
 No other dependencies are required.
 

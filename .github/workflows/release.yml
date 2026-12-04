@@ -102,7 +102,7 @@ jobs:
 
           Requires the digital version (1.1.641) of SimCity 4, the
           [Custom Ordinance Exemplar Host DLL](https://community.simtropolis.com/files/file/36860-custom-ordinance-exemplar-host-dll/)
-          and the [Submenus DLL](https://community.simtropolis.com/files/file/36142-submenus-dll/).
+          and the [Resource Loading Hooks DLL](https://github.com/0xC0000054/sc4-resource-loading-hooks).
           EOF
           gh release create "$TAG" "dist/$ARCHIVE" \
             --target "$GITHUB_SHA" \
