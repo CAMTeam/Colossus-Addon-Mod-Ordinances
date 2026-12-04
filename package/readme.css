@@ -187,7 +187,7 @@ table.data td:first-child { white-space: nowrap; }
 .tag--new { color: var(--new); background: var(--new-soft); }
 .tag--req { text-transform: none; letter-spacing: 0; font-weight: 600; color: var(--warn); background: var(--warn-soft); }
 
-.costs { display: grid; grid-template-columns: auto 1fr; gap: 8px; margin: 0 0 12px; }
+.costs { display: grid; grid-template-columns: auto auto 1fr; gap: 8px; margin: 0 0 12px; }
 .costs div { background: var(--surface-2); border-radius: 8px; padding: 8px 10px; }
 .costs dt { font-size: 11px; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); font-weight: 600; }
 .costs dd { margin: 0; font-weight: 600; font-size: 14px; }

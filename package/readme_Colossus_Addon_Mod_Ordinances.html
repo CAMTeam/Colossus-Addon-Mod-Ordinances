@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Colossus Addon Mod – Ordinances 3.3.0 for SimCity 4: contents, requirements, installation and credits.">
+<meta name="description" content="Colossus Addon Mod – Ordinances 3.3.1 for SimCity 4: contents, requirements, installation and credits.">
 <meta name="color-scheme" content="light dark">
-<title>Colossus Addon Mod – Ordinances 3.3.0</title>
+<title>Colossus Addon Mod – Ordinances 3.3.1</title>
 <link rel="stylesheet" href="readme.css">
 </head>
 <body>
@@ -18,7 +18,7 @@
     <h1>Ordinances</h1>
     <p class="hero__lead">Enhances the original SimCity 4 ordinances and expands them with new ones, giving city policy a real influence on how your city grows.</p>
     <ul class="hero__meta">
-      <li><span class="pill pill--accent">Version 3.3.0</span></li>
+      <li><span class="pill pill--accent">Version 3.3.1</span></li>
       <li><span class="pill">SimCity 4 · 1.1.641 (digital)</span></li>
       <li><span class="pill">Windows &amp; Linux</span></li>
       <li><span class="pill">LGPL-2.1</span></li>
@@ -81,7 +81,7 @@
 
 <section id="ordinances">
   <h2>Ordinances</h2>
-  <p>One new ordinance and 19 revised Maxis ordinances. Costs and effects below are the values shown in game. Most effects are multipliers (1.0 or 100 = unchanged); the percentage in brackets is the resulting change.</p>
+  <p>One new ordinance and 19 revised Maxis ordinances. Costs and effects below are the values the game uses, as shown in the in-game descriptions. Most effects are multipliers (1.0 or 100 = unchanged); the percentage in brackets is the resulting change.</p>
 <section class="group" aria-labelledby="g-new">
 <h3 id="g-new">New ordinance <span class="count">1</span></h3>
 <p class="group__sub">Added by CAM — an income ordinance that trades mayor rating for revenue.</p>
@@ -89,7 +89,7 @@
 <article class="ordinance ordinance--new">
 <header><h4>Paying Parking</h4><span class="tag tag--new">New</span></header>
 <p class="ordinance__summary">Program to increase the city&#x27;s income and discouraging sims to take cars by installing parking meters in various areas.</p>
-<dl class="costs"><div><dt>Enactment</dt><dd>10 §</dd></div><div><dt>Monthly income</dt><dd>0 § + 0.015 § per person</dd></div></dl>
+<dl class="costs"><div><dt>Enactment</dt><dd>150 §</dd></div><div><dt>Repeal</dt><dd>0 §</dd></div><div><dt>Monthly income</dt><dd>0 § + 0.015 § per person</dd></div></dl>
 <table class="effects"><tbody>
 <tr><th scope="row">Traffic Air Pollution Effect</th><td>1.05 (+ 5%)</td></tr>
 <tr><th scope="row">R§ Travel Strategy</th><td>+5 for Mass transit / -5 for cars</td></tr>
@@ -107,7 +107,7 @@
 <article class="ordinance">
 <header><h4>Clean Air and Water Act</h4><span class="tag">Revised</span></header>
 <p class="ordinance__summary">City enforced program establishing clean air and water standards on industry. Reduces air and water pollution but will have an impact on industrial demand.</p>
-<dl class="costs"><div><dt>Enactment</dt><dd>20 §</dd></div><div><dt>Monthly cost</dt><dd>200 § + 0.008 § per person</dd></div></dl>
+<dl class="costs"><div><dt>Enactment</dt><dd>500 §</dd></div><div><dt>Repeal</dt><dd>350 §</dd></div><div><dt>Monthly cost</dt><dd>200 § + 0.008 § per person</dd></div></dl>
 <table class="effects"><tbody>
 <tr><th scope="row">Air Pollution Effect</th><td>0.8 (- 20%)</td></tr>
 <tr><th scope="row">Traffic Air Pollution Effect</th><td>0.60 (-40%)</td></tr>
@@ -120,10 +120,10 @@
 <article class="ordinance">
 <header><h4>Automobile Emission Reduction Act</h4><span class="tag">Revised</span></header>
 <p class="ordinance__summary">City funded program aimed at reducing the smog emissions from automobiles. Lowers the air pollution in heavily congested cities.</p>
-<dl class="costs"><div><dt>Enactment</dt><dd>20 §</dd></div><div><dt>Monthly cost</dt><dd>50 § + 0.004 § per person</dd></div></dl>
+<dl class="costs"><div><dt>Enactment</dt><dd>200 §</dd></div><div><dt>Repeal</dt><dd>100 §</dd></div><div><dt>Monthly cost</dt><dd>50 § + 0.004 § per person</dd></div></dl>
 <table class="effects"><tbody>
 <tr><th scope="row">Air Pollution Effect</th><td>0.95 (- 5%)</td></tr>
-<tr><th scope="row">Traffic Air Pollution Effect</th><td>0.8 (-20%)</td></tr>
+<tr><th scope="row">Traffic Air Pollution Effect</th><td>0.9 (-10%)</td></tr>
 <tr><th scope="row">Health Quotient Boost Effect</th><td>102 (+ 2%)</td></tr>
 <tr><th scope="row">Mayor Rating</th><td>+2</td></tr>
 </tbody></table>
@@ -131,7 +131,7 @@
 <article class="ordinance">
 <header><h4>Nuclear Free Zone</h4><span class="tag">Revised</span></header>
 <p class="ordinance__summary">Declares your city a Nuclear Free Zone. No Nuclear Power Plants can be built and existing plants will be decommissioned. The environmentalists love this.</p>
-<dl class="costs"><div><dt>Enactment</dt><dd>10 §</dd></div><div><dt>Monthly cost</dt><dd>50 § + 0.001 § per person</dd></div></dl>
+<dl class="costs"><div><dt>Enactment</dt><dd>0 §</dd></div><div><dt>Repeal</dt><dd>100 §</dd></div><div><dt>Monthly cost</dt><dd>50 § + 0.001 § per person</dd></div></dl>
 <table class="effects"><tbody>
 <tr><th scope="row">I-Ag Demand Effect</th><td>1.05 (+ 5%)</td></tr>
 <tr><th scope="row">I-Ht Demand Effect</th><td>0.9 (- 10%)</td></tr>
@@ -141,7 +141,7 @@
 <article class="ordinance">
 <header><h4>Landfill Gas Recovery Program</h4><span class="tag">Revised</span></header>
 <p class="ordinance__summary">City funded program to capture gas emissions from city landfills. Reduces the air pollution generated by landfills.</p>
-<dl class="costs"><div><dt>Enactment</dt><dd>20 §</dd></div><div><dt>Monthly cost</dt><dd>20 § + 0.001 § per person</dd></div></dl>
+<dl class="costs"><div><dt>Enactment</dt><dd>200 §</dd></div><div><dt>Repeal</dt><dd>50 §</dd></div><div><dt>Monthly cost</dt><dd>20 § + 0.001 § per person</dd></div></dl>
 <table class="effects"><tbody>
 <tr><th scope="row">Air Pollution Effect</th><td>0.95 (- 5%)</td></tr>
 </tbody></table>
@@ -150,7 +150,7 @@
 <article class="ordinance">
 <header><h4>Tire Recycling Program</h4><span class="tag">Revised</span></header>
 <p class="ordinance__summary">City program to encourage the recycling of old tires. Reduces pollution and unsightly use of these as childrens&#x27; swings or doggie chew toys.</p>
-<dl class="costs"><div><dt>Enactment</dt><dd>20 §</dd></div><div><dt>Monthly cost</dt><dd>50 § + 0.001 § per person</dd></div></dl>
+<dl class="costs"><div><dt>Enactment</dt><dd>250 §</dd></div><div><dt>Repeal</dt><dd>100 §</dd></div><div><dt>Monthly cost</dt><dd>20 § + 0.001 § per person</dd></div></dl>
 <table class="effects"><tbody>
 <tr><th scope="row">Garbage Effect</th><td>0.95 (- 5%)</td></tr>
 <tr><th scope="row">Water Pollution</th><td>0.95 (- 5%)</td></tr>
@@ -159,7 +159,7 @@
 <article class="ordinance">
 <header><h4>Paper Waste Reduction Program</h4><span class="tag">Revised</span></header>
 <p class="ordinance__summary">City enforced program limiting the paper waste created by businesses. Reduces the amount of garbage output.</p>
-<dl class="costs"><div><dt>Enactment</dt><dd>20 §</dd></div><div><dt>Monthly cost</dt><dd>20 § + 0.0035 § per person</dd></div></dl>
+<dl class="costs"><div><dt>Enactment</dt><dd>250 §</dd></div><div><dt>Repeal</dt><dd>50 §</dd></div><div><dt>Monthly cost</dt><dd>20 § + 0.0035 § per person</dd></div></dl>
 <table class="effects"><tbody>
 <tr><th scope="row">Garbage Effect</th><td>0.85 (- 15%)</td></tr>
 <tr><th scope="row">Co§§ Demand Effect</th><td>0.99 (- 1%)</td></tr>
@@ -169,7 +169,7 @@
 <article class="ordinance">
 <header><h4>Trash Presort Requirement</h4><span class="tag">Revised</span></header>
 <p class="ordinance__summary">City funded promotion of trash presort resulting in more efficient garbage disposal. Lowers quantity of garbage taken to landfills or waste to energy plants. A city recycling plant is necessary for this ordinance.</p>
-<dl class="costs"><div><dt>Enactment</dt><dd>20 §</dd></div><div><dt>Monthly cost</dt><dd>150 § + 0.003 § per 1 § funding of Recycling</dd></div></dl>
+<dl class="costs"><div><dt>Enactment</dt><dd>150 §</dd></div><div><dt>Repeal</dt><dd>50 §</dd></div><div><dt>Monthly cost</dt><dd>150 § + 0.003 § per 1 § funding of Recycling</dd></div></dl>
 <table class="effects"><tbody>
 <tr><th scope="row">Water Pollution</th><td>0.9 (- 10%)</td></tr>
 <tr><th scope="row">Garbage Effect</th><td>0.85 (- 15%)</td></tr>
@@ -185,19 +185,19 @@
 <article class="ordinance">
 <header><h4>Carpool Incentive Program</h4><span class="tag">Revised</span></header>
 <p class="ordinance__summary">City funded promotion incenting Sims to carpool to work. Can help reduce traffic congestion due to commuting.</p>
-<dl class="costs"><div><dt>Enactment</dt><dd>20 §</dd></div><div><dt>Monthly cost</dt><dd>50 § + 0.005 § per person</dd></div></dl>
+<dl class="costs"><div><dt>Enactment</dt><dd>800 §</dd></div><div><dt>Repeal</dt><dd>100 §</dd></div><div><dt>Monthly cost</dt><dd>50 § + 0.005 § per person</dd></div></dl>
 <table class="effects"><tbody>
 <tr><th scope="row">Air Pollution Effect</th><td>0.98 (- 2%)</td></tr>
 <tr><th scope="row">Traffic Air Pollution Effect</th><td>0.9 (- 10%)</td></tr>
 <tr><th scope="row">R§ Travel Strategy</th><td>+15 for Mass transit / -15 for cars</td></tr>
-<tr><th scope="row">R§§ Travel Strategy</th><td>+ 5 for Mass transit / -15 for cars</td></tr>
+<tr><th scope="row">R§§ Travel Strategy</th><td>+15 for Mass transit / -15 for cars</td></tr>
 <tr><th scope="row">R§§§ Travel Strategy</th><td>+25 for Mass transit / -25 for cars</td></tr>
 </tbody></table>
 </article>
 <article class="ordinance">
 <header><h4>Commuter Shuttle Service</h4><span class="tag">Revised</span></header>
 <p class="ordinance__summary">City funded shuttles for commuters, promoting use of mass transit. Helps reduce traffic congestion due to commuting.</p>
-<dl class="costs"><div><dt>Enactment</dt><dd>20 §</dd></div><div><dt>Monthly cost</dt><dd>50 § + 0.005 § per person</dd></div></dl>
+<dl class="costs"><div><dt>Enactment</dt><dd>800 §</dd></div><div><dt>Repeal</dt><dd>100 §</dd></div><div><dt>Monthly cost</dt><dd>50 § + 0.005 § per person</dd></div></dl>
 <table class="effects"><tbody>
 <tr><th scope="row">Air Pollution Effect</th><td>0.98 (- 2%)</td></tr>
 <tr><th scope="row">Traffic Air Pollution Effect</th><td>0.9 (- 10%)</td></tr>
@@ -215,7 +215,7 @@
 <article class="ordinance">
 <header><h4>Power Conservation Act</h4><span class="tag">Revised</span></header>
 <p class="ordinance__summary">City funded program promoting the conservation of power. Reduces power consumption city-wide.</p>
-<dl class="costs"><div><dt>Enactment</dt><dd>20 §</dd></div><div><dt>Monthly cost</dt><dd>0 § + 0.005 § per person</dd></div></dl>
+<dl class="costs"><div><dt>Enactment</dt><dd>1000 §</dd></div><div><dt>Repeal</dt><dd>150 §</dd></div><div><dt>Monthly cost</dt><dd>0 § + 0.005 § per person</dd></div></dl>
 <table class="effects"><tbody>
 <tr><th scope="row">Power Reduction Effect</th><td>0.75 (- 25%)</td></tr>
 <tr><th scope="row">I-D Demand Effect</th><td>0.98 (- 2%)</td></tr>
@@ -227,7 +227,7 @@
 <article class="ordinance">
 <header><h4>Water Conservation Program</h4><span class="tag">Revised</span></header>
 <p class="ordinance__summary">City funded program promoting the conservation of water. Reduces water consumption city-wide and, therefore, the load on the city&#x27;s water system.</p>
-<dl class="costs"><div><dt>Enactment</dt><dd>10 §</dd></div><div><dt>Monthly cost</dt><dd>50 § + 0.005 § per person</dd></div></dl>
+<dl class="costs"><div><dt>Enactment</dt><dd>1000 §</dd></div><div><dt>Repeal</dt><dd>150 §</dd></div><div><dt>Monthly cost</dt><dd>50 § + 0.005 § per person</dd></div></dl>
 <table class="effects"><tbody>
 <tr><th scope="row">Water Use Reduction</th><td>0.75 (- 25%)</td></tr>
 <tr><th scope="row">I-Ag Demand Effect</th><td>0.95 (- 5%)</td></tr>
@@ -246,7 +246,7 @@
 <article class="ordinance">
 <header><h4>Free Clinic Program</h4><span class="tag">Revised</span></header>
 <p class="ordinance__summary">City funded program to bring health services to the needy. Will improve the health of your most needy Sims.</p>
-<dl class="costs"><div><dt>Enactment</dt><dd>10 §</dd></div><div><dt>Monthly cost</dt><dd>150 § + 0.005 § per 1 § funding of Medical Clinics</dd></div></dl>
+<dl class="costs"><div><dt>Enactment</dt><dd>150 §</dd></div><div><dt>Repeal</dt><dd>50 §</dd></div><div><dt>Monthly cost</dt><dd>150 § + 0.005 § per 1 § funding of Medical Clinics</dd></div></dl>
 <table class="effects"><tbody>
 <tr><th scope="row">Health Quotient Boost Effect</th><td>115 (+ 15%)</td></tr>
 <tr><th scope="row">Health Quotient Decay Effect</th><td>200 (+100%)</td></tr>
@@ -257,12 +257,16 @@
 <article class="ordinance">
 <header><h4>Community CPR Training Program</h4><span class="tag">Revised</span></header>
 <p class="ordinance__summary">Program that provides funding for community instruction in CPR, can improve the health and well being of your Sims.</p>
-<dl class="costs"><div><dt>Enactment</dt><dd>—</dd></div><div><dt>Monthly cost</dt><dd>—</dd></div></dl>
+<dl class="costs"><div><dt>Enactment</dt><dd>10 §</dd></div><div><dt>Repeal</dt><dd>10 §</dd></div><div><dt>Monthly cost</dt><dd>50 § + 0.005 § per person</dd></div></dl>
+<table class="effects"><tbody>
+<tr><th scope="row">Health Quotient Boost Effect</th><td>150 (+ 50%)</td></tr>
+<tr><th scope="row">School EQ Boost Effect</th><td>110 (+ 10%)</td></tr>
+</tbody></table>
 </article>
 <article class="ordinance">
 <header><h4>Pro-Reading Campaign</h4><span class="tag">Revised</span></header>
 <p class="ordinance__summary">Promotional campaign that increases city funding for libraries and schools. Improves the impact of these institutions on the education of your city&#x27;s Sims.</p>
-<dl class="costs"><div><dt>Enactment</dt><dd>10 §</dd></div><div><dt>Monthly cost</dt><dd>150 § + 0.005 § per 1 § funding of Libraries</dd></div></dl>
+<dl class="costs"><div><dt>Enactment</dt><dd>150 §</dd></div><div><dt>Repeal</dt><dd>50 §</dd></div><div><dt>Monthly cost</dt><dd>150 § + 0.005 § per 1 § funding of Libraries</dd></div></dl>
 <table class="effects"><tbody>
 <tr><th scope="row">School EQ Boost Effect</th><td>115 (+ 15%)</td></tr>
 <tr><th scope="row">School Quotient Decay Effect</th><td>200 (+100%)</td></tr>
@@ -273,7 +277,7 @@
 <article class="ordinance">
 <header><h4>Smoke Detector Program</h4><span class="tag">Revised</span></header>
 <p class="ordinance__summary">City assisted and monitored installation of smoke detectors in every building. This increases the effectiveness of your fire departments.</p>
-<dl class="costs"><div><dt>Enactment</dt><dd>10 §</dd></div><div><dt>Monthly cost</dt><dd>0 § + 0.002 § per person</dd></div></dl>
+<dl class="costs"><div><dt>Enactment</dt><dd>150 §</dd></div><div><dt>Repeal</dt><dd>25 §</dd></div><div><dt>Monthly cost</dt><dd>0 § + 0.002 § per person</dd></div></dl>
 <table class="effects"><tbody>
 <tr><th scope="row">Flammability Effect</th><td>0.5 (- 50%)</td></tr>
 <tr><th scope="row">Health Quotient Boost Effect</th><td>102 (+ 2%)</td></tr>
@@ -283,7 +287,7 @@
 <article class="ordinance">
 <header><h4>Neighborhood Watch Program</h4><span class="tag">Revised</span></header>
 <p class="ordinance__summary">City funded program to educate and respond to neighborhood crime prevention advocates. Increases crime reduction effectiveness in your city.</p>
-<dl class="costs"><div><dt>Enactment</dt><dd>10 §</dd></div><div><dt>Monthly cost</dt><dd>100 § + 0.001 § per person</dd></div></dl>
+<dl class="costs"><div><dt>Enactment</dt><dd>150 §</dd></div><div><dt>Repeal</dt><dd>0 §</dd></div><div><dt>Monthly cost</dt><dd>100 § + 0.001 § per person</dd></div></dl>
 <table class="effects"><tbody>
 <tr><th scope="row">Crime Effect</th><td>0.80 (- 20%)</td></tr>
 </tbody></table>
@@ -292,22 +296,23 @@
 <article class="ordinance">
 <header><h4>Junior Sports Programs</h4><span class="tag">Revised</span></header>
 <p class="ordinance__summary">City funded program to bring sports to the youth of the city. Helps reduce crime and increase the effectiveness of the city&#x27;s schools.</p>
-<dl class="costs"><div><dt>Enactment</dt><dd>20 §</dd></div><div><dt>Monthly cost</dt><dd>100 § + 0.003 § per 1 § funding of Parks</dd></div></dl>
+<dl class="costs"><div><dt>Enactment</dt><dd>200 §</dd></div><div><dt>Repeal</dt><dd>50 §</dd></div><div><dt>Monthly cost</dt><dd>100 § + 0.003 § per 1 § funding of Parks</dd></div></dl>
 <table class="effects"><tbody>
 <tr><th scope="row">Crime Effect</th><td>0.85 (- 15%)</td></tr>
+<tr><th scope="row">School EQ Boost Effect</th><td>103 (+ 3%)</td></tr>
 </tbody></table>
 <p class="requires"><span class="tag tag--req">Park required</span></p>
 </article>
 <article class="ordinance">
 <header><h4>Youth Curfew Act</h4><span class="tag">Revised</span></header>
 <p class="ordinance__summary">City enforced youth curfew program. An extreme measure for reducing crime in the city.</p>
-<dl class="costs"><div><dt>Enactment</dt><dd>10 §</dd></div><div><dt>Monthly cost</dt><dd>250 § + 0.004 § per person</dd></div></dl>
+<dl class="costs"><div><dt>Enactment</dt><dd>1000 §</dd></div><div><dt>Repeal</dt><dd>150 §</dd></div><div><dt>Monthly cost</dt><dd>250 § + 0.004 § per person</dd></div></dl>
 <table class="effects"><tbody>
-<tr><th scope="row">Flammability Effect</th><td>110 (+ 10%)</td></tr>
+<tr><th scope="row">Flammability Effect</th><td>1.1 (+ 10%)</td></tr>
 <tr><th scope="row">School EQ Boost Effect</th><td>90 (- 10%)</td></tr>
-<tr><th scope="row">Health Quotient Boost Effect</th><td>90 (- 10%)</td></tr>
-<tr><th scope="row">Crime Effect</th><td>0.30 (- 70%)</td></tr>
-<tr><th scope="row">Mayor Rating</th><td>-25</td></tr>
+<tr><th scope="row">Health Capacity Effect</th><td>90 (- 10%)</td></tr>
+<tr><th scope="row">Crime Effect</th><td>0.35 (- 65%)</td></tr>
+<tr><th scope="row">Mayor Rating</th><td>-20</td></tr>
 </tbody></table>
 </article>
 </div>
@@ -319,7 +324,7 @@
 <article class="ordinance">
 <header><h4>Tourism Promotion Program</h4><span class="tag">Revised</span></header>
 <p class="ordinance__summary">Promotion campaign targeted at increasing tourism. Commercial services appreciate the investment.</p>
-<dl class="costs"><div><dt>Enactment</dt><dd>10 §</dd></div><div><dt>Monthly cost</dt><dd>250 § + 0.01 § per 1 § funding of Landmarks</dd></div></dl>
+<dl class="costs"><div><dt>Enactment</dt><dd>200 §</dd></div><div><dt>Repeal</dt><dd>50 §</dd></div><div><dt>Monthly cost</dt><dd>250 § + 0.01 § per 1 § funding of Landmarks</dd></div></dl>
 <table class="effects"><tbody>
 <tr><th scope="row">Cs§ Demand Effect</th><td>1.05 (+ 5%)</td></tr>
 <tr><th scope="row">Cs§§ Demand Effect</th><td>1.05 (+ 5%)</td></tr>
