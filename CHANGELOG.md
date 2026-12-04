@@ -21,7 +21,7 @@ Data fixes found by the [data check](https://camteam.github.io/docs/tech-specs/o
 ### Changed
 
 - The Exemplar Patch dependency is now the [Resource Loading Hooks DLL](https://github.com/0xC0000054/sc4-resource-loading-hooks) instead of the Submenus DLL.
-- New readme (HTML and Word), with costs, repeal costs and effects of every ordinance, released under the LGPL-2.1.
+- The readme in the archive now opens the [online documentation](https://camteam.github.io/docs/feature-guides/ordinances/); the Word readme in `~Documents` is removed. The mod is released under the LGPL-2.1.
 - The source is kept as text on GitHub, and releases are built and attested by GitHub Actions.
 
 ## 3.3.0
