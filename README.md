@@ -8,7 +8,7 @@
 [![Game: SimCity 4](https://img.shields.io/badge/Game-SimCity%204-orange.svg)](#requirements)
 [![Version: 1.1.641](https://img.shields.io/badge/SC4-1.1.641%20(digital)-green.svg)](#requirements)
 [![Release](https://img.shields.io/github/v/release/CAMTeam/Colossus-Addon-Mod-Ordinances?label=Release)](../../releases/latest)
-[![Build](https://github.com/CAMTeam/Colossus-Addon-Mod-Ordinances/actions/workflows/release.yml/badge.svg)](../../actions/workflows/release.yml)
+[![Build](https://github.com/CAMTeam/Colossus-Addon-Mod-Ordinances/actions/workflows/build.yml/badge.svg)](../../actions/workflows/build.yml)
 
 </div>
 
@@ -72,9 +72,13 @@ Each `.dat` file is stored as a folder with the same name, with one subfolder pe
 │   ├── readme.css
 │   ├── readme_Colossus_Addon_Mod_Ordinances.html
 │   └── ~Documents/
-├── tools/build_dat.py                     build script
-├── VERSION                                release version
-└── .github/workflows/release.yml          release workflow
+├── tools/
+│   ├── build_dat.py                       builds the .dat files
+│   └── make_package.py                    assembles the release folder
+├── VERSION                                release version (MAJOR.MINOR.PATCH)
+└── .github/
+    ├── workflows/                         build, release and sc4pac workflows
+    └── dependabot.yml
 ```
 
 Entry files are named `<Name> (0xGROUP-0xINSTANCE).txt`. Exemplar Patch cohorts have no name of their own, so they are named after the ordinance they patch (for example `Patch - Clean Air (0xB03697D1-0x31E92C55).txt`).
@@ -145,6 +149,12 @@ build/a_CAM/
 └── CAM_Ordinance.dat
 ```
 
+To assemble the complete release folder (`a_CAM` plus the files of `package/`) in `release-package/`, run:
+
+```bash
+python tools/make_package.py
+```
+
 The script checks every file while building: a malformed line, a wrong `PropCount`, a value count that does not match `Reps` or a duplicate TGI stops the build with the file name and line number. Packages built from the unmodified sources contain exactly the same entries as the released `.dat` files.
 
 ### Manually with Reader
@@ -157,13 +167,45 @@ The script checks every file while building: a malformed line, a wrong `PropCoun
 
 ## Releases
 
-Releases are published automatically by the [Release workflow](.github/workflows/release.yml) whenever commits land on `master`:
+The workflows in `.github/workflows` run only for the `master` branch:
 
-1. The `.dat` files are built with `tools/build_dat.py`.
-2. The `a_CAM` folder and the contents of `package/` are assembled into `Colossus Addon Mod - Ordinances (V <version>)/`.
-3. The folder is zipped as `Colossus_Addon_Mod_-_Ordinances_V_<version>.zip` and published as a GitHub release tagged `v<version>`.
+- `build.yml` builds the `.dat` files and the release folder with `tools/make_package.py` on every push to `master`
+  and every pull request into `master`, and keeps the folder as a workflow artifact. Work on `staging` is built when
+  it is merged or proposed into `master`.
+- `release.yml` runs for a `vMAJOR.MINOR.PATCH` tag (or `v3.4.0-rc.1` for a prerelease). It refuses tags on commits
+  that are not in `master`, tags that do not match the [`VERSION`](VERSION) file and a release readme that does not
+  show the same version. Then the reusable workflow of [sc4-dll-actions](https://github.com/memo33/sc4-dll-actions)
+  builds `Colossus_Addon_Mod_-_Ordinances_V_<version>.zip`, with the same layout as the hand-made archives
+  (`Colossus Addon Mod - Ordinances (V <version>)/` with `a_CAM/`, the readme and `~Documents/`), attests the zip and
+  the `.dat` files, and leaves them in a draft release. A `.0` patch is left out of the names: `3.3.0` gives `V 3.3`.
 
-The version is read from the [`VERSION`](VERSION) file. To publish a new release, bump `VERSION` on `staging` and merge into `master`; if a release with that tag already exists, the workflow builds the archive but does not publish it again.
+To release, bump `VERSION` and the version in `package/readme_Colossus_Addon_Mod_Ordinances.html`, merge `staging`
+into `master`, then tag the merge commit and push the tag:
+
+```sh
+git checkout master && git merge staging && git push origin master
+git tag v3.3.0 && git push origin v3.3.0
+```
+
+Anyone can check a download:
+
+```sh
+gh attestation verify Colossus_Addon_Mod_-_Ordinances_V_3.3.zip --repo CAMTeam/Colossus-Addon-Mod-Ordinances \
+  --deny-self-hosted-runners --signer-repo memo33/sc4-dll-actions \
+  --signer-digest c7aa3d2d748a9bd52a573a79f1f6ba78dde6f25f
+```
+
+Publishing the draft starts `sc4pac.yml`, which updates the package in an
+[sc4pac](https://memo33.github.io/sc4pac/) channel with
+[sc4pac-release-action](https://github.com/caspervg/sc4pac-release-action). It skips prereleases and is off until:
+
+1. a fork of the channel exists (default `sebamarynissen/simtropolis-channel`),
+2. the environment `sc4pac` (tags `v*` only) has the secret `SC4PAC_FORK_TOKEN`, a fine-grained token with
+   *Contents: Read and write* on that fork,
+3. the repository variable `SC4PAC_ASSET_ID` names the release zip's asset in the channel (`SC4PAC_CHANNEL` for
+   another channel).
+
+Dependabot proposes updates of the actions to `master` once a month.
 
 ## Requirements
 
@@ -179,8 +221,8 @@ No other dependencies are required.
 
 ## Installation
 
-1. Download the latest archive from [Releases](../../releases/latest), or build the files with `python tools/build_dat.py` (see [Building the .dat files](#building-the-dat-files)).
-2. Extract the `a_CAM` folder into `Documents\SimCity 4\Plugins\140-ordinances` (or the equivalent folder if you use a custom Plugins location).
+1. Download the latest archive from [Releases](../../releases/latest), or build the files with `python tools/make_package.py` (see [Building the .dat files](#building-the-dat-files)).
+2. Extract (or copy) the `a_CAM` folder into `Documents\SimCity 4\Plugins\140-ordinances` (or the equivalent folder if you use a custom Plugins location).
 3. Remove any previous version of the mod from your plugins. Using [SC4 Cleanitol](https://community.simtropolis.com/files/file/35790-sc4-cleanitol/) is highly recommended.
 
 ## Contributing

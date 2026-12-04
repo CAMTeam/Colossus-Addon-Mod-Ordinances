@@ -1,111 +1,92 @@
 name: Release
 
-# Builds the .dat packages from the text sources and publishes the release archive.
-# Runs only when commits land on master (e.g. when staging is merged into master).
+# Builds and attests the release zip for a vMAJOR.MINOR.PATCH tag on a commit of master, with
+# memo33/sc4-dll-actions, and leaves it in a draft release. See "Releases" in the README.
+
 on:
   push:
-    branches:
-      - master
+    tags:
+      - 'v*'
 
-permissions:
-  contents: write
+permissions: {}
 
 concurrency:
-  group: release
-  cancel-in-progress: false
+  group: release-${{ github.ref }}
+  cancel-in-progress: true
 
 jobs:
-  release:
-    name: Build and publish release
+  check:
     runs-on: ubuntu-latest
-
+    permissions:
+      contents: read
+    outputs:
+      folder: ${{ steps.names.outputs.folder }}
+      archive: ${{ steps.names.outputs.archive }}
     steps:
-      - name: Check out repository
-        uses: actions/checkout@v4
-
-      - name: Set up Python
-        uses: actions/setup-python@v5
-        with:
-          python-version: "3.x"
-
-      - name: Read version
-        id: version
+      - name: Validate tag
+        env:
+          TAG_NAME: ${{ github.ref_name }}
         run: |
-          VERSION="$(tr -d '[:space:]' < VERSION)"
-          if [ -z "$VERSION" ]; then
-            echo "::error file=VERSION::VERSION file is empty"
+          if [[ ! "$TAG_NAME" =~ ^v[0-9]+\.[0-9]+\.[0-9]+(-[0-9A-Za-z.]+)?$ ]]; then
+            echo "::error::Release tags look like v3.3.0 or v3.3.0-rc.1, not $TAG_NAME"
             exit 1
           fi
-          {
-            echo "version=$VERSION"
-            echo "tag=v$VERSION"
-            echo "folder=Colossus Addon Mod - Ordinances (V $VERSION)"
-            echo "archive=Colossus_Addon_Mod_-_Ordinances_V_$VERSION.zip"
-          } >> "$GITHUB_OUTPUT"
 
-      - name: Check whether the release already exists
-        id: exists
-        env:
-          GH_TOKEN: ${{ github.token }}
-          TAG: ${{ steps.version.outputs.tag }}
+      - name: Require a public repository
+        if: ${{ github.event.repository.private }}
         run: |
-          if gh release view "$TAG" > /dev/null 2>&1; then
-            echo "::warning::Release $TAG already exists. Bump the VERSION file to publish a new release."
-            echo "exists=true" >> "$GITHUB_OUTPUT"
-          else
-            echo "exists=false" >> "$GITHUB_OUTPUT"
+          echo "::error::Attestations need a public repository"
+          exit 1
+
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Require a commit of master
+        run: |
+          git fetch --no-tags origin master
+          if ! git merge-base --is-ancestor "$GITHUB_SHA" origin/master; then
+            echo "::error::Releases are built only from master: merge the commit into master, then tag it"
+            exit 1
           fi
 
-      - name: Build .dat files
-        run: python tools/build_dat.py
-
-      - name: Assemble release folder
+      - name: Match the version in the source
         env:
-          FOLDER: ${{ steps.version.outputs.folder }}
+          TAG_NAME: ${{ github.ref_name }}
         run: |
-          mkdir -p "dist/$FOLDER"
-          cp -R build/a_CAM "dist/$FOLDER/"
-          cp -R package/. "dist/$FOLDER/"
-          find dist -type f -exec ls -l {} +
+          version=$(tr -d '[:space:]' < VERSION)
+          if [[ "${TAG_NAME#v}" != "$version" ]]; then
+            echo "::error::Tag $TAG_NAME does not match $version in VERSION"
+            exit 1
+          fi
+          if ! grep -qF "Version $version" package/readme_Colossus_Addon_Mod_Ordinances.html; then
+            echo "::error::package/readme_Colossus_Addon_Mod_Ordinances.html does not show Version $version"
+            exit 1
+          fi
 
-      - name: Create zip archive
-        env:
-          FOLDER: ${{ steps.version.outputs.folder }}
-          ARCHIVE: ${{ steps.version.outputs.archive }}
-        working-directory: dist
-        run: |
-          # Same layout and entry order as the hand-made archives: one top folder,
-          # folders listed before their contents, names in byte order.
-          find "$FOLDER" | LC_ALL=C sort | zip -X -9 -@ "$ARCHIVE"
-          unzip -l "$ARCHIVE"
+      - name: Read release names
+        id: names
+        run: python3 tools/make_package.py --names >> "$GITHUB_OUTPUT"
 
-      - name: Upload archive as workflow artifact
-        uses: actions/upload-artifact@v4
-        with:
-          name: ${{ steps.version.outputs.archive }}
-          path: dist/${{ steps.version.outputs.archive }}
-          compression-level: 0
-
-      - name: Publish GitHub release
-        if: steps.exists.outputs.exists == 'false'
-        env:
-          GH_TOKEN: ${{ github.token }}
-          TAG: ${{ steps.version.outputs.tag }}
-          VERSION: ${{ steps.version.outputs.version }}
-          ARCHIVE: ${{ steps.version.outputs.archive }}
-        run: |
-          cat > notes.md <<EOF
-          ## Colossus Addon Mod - Ordinances $VERSION
-
-          Extract the \`a_CAM\` folder from the archive into \`Documents\\SimCity 4\\Plugins\`
-          (or your custom Plugins folder) and remove any previous version of the mod.
-
-          Requires the digital version (1.1.641) of SimCity 4, the
-          [Custom Ordinance Exemplar Host DLL](https://community.simtropolis.com/files/file/36860-custom-ordinance-exemplar-host-dll/)
-          and the [Resource Loading Hooks DLL](https://github.com/0xC0000054/sc4-resource-loading-hooks).
-          EOF
-          gh release create "$TAG" "dist/$ARCHIVE" \
-            --target "$GITHUB_SHA" \
-            --title "Colossus Addon Mod - Ordinances $VERSION" \
-            --notes-file notes.md \
-            --generate-notes
+  build:
+    needs: check
+    # Head of its v1 branch on 2026-11-22. Change --signer-digest in the README with the pin.
+    uses: memo33/sc4-dll-actions/.github/workflows/attested-build.yaml@c7aa3d2d748a9bd52a573a79f1f6ba78dde6f25f
+    with:
+      build-os: ubuntu-latest
+      build-script: |
+        set -euo pipefail
+        # release-package/<folder>/ holds a_CAM/ (built from the text sources) and the files of package/,
+        # so the zip has one top folder, as in the hand-made archives.
+        python3 tools/make_package.py -o release-package
+      build-output: release-package
+      artifact-name: ${{ needs.check.outputs.archive }}
+      # The .dat files the players install; the zip itself is always attested.
+      attestation-subject-path: '*/a_CAM/**/*.dat'
+      prerelease: ${{ contains(github.ref_name, '-') }}
+    permissions:
+      id-token: write
+      attestations: write
+      artifact-metadata: write
+      contents: write
