@@ -1,335 +1,426 @@
-<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
-<html>
+<!DOCTYPE html>
+<html lang="en">
 <head>
-
-
-
-
-
-  
-  
-  
-  
-  <meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
-
-
-
-
-  
-
-
-  
-  
-  
-  
-  
-  
-  
-  <title>Colossus Addon Mod - Ordinances</title>
-  <link rel="stylesheet" type="text/css" href="readme.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Colossus Addon Mod – Ordinances 3.3.0 for SimCity 4: contents, requirements, installation and credits.">
+<meta name="color-scheme" content="light dark">
+<title>Colossus Addon Mod – Ordinances 3.3.0</title>
+<link rel="stylesheet" href="readme.css">
 </head>
-
-
 <body>
 
+<a class="skip" href="#main">Skip to content</a>
 
+<header class="hero">
+  <div class="wrap">
+    <p class="hero__eyebrow">Colossus Addon Mod · SimCity 4</p>
+    <h1>Ordinances</h1>
+    <p class="hero__lead">Enhances the original SimCity 4 ordinances and expands them with new ones, giving city policy a real influence on how your city grows.</p>
+    <ul class="hero__meta">
+      <li><span class="pill pill--accent">Version 3.3.0</span></li>
+      <li><span class="pill">SimCity 4 · 1.1.641 (digital)</span></li>
+      <li><span class="pill">Windows &amp; Linux</span></li>
+      <li><span class="pill">LGPL-2.1</span></li>
+    </ul>
+  </div>
+</header>
 
+<nav class="toc" aria-label="Contents">
+  <div class="wrap">
+    <a href="#overview">Overview</a>
+    <a href="#contents">Contents</a>
+    <a href="#ordinances">Ordinances</a>
+    <a href="#requirements">Requirements</a>
+    <a href="#installation">Installation</a>
+    <a href="#credits">Credits</a>
+    <a href="#license">License</a>
+  </div>
+</nav>
 
+<main id="main" class="wrap">
 
-<div class="main">
-<div class="bannerfull">
-<h4>Colossus Addon Mod - Ordinances&nbsp;(Version 3.3.0)</h4>
+<section id="overview">
+  <h2>Overview</h2>
+  <p><strong>Colossus Addon Mod – Ordinances</strong> is the essential mod for enhancing the original SimCity 4 ordinances and expanding them with new ones. It is a dependency for CAM players, but it can also be used by SPAM and pure vanilla players to enhance their gameplay.</p>
+  <p>The mod alters the Maxis ordinances by introducing new effects and revising existing ones, so that ordinances play a more influential role in the growth of the city. It also introduces new ordinances that let you shape development through the policies you choose: some promote urban development, others earn you money at the expense of influence.</p>
+  <p>The mod is developed by the members of the CAM Team, who have refined it over time.</p>
 
+  <div class="callout callout--warning" role="note">
+    <p class="callout__title">Compatibility</p>
+    <p>From version 2.5 onward, Colossus Addon Mod works <strong>only with the digital version (1.1.641) of SimCity 4</strong> on Microsoft Windows and Linux. On other systems the mod may malfunction and no support is provided.</p>
+  </div>
+</section>
 
+<section id="contents">
+  <h2>Package contents</h2>
+  <p>All three files are installed together from the <code>a_CAM</code> folder.</p>
+  <div class="table-wrap">
+    <table class="data">
+      <thead>
+        <tr><th scope="col">File</th><th scope="col">Description</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><code>CAM_Ordinance.dat</code></td>
+          <td>The new CAM ordinances, plus the Exemplar Patch cohorts that apply the CAM effects to the Maxis ordinances.</td>
+        </tr>
+        <tr>
+          <td><code>CAM_Maxis_Ordinance_Overhaul_Mod.dat</code></td>
+          <td>Revised Maxis ordinances (costs, income and effects), based on the Ordinance Overhaul Mod by MasterDwaine.</td>
+        </tr>
+        <tr>
+          <td><code>CAM Ordinance Locale/CAM_Ordinance_Locale_en.dat</code></td>
+          <td>English names and descriptions for every ordinance, showing the updated costs and effects in game.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="muted">The <code>~Documents</code> folder of the archive contains this readme in Word format.</p>
+</section>
 
-
-
+<section id="ordinances">
+  <h2>Ordinances</h2>
+  <p>One new ordinance and 19 revised Maxis ordinances. Costs and effects below are the values shown in game. Most effects are multipliers (1.0 or 100 = unchanged); the percentage in brackets is the resulting change.</p>
+<section class="group" aria-labelledby="g-new">
+<h3 id="g-new">New ordinance <span class="count">1</span></h3>
+<p class="group__sub">Added by CAM — an income ordinance that trades mayor rating for revenue.</p>
+<div class="grid">
+<article class="ordinance ordinance--new">
+<header><h4>Paying Parking</h4><span class="tag tag--new">New</span></header>
+<p class="ordinance__summary">Program to increase the city&#x27;s income and discouraging sims to take cars by installing parking meters in various areas.</p>
+<dl class="costs"><div><dt>Enactment</dt><dd>10 §</dd></div><div><dt>Monthly income</dt><dd>0 § + 0.015 § per person</dd></div></dl>
+<table class="effects"><tbody>
+<tr><th scope="row">Traffic Air Pollution Effect</th><td>1.05 (+ 5%)</td></tr>
+<tr><th scope="row">R§ Travel Strategy</th><td>+5 for Mass transit / -5 for cars</td></tr>
+<tr><th scope="row">R§§ Travel Strategy</th><td>+5 for Mass transit / -5 for cars</td></tr>
+<tr><th scope="row">R§§§ Travel Strategy</th><td>+5 for Mass transit / -5 for cars</td></tr>
+<tr><th scope="row">Mayor Rating</th><td>-10</td></tr>
+</tbody></table>
+</article>
 </div>
-
-
-
-
-
-<div class="regtext">
-<p>Colossus Addon Mod - Ordinances is the essential mod for enhancing the original SimCity 4 ordinances as well as expanding with new ordinances. This pack is a dependency for CAM players but can also be used by SPAM and Pure Vanilla players to enhance gameplay</p>
-
-<p>This mod alters the Maxis ordinances by introducing new effects and revising existing ones, giving ordinances a more influential role in the growth of the city.</p>
-
-<p>It also introduces new ordinances that will allow you to modify development based on the ordinances you select. Some may promote urban development, but others will earn you money at the expense of influence.</p>
-
-<p>The mod was developed by the various members of the CAM Team who over time have brought modifications to improve this mod</p>
-
-
-<p>Please note that this pack <strong><em>may</em></strong>
-receive updates in the near future. Do not redistribute without asking
-first, mostly as doing so would complicate efforts to properly
-maintain, update, and provide technical support for the pack.</p>
-
-
-
-
-
-
-<p>Extra feature, if you hover over the folders in the installer,
-you will get some extra information about each contents.</p>
-
-<p><span style="color: rgb(204, 0, 0);">WARNING: From version 2.5 onward Colossus Addon Mod works only with the digital version (1.1.641) of SimCity 4 (Microsfot Windows and Linux only). If you run CAM 2.5 or later on systems other than those listed, the mod may malfunction and no support is provided.</span>
-
-
-
-<div class="bannerfull"><a name="installation"></a>
-<h4>&nbsp;Installation</h4>
-
-
-
-
-
+</section>
+<section class="group" aria-labelledby="g-env">
+<h3 id="g-env">Environment <span class="count">7</span></h3>
+<p class="group__sub">Pollution, garbage and energy policy.</p>
+<div class="grid">
+<article class="ordinance">
+<header><h4>Clean Air and Water Act</h4><span class="tag">Revised</span></header>
+<p class="ordinance__summary">City enforced program establishing clean air and water standards on industry. Reduces air and water pollution but will have an impact on industrial demand.</p>
+<dl class="costs"><div><dt>Enactment</dt><dd>20 §</dd></div><div><dt>Monthly cost</dt><dd>200 § + 0.008 § per person</dd></div></dl>
+<table class="effects"><tbody>
+<tr><th scope="row">Air Pollution Effect</th><td>0.8 (- 20%)</td></tr>
+<tr><th scope="row">Traffic Air Pollution Effect</th><td>0.60 (-40%)</td></tr>
+<tr><th scope="row">Water Pollution</th><td>50 (- 50%)</td></tr>
+<tr><th scope="row">I-D Demand Effect</th><td>0.85 (- 15%)</td></tr>
+<tr><th scope="row">I-Ht Demand Effect</th><td>1.05 (+ 5%)</td></tr>
+<tr><th scope="row">R§ &amp; R§§ &amp; R§§§ Travel Strategy</th><td>-5 for cars</td></tr>
+</tbody></table>
+</article>
+<article class="ordinance">
+<header><h4>Automobile Emission Reduction Act</h4><span class="tag">Revised</span></header>
+<p class="ordinance__summary">City funded program aimed at reducing the smog emissions from automobiles. Lowers the air pollution in heavily congested cities.</p>
+<dl class="costs"><div><dt>Enactment</dt><dd>20 §</dd></div><div><dt>Monthly cost</dt><dd>50 § + 0.004 § per person</dd></div></dl>
+<table class="effects"><tbody>
+<tr><th scope="row">Air Pollution Effect</th><td>0.95 (- 5%)</td></tr>
+<tr><th scope="row">Traffic Air Pollution Effect</th><td>0.8 (-20%)</td></tr>
+<tr><th scope="row">Health Quotient Boost Effect</th><td>102 (+ 2%)</td></tr>
+<tr><th scope="row">Mayor Rating</th><td>+2</td></tr>
+</tbody></table>
+</article>
+<article class="ordinance">
+<header><h4>Nuclear Free Zone</h4><span class="tag">Revised</span></header>
+<p class="ordinance__summary">Declares your city a Nuclear Free Zone. No Nuclear Power Plants can be built and existing plants will be decommissioned. The environmentalists love this.</p>
+<dl class="costs"><div><dt>Enactment</dt><dd>10 §</dd></div><div><dt>Monthly cost</dt><dd>50 § + 0.001 § per person</dd></div></dl>
+<table class="effects"><tbody>
+<tr><th scope="row">I-Ag Demand Effect</th><td>1.05 (+ 5%)</td></tr>
+<tr><th scope="row">I-Ht Demand Effect</th><td>0.9 (- 10%)</td></tr>
+<tr><th scope="row">Mayor Rating</th><td>+5</td></tr>
+</tbody></table>
+</article>
+<article class="ordinance">
+<header><h4>Landfill Gas Recovery Program</h4><span class="tag">Revised</span></header>
+<p class="ordinance__summary">City funded program to capture gas emissions from city landfills. Reduces the air pollution generated by landfills.</p>
+<dl class="costs"><div><dt>Enactment</dt><dd>20 §</dd></div><div><dt>Monthly cost</dt><dd>20 § + 0.001 § per person</dd></div></dl>
+<table class="effects"><tbody>
+<tr><th scope="row">Air Pollution Effect</th><td>0.95 (- 5%)</td></tr>
+</tbody></table>
+<p class="requires"><span class="tag tag--req">Landfill &amp; Gas power plant required</span></p>
+</article>
+<article class="ordinance">
+<header><h4>Tire Recycling Program</h4><span class="tag">Revised</span></header>
+<p class="ordinance__summary">City program to encourage the recycling of old tires. Reduces pollution and unsightly use of these as childrens&#x27; swings or doggie chew toys.</p>
+<dl class="costs"><div><dt>Enactment</dt><dd>20 §</dd></div><div><dt>Monthly cost</dt><dd>50 § + 0.001 § per person</dd></div></dl>
+<table class="effects"><tbody>
+<tr><th scope="row">Garbage Effect</th><td>0.95 (- 5%)</td></tr>
+<tr><th scope="row">Water Pollution</th><td>0.95 (- 5%)</td></tr>
+</tbody></table>
+</article>
+<article class="ordinance">
+<header><h4>Paper Waste Reduction Program</h4><span class="tag">Revised</span></header>
+<p class="ordinance__summary">City enforced program limiting the paper waste created by businesses. Reduces the amount of garbage output.</p>
+<dl class="costs"><div><dt>Enactment</dt><dd>20 §</dd></div><div><dt>Monthly cost</dt><dd>20 § + 0.0035 § per person</dd></div></dl>
+<table class="effects"><tbody>
+<tr><th scope="row">Garbage Effect</th><td>0.85 (- 15%)</td></tr>
+<tr><th scope="row">Co§§ Demand Effect</th><td>0.99 (- 1%)</td></tr>
+<tr><th scope="row">Co§§§ Demand Effect</th><td>0.99 (- 1%)</td></tr>
+</tbody></table>
+</article>
+<article class="ordinance">
+<header><h4>Trash Presort Requirement</h4><span class="tag">Revised</span></header>
+<p class="ordinance__summary">City funded promotion of trash presort resulting in more efficient garbage disposal. Lowers quantity of garbage taken to landfills or waste to energy plants. A city recycling plant is necessary for this ordinance.</p>
+<dl class="costs"><div><dt>Enactment</dt><dd>20 §</dd></div><div><dt>Monthly cost</dt><dd>150 § + 0.003 § per 1 § funding of Recycling</dd></div></dl>
+<table class="effects"><tbody>
+<tr><th scope="row">Water Pollution</th><td>0.9 (- 10%)</td></tr>
+<tr><th scope="row">Garbage Effect</th><td>0.85 (- 15%)</td></tr>
+</tbody></table>
+<p class="requires"><span class="tag tag--req">Recycling center required</span></p>
+</article>
 </div>
-
-
-
-
-
-<div class="regtext">
-<p>This package is a simple .zip file. Just extract the a_CAM
-folder to your My Documents\SimCity 4\Plugins\140-ordinances directory (or equivalent,
-if you have a custom Plugins folder location).</p>
-
-<p><span style="color: rgb(204, 0, 0);">It is highly
-recommended to
-run the cleanitol with the installer and remove any previous versions
-from your plugins. </span><br>
-
-Optionally in the <span style="font-style: italic;">~Documents</span>
-folder in the main ZIP you can
-find a <span style="font-style: italic;">collective/master</span>
-and by using either the newer <a target="_blank" style="font-weight: bold;" href="https://community.simtropolis.com/files/file/35790-sc4-cleanitol/">nos.17's
-SC4 Cleanitol</a> or the older <a target="_blank" style="font-weight: bold;" href="https://www.sc4evermore.com/index.php/downloads/download/30-gameplay-utilities/18-bsc-cleanitol">BSC
-Cleanitol</a> tool you can search and remove old and outdated
-versions of these files.</p>
-
-
+</section>
+<section class="group" aria-labelledby="g-transport">
+<h3 id="g-transport">Transportation <span class="count">2</span></h3>
+<p class="group__sub">Travel strategy and commuting.</p>
+<div class="grid">
+<article class="ordinance">
+<header><h4>Carpool Incentive Program</h4><span class="tag">Revised</span></header>
+<p class="ordinance__summary">City funded promotion incenting Sims to carpool to work. Can help reduce traffic congestion due to commuting.</p>
+<dl class="costs"><div><dt>Enactment</dt><dd>20 §</dd></div><div><dt>Monthly cost</dt><dd>50 § + 0.005 § per person</dd></div></dl>
+<table class="effects"><tbody>
+<tr><th scope="row">Air Pollution Effect</th><td>0.98 (- 2%)</td></tr>
+<tr><th scope="row">Traffic Air Pollution Effect</th><td>0.9 (- 10%)</td></tr>
+<tr><th scope="row">R§ Travel Strategy</th><td>+15 for Mass transit / -15 for cars</td></tr>
+<tr><th scope="row">R§§ Travel Strategy</th><td>+ 5 for Mass transit / -15 for cars</td></tr>
+<tr><th scope="row">R§§§ Travel Strategy</th><td>+25 for Mass transit / -25 for cars</td></tr>
+</tbody></table>
+</article>
+<article class="ordinance">
+<header><h4>Commuter Shuttle Service</h4><span class="tag">Revised</span></header>
+<p class="ordinance__summary">City funded shuttles for commuters, promoting use of mass transit. Helps reduce traffic congestion due to commuting.</p>
+<dl class="costs"><div><dt>Enactment</dt><dd>20 §</dd></div><div><dt>Monthly cost</dt><dd>50 § + 0.005 § per person</dd></div></dl>
+<table class="effects"><tbody>
+<tr><th scope="row">Air Pollution Effect</th><td>0.98 (- 2%)</td></tr>
+<tr><th scope="row">Traffic Air Pollution Effect</th><td>0.9 (- 10%)</td></tr>
+<tr><th scope="row">R§ Travel Strategy</th><td>+15 for Mass transit / -15 for fastest route</td></tr>
+<tr><th scope="row">R§§ Travel Strategy</th><td>+25 for Mass transit / -25 for fastest route</td></tr>
+<tr><th scope="row">R§§§ Travel Strategy</th><td>+15 for Mass transit / -15 for fastest route</td></tr>
+</tbody></table>
+</article>
 </div>
-
-<div class="bannerfull"><a name="installation"></a>
-<h4>&nbsp;DLL Dependencies</h4>
-
+</section>
+<section class="group" aria-labelledby="g-utilities">
+<h3 id="g-utilities">Utilities <span class="count">2</span></h3>
+<p class="group__sub">Power and water consumption.</p>
+<div class="grid">
+<article class="ordinance">
+<header><h4>Power Conservation Act</h4><span class="tag">Revised</span></header>
+<p class="ordinance__summary">City funded program promoting the conservation of power. Reduces power consumption city-wide.</p>
+<dl class="costs"><div><dt>Enactment</dt><dd>20 §</dd></div><div><dt>Monthly cost</dt><dd>0 § + 0.005 § per person</dd></div></dl>
+<table class="effects"><tbody>
+<tr><th scope="row">Power Reduction Effect</th><td>0.75 (- 25%)</td></tr>
+<tr><th scope="row">I-D Demand Effect</th><td>0.98 (- 2%)</td></tr>
+<tr><th scope="row">I-M Demand Effect</th><td>0.98 (- 2%)</td></tr>
+<tr><th scope="row">I-Ht Demand Effect</th><td>1.02 (+ 2%)</td></tr>
+<tr><th scope="row">Mayor Rating</th><td>-2</td></tr>
+</tbody></table>
+</article>
+<article class="ordinance">
+<header><h4>Water Conservation Program</h4><span class="tag">Revised</span></header>
+<p class="ordinance__summary">City funded program promoting the conservation of water. Reduces water consumption city-wide and, therefore, the load on the city&#x27;s water system.</p>
+<dl class="costs"><div><dt>Enactment</dt><dd>10 §</dd></div><div><dt>Monthly cost</dt><dd>50 § + 0.005 § per person</dd></div></dl>
+<table class="effects"><tbody>
+<tr><th scope="row">Water Use Reduction</th><td>0.75 (- 25%)</td></tr>
+<tr><th scope="row">I-Ag Demand Effect</th><td>0.95 (- 5%)</td></tr>
+<tr><th scope="row">I-D Demand Effect</th><td>0.98 (- 2%)</td></tr>
+<tr><th scope="row">I-M Demand Effect</th><td>0.98 (- 2%)</td></tr>
+<tr><th scope="row">I-Ht Demand Effect</th><td>1.02 (+ 2%)</td></tr>
+<tr><th scope="row">Mayor Rating</th><td>-2</td></tr>
+</tbody></table>
+</article>
 </div>
-
-<div class="regtext">
-<p>In order for the contents of this package to display correctly
-by taking advantage of the new DLL Mods requires the complete
-installation of the following dependencies(the below listed
-dependencies are covering a full install;
-for dependencies for individual collections see the <a href="#Contents">list of contents</a> secion):</p>
-
-<ul>
-
-
-
-
-
-      <li><a target="Custom Ordinance Exemplar Host DLL" href="https://community.simtropolis.com/files/file/36860-custom-ordinance-exemplar-host-dll/" title="SC4CustomOrdinanceHost.dll">Custom Ordinance Exemplar Host DLL</a>
-- This file is necessary for the correct functioning of new ordinances�
-    <p><span style="color: rgb(204, 0, 0);">Compatible
-only with the digital version (1.1.641) of SimCity 4 (Microsfot Windows
-and Linux only).</span><br>
-  
-      </p>
-
-     </li>
-	 
-	 <li><a target="Submenu DLL" href="https://community.simtropolis.com/files/file/36142-submenus-dll/" title="memo.submenus.dll">Submenu DLL</a>
-- this file is needed to run Exemplar Patch
-    <p><span style="color: rgb(204, 0, 0);">Compatible
-only with the digital version (1.1.641) of SimCity 4 (Microsfot Windows
-and Linux only).</span><br>
-
-    </p>
-
-  </li>
-
-</ul>
-
+</section>
+<section class="group" aria-labelledby="g-health">
+<h3 id="g-health">Health, education &amp; safety <span class="count">7</span></h3>
+<p class="group__sub">Health, schooling, fire and crime.</p>
+<div class="grid">
+<article class="ordinance">
+<header><h4>Free Clinic Program</h4><span class="tag">Revised</span></header>
+<p class="ordinance__summary">City funded program to bring health services to the needy. Will improve the health of your most needy Sims.</p>
+<dl class="costs"><div><dt>Enactment</dt><dd>10 §</dd></div><div><dt>Monthly cost</dt><dd>150 § + 0.005 § per 1 § funding of Medical Clinics</dd></div></dl>
+<table class="effects"><tbody>
+<tr><th scope="row">Health Quotient Boost Effect</th><td>115 (+ 15%)</td></tr>
+<tr><th scope="row">Health Quotient Decay Effect</th><td>200 (+100%)</td></tr>
+<tr><th scope="row">Health Capacity Effect</th><td>115 (+ 15%)</td></tr>
+<tr><th scope="row">Health Coverage Radius Effect</th><td>115 (+ 15%)</td></tr>
+</tbody></table>
+</article>
+<article class="ordinance">
+<header><h4>Community CPR Training Program</h4><span class="tag">Revised</span></header>
+<p class="ordinance__summary">Program that provides funding for community instruction in CPR, can improve the health and well being of your Sims.</p>
+<dl class="costs"><div><dt>Enactment</dt><dd>—</dd></div><div><dt>Monthly cost</dt><dd>—</dd></div></dl>
+</article>
+<article class="ordinance">
+<header><h4>Pro-Reading Campaign</h4><span class="tag">Revised</span></header>
+<p class="ordinance__summary">Promotional campaign that increases city funding for libraries and schools. Improves the impact of these institutions on the education of your city&#x27;s Sims.</p>
+<dl class="costs"><div><dt>Enactment</dt><dd>10 §</dd></div><div><dt>Monthly cost</dt><dd>150 § + 0.005 § per 1 § funding of Libraries</dd></div></dl>
+<table class="effects"><tbody>
+<tr><th scope="row">School EQ Boost Effect</th><td>115 (+ 15%)</td></tr>
+<tr><th scope="row">School Quotient Decay Effect</th><td>200 (+100%)</td></tr>
+<tr><th scope="row">School Capacity Effect</th><td>115 (+ 15%)</td></tr>
+<tr><th scope="row">School Coverage Radius % Effect</th><td>115 (+ 15%)</td></tr>
+</tbody></table>
+</article>
+<article class="ordinance">
+<header><h4>Smoke Detector Program</h4><span class="tag">Revised</span></header>
+<p class="ordinance__summary">City assisted and monitored installation of smoke detectors in every building. This increases the effectiveness of your fire departments.</p>
+<dl class="costs"><div><dt>Enactment</dt><dd>10 §</dd></div><div><dt>Monthly cost</dt><dd>0 § + 0.002 § per person</dd></div></dl>
+<table class="effects"><tbody>
+<tr><th scope="row">Flammability Effect</th><td>0.5 (- 50%)</td></tr>
+<tr><th scope="row">Health Quotient Boost Effect</th><td>102 (+ 2%)</td></tr>
+<tr><th scope="row">I-M Demand Effect</th><td>1.02 (+ 2%)</td></tr>
+</tbody></table>
+</article>
+<article class="ordinance">
+<header><h4>Neighborhood Watch Program</h4><span class="tag">Revised</span></header>
+<p class="ordinance__summary">City funded program to educate and respond to neighborhood crime prevention advocates. Increases crime reduction effectiveness in your city.</p>
+<dl class="costs"><div><dt>Enactment</dt><dd>10 §</dd></div><div><dt>Monthly cost</dt><dd>100 § + 0.001 § per person</dd></div></dl>
+<table class="effects"><tbody>
+<tr><th scope="row">Crime Effect</th><td>0.80 (- 20%)</td></tr>
+</tbody></table>
+<p class="requires"><span class="tag tag--req">Police station required</span></p>
+</article>
+<article class="ordinance">
+<header><h4>Junior Sports Programs</h4><span class="tag">Revised</span></header>
+<p class="ordinance__summary">City funded program to bring sports to the youth of the city. Helps reduce crime and increase the effectiveness of the city&#x27;s schools.</p>
+<dl class="costs"><div><dt>Enactment</dt><dd>20 §</dd></div><div><dt>Monthly cost</dt><dd>100 § + 0.003 § per 1 § funding of Parks</dd></div></dl>
+<table class="effects"><tbody>
+<tr><th scope="row">Crime Effect</th><td>0.85 (- 15%)</td></tr>
+</tbody></table>
+<p class="requires"><span class="tag tag--req">Park required</span></p>
+</article>
+<article class="ordinance">
+<header><h4>Youth Curfew Act</h4><span class="tag">Revised</span></header>
+<p class="ordinance__summary">City enforced youth curfew program. An extreme measure for reducing crime in the city.</p>
+<dl class="costs"><div><dt>Enactment</dt><dd>10 §</dd></div><div><dt>Monthly cost</dt><dd>250 § + 0.004 § per person</dd></div></dl>
+<table class="effects"><tbody>
+<tr><th scope="row">Flammability Effect</th><td>110 (+ 10%)</td></tr>
+<tr><th scope="row">School EQ Boost Effect</th><td>90 (- 10%)</td></tr>
+<tr><th scope="row">Health Quotient Boost Effect</th><td>90 (- 10%)</td></tr>
+<tr><th scope="row">Crime Effect</th><td>0.30 (- 70%)</td></tr>
+<tr><th scope="row">Mayor Rating</th><td>-25</td></tr>
+</tbody></table>
+</article>
 </div>
-
-<div class="bannerfull"><a name="installation"></a>
-<h4>&nbsp;Dependencies</h4>
-
-
+</section>
+<section class="group" aria-labelledby="g-economy">
+<h3 id="g-economy">Economy <span class="count">1</span></h3>
+<p class="group__sub">Commercial demand and tourism.</p>
+<div class="grid">
+<article class="ordinance">
+<header><h4>Tourism Promotion Program</h4><span class="tag">Revised</span></header>
+<p class="ordinance__summary">Promotion campaign targeted at increasing tourism. Commercial services appreciate the investment.</p>
+<dl class="costs"><div><dt>Enactment</dt><dd>10 §</dd></div><div><dt>Monthly cost</dt><dd>250 § + 0.01 § per 1 § funding of Landmarks</dd></div></dl>
+<table class="effects"><tbody>
+<tr><th scope="row">Cs§ Demand Effect</th><td>1.05 (+ 5%)</td></tr>
+<tr><th scope="row">Cs§§ Demand Effect</th><td>1.05 (+ 5%)</td></tr>
+<tr><th scope="row">Cs§§§ Demand Effect</th><td>1.05 (+ 5%)</td></tr>
+</tbody></table>
+</article>
 </div>
-
-
-<div class="regtext">
-<p>The following files are required in order for the contents of
-this package to appear correctly (i.e., no "brown boxes" or missing
-textures) (the below listed dependencies are covering a full install;
-for dependencies for individual collections see the <a href="#Contents">list of contents</a> secion):</p>
-
-
-<ul>
-
-<li>NONE</li>
-
-</ul>
-
-</div>
-
-<div class="bannerfull"><a name="credits"></a>
-<h4>&nbsp;Credits</h4>
-
-
-
-
-
-</div>
-
-
-
-
-
-<div class="regtext">
-<p>The following SimCity 4 community members contributed models,
-textures, and modding support to this collection:</p>
-
-
-
-
-
-<ul>
-
-
-
-
-
-  <li>Ulisse Wolf</li>
-  
-  <li>Tyberius06</li>  
-  
-  <li>Cyclone Boom</li>
-
-  <li>CorinaMarie</li>  
-  
-  <li>InvisiChem</li>
-  
-  <li>Indisguise</li>
-  
-  <li>BarbyW</li>
-  
-  <li>Wouanagaine</li>
-  
-  <li>JMyers2043</li>
-  
-  <li>Shoreman905</li>
-  
-  <li>Rayden</li>
-  
-  <li>MAS71</li>
-  
-  <li>Jplumbley</li>
-  
-  <li>Andreas</li>
-  
-  <li>Callagrafx</li>
-  
-  <li>Tropod</li>
-  
-  <li>RippleJet</li>
-  
-  <li>Tag one</li>
-  
-  <li>Memo33</li>
-
-  <li>Dragonsteincole</li>
-  
-  <li>xBlaze89x</li>
-  
-  <li>paeng</li>
-  
-  <li>Pegasus</li>
-  
-  <li>MasterDwaine (Original author of Ordinance Overhaul Mod)</li>
-
-</ul>
-
-
-
-
-
-<p>This package was assembled by Ulisse Wolf.</p>
-
-
-
-
-
-<h5 class="leftheading">Special Thanks</h5>
-
-
-
-
-
-<p>Webmaster &amp; administration staff at SC4Evermore and
-SC4 Devotion.</p>
-
-
-
-
-
-<p>And possibly others who may not have been mentioned. If your
-name has been forgotten or you're not on the list, then drop us a line,
-as it has been difficult to keep track of anyone/everyone that may of
-helped somewhere along the lines.</p>
-
-
-
-
-
-<p>And to the community itself, we would also like to thank you
-for your support, making mods such as this possible too. We're still at
-it after <strong>20 years</strong> thanks to you!</p>
-
-
-
-
-
-<p>And last but not least, a thanks for the Maxis individuals
-too, for the [paid] work that they did. ;-)</p>
-
-
-
-
-
-</div>
-
-
-
-
-
-
-<div class="footer">
-<p>&nbsp;&copy;2025 SC4Evermore and Simtropolis</p>
-
-
-
-
-
-</div>
-
-
-
-
-
-</div>
-
-
-
-
-
-</div>
-
-
-
-
+</section>
+</section>
+
+<section id="requirements">
+  <h2>Requirements</h2>
+  <p>The following DLL plugins must be installed for the contents of this package to work correctly. Both are compatible only with the digital version (1.1.641) of SimCity 4 on Windows and Linux.</p>
+  <div class="deps">
+    <a class="dep" href="https://community.simtropolis.com/files/file/36860-custom-ordinance-exemplar-host-dll/" target="_blank" rel="noopener">
+      <span class="dep__name">Custom Ordinance Exemplar Host DLL</span>
+      <span class="dep__file">SC4CustomOrdinanceHost.dll</span>
+      <span class="dep__desc">Required for the new ordinances to work.</span>
+    </a>
+    <a class="dep" href="https://community.simtropolis.com/files/file/36142-submenus-dll/" target="_blank" rel="noopener">
+      <span class="dep__name">Submenus DLL</span>
+      <span class="dep__file">memo.submenus.dll</span>
+      <span class="dep__desc">Required to run Exemplar Patch.</span>
+    </a>
+  </div>
+  <p>No other dependencies are required: the package has no models or textures, so it cannot cause brown boxes.</p>
+</section>
+
+<section id="installation">
+  <h2>Installation</h2>
+  <ol class="steps">
+    <li>
+      <h3>Install the dependencies</h3>
+      <p>Make sure both DLLs listed under <a href="#requirements">Requirements</a> are in your Plugins folder.</p>
+    </li>
+    <li>
+      <h3>Remove previous versions</h3>
+      <p>Delete any older version of this mod from your plugins. Using <a href="https://community.simtropolis.com/files/file/35790-sc4-cleanitol/" target="_blank" rel="noopener">SC4 Cleanitol</a> by nos.17 (or the older <a href="https://www.sc4evermore.com/index.php/downloads/download/30-gameplay-utilities/18-bsc-cleanitol" target="_blank" rel="noopener">BSC Cleanitol</a>) is highly recommended.</p>
+    </li>
+    <li>
+      <h3>Extract the archive</h3>
+      <p>Extract the <code>a_CAM</code> folder into:</p>
+      <pre><code>Documents\SimCity 4\Plugins\140-ordinances</code></pre>
+      <p>or the equivalent folder if you use a custom Plugins location.</p>
+    </li>
+    <li>
+      <h3>Start the game</h3>
+      <p>Open the ordinances from the Budget panel: the revised and new ordinances are listed with their updated descriptions.</p>
+    </li>
+  </ol>
+</section>
+
+<section id="credits">
+  <h2>Credits</h2>
+  <p>The following SimCity 4 community members contributed models, textures and modding support to this collection:</p>
+  <ul class="credits">
+<li>Ulisse Wolf</li>
+<li>Tyberius06</li>
+<li>Cyclone Boom</li>
+<li>CorinaMarie</li>
+<li>InvisiChem</li>
+<li>Indisguise</li>
+<li>BarbyW</li>
+<li>Wouanagaine</li>
+<li>JMyers2043</li>
+<li>Shoreman905</li>
+<li>Rayden</li>
+<li>MAS71</li>
+<li>Jplumbley</li>
+<li>Andreas</li>
+<li>Callagrafx</li>
+<li>Tropod</li>
+<li>RippleJet</li>
+<li>Tag one</li>
+<li>Memo33</li>
+<li>Dragonsteincole</li>
+<li>xBlaze89x</li>
+<li>paeng</li>
+<li>Pegasus</li>
+  </ul>
+  <p>Special thanks to <strong>MasterDwaine</strong>, original author of the Ordinance Overhaul Mod. This package was assembled by <strong>Ulisse Wolf</strong>.</p>
+
+  <h3>Special thanks</h3>
+  <p>To the webmasters and administration staff of SC4Evermore, Simtropolis and SC4 Devotion, and to everyone who may have helped along the way without being mentioned: if your name is missing, please let us know.</p>
+  <p>To the community itself, for the support that makes mods like this possible. We are still at it after <strong>20 years</strong> thanks to you! And last but not least, to the people at Maxis for the work they did.</p>
+</section>
+
+<section id="license">
+  <h2>License</h2>
+  <p>Colossus Addon Mod – Ordinances is released under the <a href="https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html" target="_blank" rel="noopener">GNU Lesser General Public License v2.1</a>. The readable source and the issue tracker are on <a href="https://github.com/CAMTeam/Colossus-Addon-Mod-Ordinances" target="_blank" rel="noopener">GitHub</a>.</p>
+  <p>This pack may receive updates: please get the latest version from the official sources, so that support and updates reach every player.</p>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <p>© 2025 SC4Evermore and Simtropolis</p>
+    <p class="muted">SimCity 4 is a trademark of Electronic Arts Inc. This project is not affiliated with or endorsed by Electronic Arts or Maxis.</p>
+  </div>
+</footer>
 
 </body>
 </html>
