@@ -2,9 +2,9 @@ City funded promotion of trash presort resulting in more efficient garbage dispo
 Monthly Cost : 150 § + 0.003 § per 1 § funding of Recycling  ||  Water Pollution : 0.9 (- 10%)  ||  Garbage Effect : 0.85 (- 15%)  ||  Recycling center required
 Effects :
 Enactment Cost :
-20 §
+150 §
 Retractment Cost :
-10 §
+50 §
 Monthly Cost :
 150 § + 0.003 § per 1 § funding of Recycling
 Water Pollution :

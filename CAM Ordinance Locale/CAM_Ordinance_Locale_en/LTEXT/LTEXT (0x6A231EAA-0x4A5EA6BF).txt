@@ -1,1 +1,13 @@
 Program that provides funding for community instruction in CPR, can improve the health and well being of your Sims.
+Monthly Cost : 50 § + 0.005 § per person  ||  Health Quotient Boost Effect : 150 (+ 50%)  ||  School EQ Boost Effect : 110 (+ 10%)
+Effects :
+Enactment Cost :
+10 §
+Retractment Cost :
+10 §
+Monthly Cost :
+50 § + 0.005 § per person
+Health Quotient Boost Effect :
+150 (+ 50%)
+School EQ Boost Effect :
+110 (+ 10%)
