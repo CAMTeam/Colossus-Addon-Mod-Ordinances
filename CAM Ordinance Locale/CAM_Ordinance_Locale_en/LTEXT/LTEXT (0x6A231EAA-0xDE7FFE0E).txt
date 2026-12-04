@@ -1,0 +1,18 @@
+Program to increase the city's income and discouraging sims to take cars by installing parking meters in various areas.  
+Monthly Income : 0 § + 0.015 § per person  ||  Traffic Air Pollution Effect : 1.05 (+ 5%)  ||  R§ Travel Strategy : +5 for Mass transit / -5 for cars  ||  R§§ Travel Strategy : +5 for Mass transit / -5 for cars  ||  R§§§ Travel Strategy : +5 for Mass transit / -5 for cars  ||  Mayor Rating : -10
+Enactment Cost :
+10 §
+Retractment Cost :
+10 §
+Monthly Income :
+0 § + 0.015 § per person
+Traffic Air Pollution Effect :
+1.05 (+ 5%)
+R§ Travel Strategy :
++5 for Mass transit / -5 for cars
+R§§ Travel Strategy :
++5 for Mass transit / -5 for cars
+R§§§ Travel Strategy :
++5 for Mass transit / -5 for cars
+Mayor Rating :
+-10

@@ -1,0 +1,15 @@
+City enforced program limiting the paper waste created by businesses.  Reduces the amount of garbage output.
+Monthly Cost : 20 § + 0.0035 § per person  ||  Garbage Effect : 0.85 (- 15%)  ||  Co§§ Demand Effect : 0.99 (- 1%)  ||  Co§§§ Demand Effect : 0.99 (- 1%)
+Effects :
+Enactment Cost :
+20 §
+Retractment Cost :
+10 §
+Monthly Cost :
+20 § + 0.0035 § per person
+Garbage Effect :
+0.85 (- 15%)
+Co§§ Demand Effect :
+0.99 (- 1%)
+Co§§§ Demand Effect :
+0.99 (- 1%)

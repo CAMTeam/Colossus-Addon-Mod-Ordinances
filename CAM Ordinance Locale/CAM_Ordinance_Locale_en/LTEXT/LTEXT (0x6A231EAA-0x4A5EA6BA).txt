@@ -1,0 +1,14 @@
+City funded promotion of trash presort resulting in more efficient garbage disposal. Lowers quantity of garbage taken to landfills or waste to energy plants. A city recycling plant is necessary for this ordinance.
+Monthly Cost : 150 § + 0.003 § per 1 § funding of Recycling  ||  Water Pollution : 0.9 (- 10%)  ||  Garbage Effect : 0.85 (- 15%)  ||  Recycling center required
+Effects :
+Enactment Cost :
+20 §
+Retractment Cost :
+10 §
+Monthly Cost :
+150 § + 0.003 § per 1 § funding of Recycling
+Water Pollution :
+0.9 (- 10%)
+Garbage Effect :
+0.85 (- 15%)
+Recycling center required

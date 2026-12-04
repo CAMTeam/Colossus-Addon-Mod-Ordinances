@@ -1,0 +1,15 @@
+Promotion campaign targeted at increasing tourism.  Commercial services appreciate the investment.
+Monthly Cost : 250 § + 0.01 § per 1 § funding of Landmarks  ||  Cs§ Demand Effect : 1.05 (+ 5%)  ||  Cs§§ Demand Effect : 1.05 (+ 5%)  ||  Cs§§§ Demand Effect : 1.05 (+ 5%)
+Effects :
+Enactment Cost :
+10 §
+Retractment Cost :
+10 §
+Monthly Cost :
+250 § + 0.01 § per 1 § funding of Landmarks
+Cs§ Demand Effect :
+1.05 (+ 5%)
+Cs§§ Demand Effect :
+1.05 (+ 5%)
+Cs§§§ Demand Effect :
+1.05 (+ 5%)
