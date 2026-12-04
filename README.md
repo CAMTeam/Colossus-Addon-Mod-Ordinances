@@ -185,13 +185,13 @@ into `master`, then tag the merge commit and push the tag:
 
 ```sh
 git checkout master && git merge staging && git push origin master
-git tag v3.3.1 && git push origin v3.3.1
+git tag v3.3.2 && git push origin v3.3.2
 ```
 
 Anyone can check a download:
 
 ```sh
-gh attestation verify Colossus_Addon_Mod_-_Ordinances_V_3.3.1.zip --repo CAMTeam/Colossus-Addon-Mod-Ordinances \
+gh attestation verify Colossus_Addon_Mod_-_Ordinances_V_3.3.2.zip --repo CAMTeam/Colossus-Addon-Mod-Ordinances \
   --deny-self-hosted-runners --signer-repo memo33/sc4-dll-actions \
   --signer-digest c7aa3d2d748a9bd52a573a79f1f6ba78dde6f25f
 ```

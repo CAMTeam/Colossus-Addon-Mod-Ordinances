@@ -1,5 +1,13 @@
 # Changelog
 
+## 3.3.2
+
+No change to the mod's files: the `.dat` files are the same as in 3.3.1.
+
+### Changed
+
+- The sc4pac workflow pins every action to a full commit SHA, including the ones the sc4pac release action calls inside, as the organization requires. Releases now update the [sc4pac](https://memo33.github.io/sc4pac/) package automatically.
+
 ## 3.3.1
 
 Data fixes found by the [data check](https://camteam.github.io/docs/tech-specs/ordinances/data-check/) of 3.3.0.
