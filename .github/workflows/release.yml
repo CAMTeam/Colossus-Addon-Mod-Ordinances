@@ -1,0 +1,111 @@
+name: Release
+
+# Builds the .dat packages from the text sources and publishes the release archive.
+# Runs only when commits land on master (e.g. when staging is merged into master).
+on:
+  push:
+    branches:
+      - master
+
+permissions:
+  contents: write
+
+concurrency:
+  group: release
+  cancel-in-progress: false
+
+jobs:
+  release:
+    name: Build and publish release
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
+      - name: Read version
+        id: version
+        run: |
+          VERSION="$(tr -d '[:space:]' < VERSION)"
+          if [ -z "$VERSION" ]; then
+            echo "::error file=VERSION::VERSION file is empty"
+            exit 1
+          fi
+          {
+            echo "version=$VERSION"
+            echo "tag=v$VERSION"
+            echo "folder=Colossus Addon Mod - Ordinances (V $VERSION)"
+            echo "archive=Colossus_Addon_Mod_-_Ordinances_V_$VERSION.zip"
+          } >> "$GITHUB_OUTPUT"
+
+      - name: Check whether the release already exists
+        id: exists
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ steps.version.outputs.tag }}
+        run: |
+          if gh release view "$TAG" > /dev/null 2>&1; then
+            echo "::warning::Release $TAG already exists. Bump the VERSION file to publish a new release."
+            echo "exists=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "exists=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Build .dat files
+        run: python tools/build_dat.py
+
+      - name: Assemble release folder
+        env:
+          FOLDER: ${{ steps.version.outputs.folder }}
+        run: |
+          mkdir -p "dist/$FOLDER"
+          cp -R build/a_CAM "dist/$FOLDER/"
+          cp -R package/. "dist/$FOLDER/"
+          find dist -type f -exec ls -l {} +
+
+      - name: Create zip archive
+        env:
+          FOLDER: ${{ steps.version.outputs.folder }}
+          ARCHIVE: ${{ steps.version.outputs.archive }}
+        working-directory: dist
+        run: |
+          # Same layout and entry order as the hand-made archives: one top folder,
+          # folders listed before their contents, names in byte order.
+          find "$FOLDER" | LC_ALL=C sort | zip -X -9 -@ "$ARCHIVE"
+          unzip -l "$ARCHIVE"
+
+      - name: Upload archive as workflow artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ steps.version.outputs.archive }}
+          path: dist/${{ steps.version.outputs.archive }}
+          compression-level: 0
+
+      - name: Publish GitHub release
+        if: steps.exists.outputs.exists == 'false'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ steps.version.outputs.tag }}
+          VERSION: ${{ steps.version.outputs.version }}
+          ARCHIVE: ${{ steps.version.outputs.archive }}
+        run: |
+          cat > notes.md <<EOF
+          ## Colossus Addon Mod - Ordinances $VERSION
+
+          Extract the \`a_CAM\` folder from the archive into \`Documents\\SimCity 4\\Plugins\`
+          (or your custom Plugins folder) and remove any previous version of the mod.
+
+          Requires the digital version (1.1.641) of SimCity 4, the
+          [Custom Ordinance Exemplar Host DLL](https://community.simtropolis.com/files/file/36860-custom-ordinance-exemplar-host-dll/)
+          and the [Submenus DLL](https://community.simtropolis.com/files/file/36142-submenus-dll/).
+          EOF
+          gh release create "$TAG" "dist/$ARCHIVE" \
+            --target "$GITHUB_SHA" \
+            --title "Colossus Addon Mod - Ordinances $VERSION" \
+            --notes-file notes.md \
+            --generate-notes
