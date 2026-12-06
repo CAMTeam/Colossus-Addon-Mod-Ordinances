@@ -1,0 +1,18 @@
+Programa financiado pela câmara municipal para levar cuidados de saúde aos mais necessitados.  Melhora a saúde dos seus Sims mais necessitados.
+Custo mensal : 150 § + 0.005 § por cada 1 § de verba para as clínicas  ||  Aumento do quociente de saúde : 115 (+ 15%)  ||  Descida do quociente de saúde : 200 (+100%)  ||  Efeito na capacidade de saúde : 115 (+ 15%)  ||  Efeito no raio de cobertura de saúde : 115 (+ 15%)
+Efeitos :
+Custo de aprovação :
+150 §
+Custo de revogação :
+50 §
+Custo mensal :
+150 § + 0.005 § por cada 1 § de verba para as clínicas
+Aumento do quociente de saúde :
+115 (+ 15%)
+Descida do quociente de saúde :
+200 (+100%)
+Efeito na capacidade de saúde :
+115 (+ 15%)
+Efeito no raio de cobertura de saúde :
+115 (+ 15%)
+

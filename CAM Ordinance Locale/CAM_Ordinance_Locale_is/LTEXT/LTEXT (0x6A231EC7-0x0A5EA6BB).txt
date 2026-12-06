@@ -1,0 +1,15 @@
+Uppsetning reykskynjara í hverri byggingu með stuðningi og eftirliti borgarinnar.  Eykur skilvirkni slökkvistöðva.
+Mánaðarlegur kostnaður : 0 § + 0.002 § á íbúa  ||  Áhrif á eldhættu : 0.5 (- 50%)  ||  Hækkun heilsuvísitölu : 102 (+ 2%)  ||  Áhrif á I-M-eftirspurn : 1.02 (+ 2%)
+Áhrif :
+Kostnaður við setningu :
+150 §
+Kostnaður við afnám :
+25 §
+Mánaðarlegur kostnaður :
+0 § + 0.002 § á íbúa
+Áhrif á eldhættu :
+0.5 (- 50%)
+Hækkun heilsuvísitölu :
+102 (+ 2%)
+Áhrif á I-M-eftirspurn :
+1.02 (+ 2%)

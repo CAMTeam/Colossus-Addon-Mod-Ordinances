@@ -1,0 +1,16 @@
+Urbem tuam regionem sine vi atomica declarat.  Officinae atomicae aedificari non possunt et quae sunt claudentur.  Naturae defensores hoc amant.
+Sumptus menstruus : 50 § + 0.001 § in singulos cives  ||  Effectus in postulationem I-Ag : 1.05 (+ 5%)  ||  Effectus in postulationem I-Ht : 0.9 (- 10%)  ||  Gratia praefecti urbis : +5
+Effectus :
+Sumptus sanciendi :
+0 §
+Sumptus abrogandi :
+100 §
+Sumptus menstruus :
+50 § + 0.001 § in singulos cives
+Effectus in postulationem I-Ag :
+1.05 (+ 5%)
+Effectus in postulationem I-Ht :
+0.9 (- 10%)
+Gratia praefecti urbis :
++5
+Officinae atomicae non praesto

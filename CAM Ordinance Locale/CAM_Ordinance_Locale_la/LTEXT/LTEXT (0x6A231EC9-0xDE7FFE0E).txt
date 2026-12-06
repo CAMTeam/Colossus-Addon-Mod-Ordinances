@@ -1,0 +1,19 @@
+Consilium quod reditus urbis auget et Sims a vehiculis deterret, horologiis stationis in variis locis positis.
+Reditus menstruus : 0 § + 0.015 § in singulos cives  ||  Effectus in fumum vehiculorum : 1.05 (+ 5%)  ||  Ratio itineris R§ : +5 vehiculis publicis / -5 vehiculis privatis  ||  Ratio itineris R§§ : +5 vehiculis publicis / -5 vehiculis privatis  ||  Ratio itineris R§§§ : +5 vehiculis publicis / -5 vehiculis privatis  ||  Gratia praefecti urbis : -10
+Effectus :
+Sumptus sanciendi :
+150 §
+Sumptus abrogandi :
+0 §
+Reditus menstruus :
+0 § + 0.015 § in singulos cives
+Effectus in fumum vehiculorum :
+1.05 (+ 5%)
+Ratio itineris R§ :
++5 vehiculis publicis / -5 vehiculis privatis
+Ratio itineris R§§ :
++5 vehiculis publicis / -5 vehiculis privatis
+Ratio itineris R§§§ :
++5 vehiculis publicis / -5 vehiculis privatis
+Gratia praefecti urbis :
+-10

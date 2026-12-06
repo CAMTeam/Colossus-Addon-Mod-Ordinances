@@ -1,0 +1,17 @@
+Programa financiado por el ayuntamiento para reducir las emisiones contaminantes de los coches.  Disminuye la contaminación del aire en las ciudades más congestionadas.
+Coste mensual : 50 § + 0.004 § por habitante  ||  Efecto en la contaminación del aire : 0.95 (- 5%)  ||  Efecto en la contaminación del tráfico : 0.9 (-10%)  ||  Aumento del cociente de salud : 102 (+ 2%)  ||  Popularidad del alcalde : +2
+Efectos :
+Coste de aprobación :
+200 §
+Coste de derogación :
+100 §
+Coste mensual :
+50 § + 0.004 § por habitante
+Efecto en la contaminación del aire :
+0.95 (- 5%)
+Efecto en la contaminación del tráfico :
+0.9 (-10%)
+Aumento del cociente de salud :
+102 (+ 2%)
+Popularidad del alcalde :
++2

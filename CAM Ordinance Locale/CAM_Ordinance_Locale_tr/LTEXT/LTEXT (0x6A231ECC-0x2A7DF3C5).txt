@@ -1,0 +1,21 @@
+Su tasarrufunu teşvik eden, şehrin finanse ettiği program.  Şehir genelinde su tüketimini ve dolayısıyla su şebekesinin yükünü azaltır.
+Aylık maliyet : 50 § + kişi başına 0.005 §  ||  Su tüketiminde azalma : 0.75 (- 25%)  ||  I-Ag talebine etkisi : 0.95 (- 5%)  ||  I-D talebine etkisi : 0.98 (- 2%)  ||  I-M talebine etkisi : 0.98 (- 2%)  ||  I-Ht talebine etkisi : 1.02 (+ 2%)  ||  Belediye başkanının popülerliği : -2
+Etkiler :
+Yürürlüğe koyma maliyeti :
+1000 §
+Kaldırma maliyeti :
+150 §
+Aylık maliyet :
+50 § + kişi başına 0.005 §
+Su tüketiminde azalma :
+0.75 (- 25%)
+I-Ag talebine etkisi :
+0.95 (- 5%)
+I-D talebine etkisi :
+0.98 (- 2%)
+I-M talebine etkisi :
+0.98 (- 2%)
+I-Ht talebine etkisi :
+1.02 (+ 2%)
+Belediye başkanının popülerliği :
+-2

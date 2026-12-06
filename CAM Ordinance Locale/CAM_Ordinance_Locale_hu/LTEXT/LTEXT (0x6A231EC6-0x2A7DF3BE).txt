@@ -1,0 +1,19 @@
+A város által finanszírozott kampány, amely arra ösztönzi a simeket, hogy közösen autózzanak munkába.  Segíthet csökkenteni az ingázás okozta dugókat.
+Havi költség : 50 § + 0.005 § lakosonként  ||  Hatás a légszennyezésre : 0.98 (- 2%)  ||  Hatás a közlekedési légszennyezésre : 0.9 (- 10%)  ||  R§ közlekedési mód : +15 tömegközlekedésre / -15 autóra  ||  R§§ közlekedési mód : +15 tömegközlekedésre / -15 autóra  ||  R§§§ közlekedési mód : +25 tömegközlekedésre / -25 autóra
+Hatások :
+Bevezetés költsége :
+800 §
+Visszavonás költsége :
+100 §
+Havi költség :
+50 § + 0.005 § lakosonként
+Hatás a légszennyezésre :
+0.98 (- 2%)
+Hatás a közlekedési légszennyezésre :
+0.9 (- 10%)
+R§ közlekedési mód :
++15 tömegközlekedésre / -15 autóra
+R§§ közlekedési mód :
++15 tömegközlekedésre / -15 autóra
+R§§§ közlekedési mód :
++25 tömegközlekedésre / -25 autóra

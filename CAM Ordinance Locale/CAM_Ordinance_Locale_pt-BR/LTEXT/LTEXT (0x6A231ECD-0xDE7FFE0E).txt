@@ -1,0 +1,19 @@
+Programa que aumenta a receita da cidade e desestimula os Sims a usar o carro, instalando parquímetros em várias áreas.
+Receita mensal : 0 § + 0.015 § por habitante  ||  Efeito na poluição do trânsito : 1.05 (+ 5%)  ||  Estratégia de transporte R§ : +5 para transporte público / -5 para carros  ||  Estratégia de transporte R§§ : +5 para transporte público / -5 para carros  ||  Estratégia de transporte R§§§ : +5 para transporte público / -5 para carros  ||  Popularidade do prefeito : -10
+Efeitos :
+Custo de implantação :
+150 §
+Custo de revogação :
+0 §
+Receita mensal :
+0 § + 0.015 § por habitante
+Efeito na poluição do trânsito :
+1.05 (+ 5%)
+Estratégia de transporte R§ :
++5 para transporte público / -5 para carros
+Estratégia de transporte R§§ :
++5 para transporte público / -5 para carros
+Estratégia de transporte R§§§ :
++5 para transporte público / -5 para carros
+Popularidade do prefeito :
+-10

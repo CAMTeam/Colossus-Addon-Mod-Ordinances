@@ -1,0 +1,19 @@
+Von der Stadt finanzierte Shuttlebusse für Pendler, die den Nahverkehr fördern.  Hilft, den Pendlerverkehr zu verringern.
+Monatliche Kosten : 50 § + 0.005 § pro Einwohner  ||  Auswirkung auf Luftverschmutzung : 0.98 (- 2%)  ||  Auswirkung auf Verkehrsabgase : 0.9 (- 10%)  ||  R§-Verkehrsmittelwahl : +15 für Nahverkehr / -15 für schnellste Route  ||  R§§-Verkehrsmittelwahl : +25 für Nahverkehr / -25 für schnellste Route  ||  R§§§-Verkehrsmittelwahl : +15 für Nahverkehr / -15 für schnellste Route
+Auswirkungen :
+Einführungskosten :
+800 §
+Aufhebungskosten :
+100 §
+Monatliche Kosten :
+50 § + 0.005 § pro Einwohner
+Auswirkung auf Luftverschmutzung :
+0.98 (- 2%)
+Auswirkung auf Verkehrsabgase :
+0.9 (- 10%)
+R§-Verkehrsmittelwahl :
++15 für Nahverkehr / -15 für schnellste Route
+R§§-Verkehrsmittelwahl :
++25 für Nahverkehr / -25 für schnellste Route
+R§§§-Verkehrsmittelwahl :
++15 für Nahverkehr / -15 für schnellste Route

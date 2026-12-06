@@ -1,0 +1,18 @@
+Mestom financovaný program zdravotnej starostlivosti pre núdznych.  Zlepšuje zdravie najnúdznejších simov.
+Mesačné náklady : 150 § + 0.005 § za každých 1 § financovania na kliniky  ||  Zvýšenie ukazovateľa zdravia : 115 (+ 15%)  ||  Pokles ukazovateľa zdravia : 200 (+100%)  ||  Vplyv na kapacitu zdravotníctva : 115 (+ 15%)  ||  Vplyv na dosah zdravotníctva : 115 (+ 15%)
+Účinky :
+Náklady na zavedenie :
+150 §
+Náklady na zrušenie :
+50 §
+Mesačné náklady :
+150 § + 0.005 § za každých 1 § financovania na kliniky
+Zvýšenie ukazovateľa zdravia :
+115 (+ 15%)
+Pokles ukazovateľa zdravia :
+200 (+100%)
+Vplyv na kapacitu zdravotníctva :
+115 (+ 15%)
+Vplyv na dosah zdravotníctva :
+115 (+ 15%)
+

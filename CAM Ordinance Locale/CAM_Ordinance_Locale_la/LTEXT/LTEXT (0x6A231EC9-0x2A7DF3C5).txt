@@ -1,0 +1,21 @@
+Consilium ab urbe sumptum ad aquae parsimoniam promovendam.  Usum aquae per totam urbem et onus aquaeductuum minuit.
+Sumptus menstruus : 50 § + 0.005 § in singulos cives  ||  Usus aquae minutus : 0.75 (- 25%)  ||  Effectus in postulationem I-Ag : 0.95 (- 5%)  ||  Effectus in postulationem I-D : 0.98 (- 2%)  ||  Effectus in postulationem I-M : 0.98 (- 2%)  ||  Effectus in postulationem I-Ht : 1.02 (+ 2%)  ||  Gratia praefecti urbis : -2
+Effectus :
+Sumptus sanciendi :
+1000 §
+Sumptus abrogandi :
+150 §
+Sumptus menstruus :
+50 § + 0.005 § in singulos cives
+Usus aquae minutus :
+0.75 (- 25%)
+Effectus in postulationem I-Ag :
+0.95 (- 5%)
+Effectus in postulationem I-D :
+0.98 (- 2%)
+Effectus in postulationem I-M :
+0.98 (- 2%)
+Effectus in postulationem I-Ht :
+1.02 (+ 2%)
+Gratia praefecti urbis :
+-2

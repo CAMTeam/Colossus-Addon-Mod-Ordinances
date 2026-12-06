@@ -1,0 +1,18 @@
+Campaña de promoción que aumenta la financiación municipal de bibliotecas y escuelas.  Mejora el efecto de estas instituciones en la educación de tus Sims.
+Coste mensual : 150 § + 0.005 § por cada 1 § de fondos para las bibliotecas  ||  Aumento del CE escolar : 115 (+ 15%)  ||  Descenso del CE escolar : 200 (+100%)  ||  Efecto en la capacidad escolar : 115 (+ 15%)  ||  Efecto % en el radio de cobertura escolar : 115 (+ 15%)
+Efectos :
+Coste de aprobación :
+150 §
+Coste de derogación :
+50 §
+Coste mensual :
+150 § + 0.005 § por cada 1 § de fondos para las bibliotecas
+Aumento del CE escolar :
+115 (+ 15%)
+Descenso del CE escolar :
+200 (+100%)
+Efecto en la capacidad escolar :
+115 (+ 15%)
+Efecto % en el radio de cobertura escolar :
+115 (+ 15%)
+

@@ -1,0 +1,14 @@
+Byfinansieret program, der bringer sport ud til byens unge.  Hjælper med at mindske kriminaliteten og øger skolernes effektivitet.
+Månedlig udgift : 100 § + 0.003 § pr. 1 § bevilget til parker  ||  Virkning på kriminalitet : 0.85 (- 15%)  ||  Stigning i uddannelseskvotient : 103 (+ 3%)  ||  Kræver park
+Virkninger :
+Indførelsesomkostning :
+200 §
+Ophævelsesomkostning :
+50 §
+Månedlig udgift :
+100 § + 0.003 § pr. 1 § bevilget til parker
+Virkning på kriminalitet :
+0.85 (- 15%)
+Stigning i uddannelseskvotient :
+103 (+ 3%)
+Kræver park

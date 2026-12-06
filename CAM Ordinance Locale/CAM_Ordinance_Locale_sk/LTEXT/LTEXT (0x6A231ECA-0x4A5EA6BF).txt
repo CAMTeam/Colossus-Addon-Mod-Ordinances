@@ -1,0 +1,13 @@
+Program financujúci kurzy kardiopulmonálnej resuscitácie pre občanov; môže zlepšiť zdravie a pohodu simov.
+Mesačné náklady : 50 § + 0.005 § na obyvateľa  ||  Zvýšenie ukazovateľa zdravia : 150 (+ 50%)  ||  Zvýšenie ukazovateľa vzdelania : 110 (+ 10%)
+Účinky :
+Náklady na zavedenie :
+10 §
+Náklady na zrušenie :
+10 §
+Mesačné náklady :
+50 § + 0.005 § na obyvateľa
+Zvýšenie ukazovateľa zdravia :
+150 (+ 50%)
+Zvýšenie ukazovateľa vzdelania :
+110 (+ 10%)

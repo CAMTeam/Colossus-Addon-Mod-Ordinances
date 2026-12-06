@@ -1,0 +1,15 @@
+Programa impuesto por el ayuntamiento que limita los residuos de papel de las empresas.  Reduce la cantidad de basura generada.
+Coste mensual : 20 § + 0.0035 § por habitante  ||  Efecto en la basura : 0.85 (- 15%)  ||  Efecto en la demanda Co§§ : 0.99 (- 1%)  ||  Efecto en la demanda Co§§§ : 0.99 (- 1%)
+Efectos :
+Coste de aprobación :
+250 §
+Coste de derogación :
+50 §
+Coste mensual :
+20 § + 0.0035 § por habitante
+Efecto en la basura :
+0.85 (- 15%)
+Efecto en la demanda Co§§ :
+0.99 (- 1%)
+Efecto en la demanda Co§§§ :
+0.99 (- 1%)

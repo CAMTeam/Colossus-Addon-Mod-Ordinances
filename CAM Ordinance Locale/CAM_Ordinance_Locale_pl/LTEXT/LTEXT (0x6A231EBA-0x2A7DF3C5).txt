@@ -1,0 +1,21 @@
+Finansowany przez miasto program promujący oszczędzanie wody.  Zmniejsza zużycie wody w całym mieście, a tym samym obciążenie sieci wodociągowej.
+Koszt miesięczny : 50 § + 0.005 § na mieszkańca  ||  Zmniejszenie zużycia wody : 0.75 (- 25%)  ||  Wpływ na popyt I-Ag : 0.95 (- 5%)  ||  Wpływ na popyt I-D : 0.98 (- 2%)  ||  Wpływ na popyt I-M : 0.98 (- 2%)  ||  Wpływ na popyt I-Ht : 1.02 (+ 2%)  ||  Popularność burmistrza : -2
+Efekty :
+Koszt wprowadzenia :
+1000 §
+Koszt uchylenia :
+150 §
+Koszt miesięczny :
+50 § + 0.005 § na mieszkańca
+Zmniejszenie zużycia wody :
+0.75 (- 25%)
+Wpływ na popyt I-Ag :
+0.95 (- 5%)
+Wpływ na popyt I-D :
+0.98 (- 2%)
+Wpływ na popyt I-M :
+0.98 (- 2%)
+Wpływ na popyt I-Ht :
+1.02 (+ 2%)
+Popularność burmistrza :
+-2

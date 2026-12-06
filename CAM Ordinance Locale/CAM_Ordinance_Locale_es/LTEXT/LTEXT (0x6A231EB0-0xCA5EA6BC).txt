@@ -1,0 +1,19 @@
+Programa financiado por el ayuntamiento para fomentar el ahorro de electricidad.  Reduce el consumo eléctrico en toda la ciudad.
+Coste mensual : 0 § + 0.005 § por habitante  ||  Reducción del consumo eléctrico : 0.75 (- 25%)  ||  Efecto en la demanda I-D : 0.98 (- 2%)  ||  Efecto en la demanda I-M : 0.98 (- 2%)  ||  Efecto en la demanda I-Ht : 1.02 (+ 2%)  ||  Popularidad del alcalde : -2
+Efectos :
+Coste de aprobación :
+1000 §
+Coste de derogación :
+150 §
+Coste mensual :
+0 § + 0.005 § por habitante
+Reducción del consumo eléctrico :
+0.75 (- 25%)
+Efecto en la demanda I-D :
+0.98 (- 2%)
+Efecto en la demanda I-M :
+0.98 (- 2%)
+Efecto en la demanda I-Ht :
+1.02 (+ 2%)
+Popularidad del alcalde :
+-2

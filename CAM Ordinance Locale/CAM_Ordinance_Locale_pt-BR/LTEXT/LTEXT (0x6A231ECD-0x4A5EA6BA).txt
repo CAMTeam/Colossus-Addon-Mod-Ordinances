@@ -1,0 +1,14 @@
+Campanha financiada pela prefeitura para a separação do lixo, que torna o descarte mais eficiente. Reduz a quantidade de lixo levada aos aterros ou às usinas de incineração. Esta lei exige um centro de reciclagem municipal.
+Custo mensal : 150 § + 0.003 § a cada 1 § de verba para a reciclagem  ||  Poluição da água : 0.9 (- 10%)  ||  Efeito no lixo : 0.85 (- 15%)  ||  Requer centro de reciclagem
+Efeitos :
+Custo de implantação :
+150 §
+Custo de revogação :
+50 §
+Custo mensal :
+150 § + 0.003 § a cada 1 § de verba para a reciclagem
+Poluição da água :
+0.9 (- 10%)
+Efeito no lixo :
+0.85 (- 15%)
+Requer centro de reciclagem

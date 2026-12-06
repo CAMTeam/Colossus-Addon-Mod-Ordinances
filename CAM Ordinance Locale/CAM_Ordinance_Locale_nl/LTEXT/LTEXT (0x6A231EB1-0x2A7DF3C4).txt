@@ -1,0 +1,15 @@
+Promotiecampagne om het toerisme te vergroten.  Winkels en bedrijven waarderen de investering.
+Maandelijkse kosten : 250 § + 0.01 § per 1 § budget voor bezienswaardigheden  ||  Effect op Cs§-vraag : 1.05 (+ 5%)  ||  Effect op Cs§§-vraag : 1.05 (+ 5%)  ||  Effect op Cs§§§-vraag : 1.05 (+ 5%)
+Effecten :
+Invoeringskosten :
+200 §
+Intrekkingskosten :
+50 §
+Maandelijkse kosten :
+250 § + 0.01 § per 1 § budget voor bezienswaardigheden
+Effect op Cs§-vraag :
+1.05 (+ 5%)
+Effect op Cs§§-vraag :
+1.05 (+ 5%)
+Effect op Cs§§§-vraag :
+1.05 (+ 5%)

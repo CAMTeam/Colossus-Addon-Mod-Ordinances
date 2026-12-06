@@ -1,0 +1,15 @@
+Program i detyruar nga qyteti që kufizon mbeturinat e letrës nga bizneset.  Pakëson sasinë e mbeturinave.
+Kostoja mujore : 20 § + 0.0035 § për banor  ||  Efekti në mbeturina : 0.85 (- 15%)  ||  Efekti në kërkesën Co§§ : 0.99 (- 1%)  ||  Efekti në kërkesën Co§§§ : 0.99 (- 1%)
+Efektet :
+Kostoja e miratimit :
+250 §
+Kostoja e shfuqizimit :
+50 §
+Kostoja mujore :
+20 § + 0.0035 § për banor
+Efekti në mbeturina :
+0.85 (- 15%)
+Efekti në kërkesën Co§§ :
+0.99 (- 1%)
+Efekti në kërkesën Co§§§ :
+0.99 (- 1%)

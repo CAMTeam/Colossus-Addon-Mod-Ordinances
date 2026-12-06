@@ -1,0 +1,15 @@
+A város által előírt program, amely korlátozza a vállalkozások papírhulladékát.  Csökkenti a hulladék mennyiségét.
+Havi költség : 20 § + 0.0035 § lakosonként  ||  Hatás a hulladékra : 0.85 (- 15%)  ||  Hatás a(z) Co§§ keresletre : 0.99 (- 1%)  ||  Hatás a(z) Co§§§ keresletre : 0.99 (- 1%)
+Hatások :
+Bevezetés költsége :
+250 §
+Visszavonás költsége :
+50 §
+Havi költség :
+20 § + 0.0035 § lakosonként
+Hatás a hulladékra :
+0.85 (- 15%)
+Hatás a(z) Co§§ keresletre :
+0.99 (- 1%)
+Hatás a(z) Co§§§ keresletre :
+0.99 (- 1%)

@@ -1,0 +1,12 @@
+Byfinansieret program, der uddanner og støtter borgere, som arbejder for kriminalitetsforebyggelse i nabolaget.  Gør kriminalitetsbekæmpelsen i din by mere effektiv.
+Månedlig udgift : 100 § + 0.001 § pr. indbygger  ||  Virkning på kriminalitet : 0.80 (- 20%)  ||  Kræver politistation
+Virkninger :
+Indførelsesomkostning :
+150 §
+Ophævelsesomkostning :
+0 §
+Månedlig udgift :
+100 § + 0.001 § pr. indbygger
+Virkning på kriminalitet :
+0.80 (- 20%)
+Kræver politistation

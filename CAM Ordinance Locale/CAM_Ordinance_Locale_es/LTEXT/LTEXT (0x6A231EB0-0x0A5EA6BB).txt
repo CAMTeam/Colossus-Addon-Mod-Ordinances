@@ -1,0 +1,15 @@
+Instalación de detectores de humo en todos los edificios, apoyada y supervisada por el ayuntamiento.  Aumenta la eficacia de tus parques de bomberos.
+Coste mensual : 0 § + 0.002 § por habitante  ||  Efecto en la inflamabilidad : 0.5 (- 50%)  ||  Aumento del cociente de salud : 102 (+ 2%)  ||  Efecto en la demanda I-M : 1.02 (+ 2%)
+Efectos :
+Coste de aprobación :
+150 §
+Coste de derogación :
+25 §
+Coste mensual :
+0 § + 0.002 § por habitante
+Efecto en la inflamabilidad :
+0.5 (- 50%)
+Aumento del cociente de salud :
+102 (+ 2%)
+Efecto en la demanda I-M :
+1.02 (+ 2%)

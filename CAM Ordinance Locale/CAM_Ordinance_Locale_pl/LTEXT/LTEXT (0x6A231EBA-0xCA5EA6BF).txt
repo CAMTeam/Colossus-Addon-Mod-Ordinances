@@ -1,0 +1,26 @@
+Narzucony przez miasto program ustalający normy czystości powietrza i wody dla przemysłu.  Zmniejsza zanieczyszczenie powietrza i wody, ale wpływa na popyt przemysłowy.
+Koszt miesięczny : 200 § + 0.008 § na mieszkańca  ||  Wpływ na zanieczyszczenie powietrza : 0.8 (- 20%)  ||  Wpływ na spaliny z ruchu : 0.60 (-40%)  ||  Zanieczyszczenie wody : 50 (- 50%)  ||  Wpływ na popyt I-D : 0.85 (- 15%)  ||  Wpływ na popyt I-Ht : 1.05 (+ 5%)  ||  Wybór środka transportu R§ & R§§ & R§§§ : -5 dla samochodów
+Efekty :
+Koszt wprowadzenia :
+500 §
+Koszt uchylenia :
+350 §
+Koszt miesięczny :
+200 § + 0.008 § na mieszkańca
+Wpływ na zanieczyszczenie powietrza :
+0.8 (- 20%)
+Wpływ na spaliny z ruchu :
+0.60 (-40%)
+Zanieczyszczenie wody :
+50 (- 50%)
+Wpływ na popyt I-D :
+0.85 (- 15%)
+Wpływ na popyt I-Ht :
+1.05 (+ 5%)
+Wybór środka transportu R§ :
+-5 dla samochodów
+Wybór środka transportu R§§ :
+-5 dla samochodów
+Wybór środka transportu R§§§ :
+-5 dla samochodów
+

@@ -1,0 +1,18 @@
+Campanha promocional que aumenta o financiamento municipal para bibliotecas e escolas.  Melhora o efeito dessas instituições na educação dos seus Sims.
+Custo mensal : 150 § + 0.005 § a cada 1 § de verba para as bibliotecas  ||  Aumento do QE escolar : 115 (+ 15%)  ||  Queda do QE escolar : 200 (+100%)  ||  Efeito na capacidade escolar : 115 (+ 15%)  ||  Efeito % no raio de cobertura escolar : 115 (+ 15%)
+Efeitos :
+Custo de implantação :
+150 §
+Custo de revogação :
+50 §
+Custo mensal :
+150 § + 0.005 § a cada 1 § de verba para as bibliotecas
+Aumento do QE escolar :
+115 (+ 15%)
+Queda do QE escolar :
+200 (+100%)
+Efeito na capacidade escolar :
+115 (+ 15%)
+Efeito % no raio de cobertura escolar :
+115 (+ 15%)
+

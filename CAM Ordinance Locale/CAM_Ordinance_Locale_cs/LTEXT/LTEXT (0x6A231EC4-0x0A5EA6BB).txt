@@ -1,0 +1,15 @@
+Instalace kouřových hlásičů do všech budov s podporou a pod dohledem města.  Zvyšuje účinnost hasičských stanic.
+Měsíční náklady : 0 § + 0.002 § na obyvatele  ||  Vliv na hořlavost : 0.5 (- 50%)  ||  Zvýšení ukazatele zdraví : 102 (+ 2%)  ||  Vliv na poptávku I-M : 1.02 (+ 2%)
+Účinky :
+Náklady na zavedení :
+150 §
+Náklady na zrušení :
+25 §
+Měsíční náklady :
+0 § + 0.002 § na obyvatele
+Vliv na hořlavost :
+0.5 (- 50%)
+Zvýšení ukazatele zdraví :
+102 (+ 2%)
+Vliv na poptávku I-M :
+1.02 (+ 2%)

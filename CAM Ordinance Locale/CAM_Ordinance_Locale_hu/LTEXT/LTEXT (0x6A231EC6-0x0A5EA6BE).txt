@@ -1,0 +1,14 @@
+A város által finanszírozott program a városi hulladéklerakók gázkibocsátásának felfogására.  Csökkenti a hulladéklerakók okozta légszennyezést.
+Havi költség : 20 § + 0.001 § lakosonként  ||  Hatás a légszennyezésre : 0.95 (- 5%)  ||  Hulladéklerakó és gázerőmű szükséges
+Hatások :
+Bevezetés költsége :
+200 §
+Visszavonás költsége :
+50 §
+Havi költség :
+20 § + 0.001 § lakosonként
+Hatás a légszennyezésre :
+0.95 (- 5%)
+Hulladéklerakó szükséges
+Gázerőmű szükséges
+

@@ -62,9 +62,13 @@ def encode_exemplar(text, where):
     props = []
     for n, line in enumerate(lines[1:], start=2):
         if line.startswith("ParentCohort"):
-            parent = [parse_int(x) for x in re.findall(r"0x[0-9A-Fa-f]+", line)]
-            if len(parent) != 3:
+            # Text exemplars list the parent cohort key as Group, Instance, Type
+            # (a Maxis quirk), while the binary header stores Type, Group, Instance.
+            values = [parse_int(x) for x in re.findall(r"0x[0-9A-Fa-f]+", line)]
+            if len(values) != 3:
                 raise BuildError(f"{where}:{n}: ParentCohort needs 3 values")
+            group, instance, type_id = values
+            parent = [type_id, group, instance]
             continue
         if line.startswith("PropCount"):
             declared = parse_int(line.split("=", 1)[1])

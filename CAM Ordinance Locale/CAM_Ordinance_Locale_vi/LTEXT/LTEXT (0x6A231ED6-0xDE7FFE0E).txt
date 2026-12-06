@@ -1,0 +1,19 @@
+Chương trình tăng thu nhập cho thành phố và hạn chế Sim đi ô tô bằng cách lắp đồng hồ tính tiền đỗ xe ở nhiều khu vực.
+Thu nhập hằng tháng : 0 § + 0.015 § mỗi người  ||  Ảnh hưởng đến khí thải giao thông : 1.05 (+ 5%)  ||  Lựa chọn phương tiện R§ : +5 cho phương tiện công cộng / -5 cho ô tô  ||  Lựa chọn phương tiện R§§ : +5 cho phương tiện công cộng / -5 cho ô tô  ||  Lựa chọn phương tiện R§§§ : +5 cho phương tiện công cộng / -5 cho ô tô  ||  Mức tín nhiệm thị trưởng : -10
+Hiệu ứng :
+Chi phí ban hành :
+150 §
+Chi phí bãi bỏ :
+0 §
+Thu nhập hằng tháng :
+0 § + 0.015 § mỗi người
+Ảnh hưởng đến khí thải giao thông :
+1.05 (+ 5%)
+Lựa chọn phương tiện R§ :
++5 cho phương tiện công cộng / -5 cho ô tô
+Lựa chọn phương tiện R§§ :
++5 cho phương tiện công cộng / -5 cho ô tô
+Lựa chọn phương tiện R§§§ :
++5 cho phương tiện công cộng / -5 cho ô tô
+Mức tín nhiệm thị trưởng :
+-10

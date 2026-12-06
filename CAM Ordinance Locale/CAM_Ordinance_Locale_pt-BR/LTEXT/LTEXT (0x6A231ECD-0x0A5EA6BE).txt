@@ -1,0 +1,14 @@
+Programa financiado pela prefeitura para captar os gases emitidos pelos aterros da cidade.  Reduz a poluição do ar causada pelos aterros.
+Custo mensal : 20 § + 0.001 § por habitante  ||  Efeito na poluição do ar : 0.95 (- 5%)  ||  Requer aterro e usina a gás
+Efeitos :
+Custo de implantação :
+200 §
+Custo de revogação :
+50 §
+Custo mensal :
+20 § + 0.001 § por habitante
+Efeito na poluição do ar :
+0.95 (- 5%)
+Requer aterro
+Requer usina a gás
+

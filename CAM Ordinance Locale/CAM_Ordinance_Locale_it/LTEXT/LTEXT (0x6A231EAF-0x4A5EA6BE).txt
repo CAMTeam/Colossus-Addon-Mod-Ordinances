@@ -1,0 +1,14 @@
+Programma finanziato dal comune per avvicinare i giovani della città allo sport.  Aiuta a ridurre il crimine e aumenta l'efficacia delle scuole.
+Costo mensile : 100 § + 0.003 § ogni 1 § di fondi per i parchi  ||  Effetto sul crimine : 0.85 (- 15%)  ||  Aumento del QI scolastico : 103 (+ 3%)  ||  Richiede un parco
+Effetti :
+Costo di attivazione :
+200 §
+Costo di revoca :
+50 §
+Costo mensile :
+100 § + 0.003 § ogni 1 § di fondi per i parchi
+Effetto sul crimine :
+0.85 (- 15%)
+Aumento del QI scolastico :
+103 (+ 3%)
+Richiede un parco

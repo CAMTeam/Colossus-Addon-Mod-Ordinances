@@ -1,0 +1,13 @@
+Program, der finansierer kurser i genoplivning for borgerne; kan forbedre simmernes helbred og trivsel.
+Månedlig udgift : 50 § + 0.005 § pr. indbygger  ||  Stigning i sundhedskvotient : 150 (+ 50%)  ||  Stigning i uddannelseskvotient : 110 (+ 10%)
+Virkninger :
+Indførelsesomkostning :
+10 §
+Ophævelsesomkostning :
+10 §
+Månedlig udgift :
+50 § + 0.005 § pr. indbygger
+Stigning i sundhedskvotient :
+150 (+ 50%)
+Stigning i uddannelseskvotient :
+110 (+ 10%)

@@ -1,0 +1,14 @@
+Consilium ab urbe sumptum quo gas e sterquiliniis urbis capitur.  Aeris inquinationem e sterquiliniis minuit.
+Sumptus menstruus : 20 § + 0.001 § in singulos cives  ||  Effectus in aeris inquinationem : 0.95 (- 5%)  ||  Sterquilinium et officina gasis requiruntur
+Effectus :
+Sumptus sanciendi :
+200 §
+Sumptus abrogandi :
+50 §
+Sumptus menstruus :
+20 § + 0.001 § in singulos cives
+Effectus in aeris inquinationem :
+0.95 (- 5%)
+Sterquilinium requiritur
+Officina gasis requiritur
+

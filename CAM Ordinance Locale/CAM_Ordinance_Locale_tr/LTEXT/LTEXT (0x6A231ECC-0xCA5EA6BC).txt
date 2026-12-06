@@ -1,0 +1,19 @@
+Enerji tasarrufunu teşvik eden, şehrin finanse ettiği program.  Şehir genelinde elektrik tüketimini azaltır.
+Aylık maliyet : 0 § + kişi başına 0.005 §  ||  Elektrik tüketiminde azalma : 0.75 (- 25%)  ||  I-D talebine etkisi : 0.98 (- 2%)  ||  I-M talebine etkisi : 0.98 (- 2%)  ||  I-Ht talebine etkisi : 1.02 (+ 2%)  ||  Belediye başkanının popülerliği : -2
+Etkiler :
+Yürürlüğe koyma maliyeti :
+1000 §
+Kaldırma maliyeti :
+150 §
+Aylık maliyet :
+0 § + kişi başına 0.005 §
+Elektrik tüketiminde azalma :
+0.75 (- 25%)
+I-D talebine etkisi :
+0.98 (- 2%)
+I-M talebine etkisi :
+0.98 (- 2%)
+I-Ht talebine etkisi :
+1.02 (+ 2%)
+Belediye başkanının popülerliği :
+-2

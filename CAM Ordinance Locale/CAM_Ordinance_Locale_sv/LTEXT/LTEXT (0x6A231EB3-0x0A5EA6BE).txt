@@ -1,0 +1,14 @@
+Stadsfinansierat program som fångar upp gasutsläpp från stadens deponier.  Minskar luftföroreningarna från deponier.
+Månadskostnad : 20 § + 0.001 § per invånare  ||  Effekt på luftföroreningar : 0.95 (- 5%)  ||  Kräver deponi och gaskraftverk
+Effekter :
+Införandekostnad :
+200 §
+Upphävandekostnad :
+50 §
+Månadskostnad :
+20 § + 0.001 § per invånare
+Effekt på luftföroreningar :
+0.95 (- 5%)
+Kräver deponi
+Kräver gaskraftverk
+

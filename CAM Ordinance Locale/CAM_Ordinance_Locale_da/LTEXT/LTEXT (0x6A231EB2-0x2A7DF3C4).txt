@@ -1,0 +1,15 @@
+Kampagne, der skal øge turismen.  Handelslivet sætter pris på investeringen.
+Månedlig udgift : 250 § + 0.01 § pr. 1 § bevilget til vartegn  ||  Virkning på Cs§-efterspørgsel : 1.05 (+ 5%)  ||  Virkning på Cs§§-efterspørgsel : 1.05 (+ 5%)  ||  Virkning på Cs§§§-efterspørgsel : 1.05 (+ 5%)
+Virkninger :
+Indførelsesomkostning :
+200 §
+Ophævelsesomkostning :
+50 §
+Månedlig udgift :
+250 § + 0.01 § pr. 1 § bevilget til vartegn
+Virkning på Cs§-efterspørgsel :
+1.05 (+ 5%)
+Virkning på Cs§§-efterspørgsel :
+1.05 (+ 5%)
+Virkning på Cs§§§-efterspørgsel :
+1.05 (+ 5%)

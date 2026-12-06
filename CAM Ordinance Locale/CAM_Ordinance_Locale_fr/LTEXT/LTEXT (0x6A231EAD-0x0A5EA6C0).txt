@@ -1,0 +1,17 @@
+Programme financé par la ville pour réduire les émissions polluantes des automobiles.  Diminue la pollution de l'air dans les villes très encombrées.
+Coût mensuel : 50 § + 0.004 § par habitant  ||  Effet sur la pollution de l'air : 0.95 (- 5%)  ||  Effet sur la pollution due au trafic : 0.9 (-10%)  ||  Hausse du quotient de santé : 102 (+ 2%)  ||  Popularité du maire : +2
+Effets :
+Coût d'adoption :
+200 §
+Coût d'abrogation :
+100 §
+Coût mensuel :
+50 § + 0.004 § par habitant
+Effet sur la pollution de l'air :
+0.95 (- 5%)
+Effet sur la pollution due au trafic :
+0.9 (-10%)
+Hausse du quotient de santé :
+102 (+ 2%)
+Popularité du maire :
++2

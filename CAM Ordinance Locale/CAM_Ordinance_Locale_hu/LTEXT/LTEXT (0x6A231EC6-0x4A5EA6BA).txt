@@ -1,0 +1,14 @@
+A város által finanszírozott szelektív hulladékgyűjtés, amely hatékonyabbá teszi a hulladékkezelést. Csökkenti a lerakókba vagy hulladékégető erőművekbe kerülő hulladék mennyiségét. Ehhez a rendelethez városi újrahasznosító üzem szükséges.
+Havi költség : 150 § + 0.003 § minden 1 § újrahasznosítás támogatása után  ||  Vízszennyezés : 0.9 (- 10%)  ||  Hatás a hulladékra : 0.85 (- 15%)  ||  Újrahasznosító központ szükséges
+Hatások :
+Bevezetés költsége :
+150 §
+Visszavonás költsége :
+50 §
+Havi költség :
+150 § + 0.003 § minden 1 § újrahasznosítás támogatása után
+Vízszennyezés :
+0.9 (- 10%)
+Hatás a hulladékra :
+0.85 (- 15%)
+Újrahasznosító központ szükséges

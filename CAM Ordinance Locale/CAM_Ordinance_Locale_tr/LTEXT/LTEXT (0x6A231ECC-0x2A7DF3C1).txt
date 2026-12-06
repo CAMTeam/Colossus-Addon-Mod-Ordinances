@@ -1,0 +1,16 @@
+Şehrinizi nükleersiz bölge ilan eder.  Nükleer santral kurulamaz ve mevcut santraller kapatılır.  Çevreciler buna bayılır.
+Aylık maliyet : 50 § + kişi başına 0.001 §  ||  I-Ag talebine etkisi : 1.05 (+ 5%)  ||  I-Ht talebine etkisi : 0.9 (- 10%)  ||  Belediye başkanının popülerliği : +5
+Etkiler :
+Yürürlüğe koyma maliyeti :
+0 §
+Kaldırma maliyeti :
+100 §
+Aylık maliyet :
+50 § + kişi başına 0.001 §
+I-Ag talebine etkisi :
+1.05 (+ 5%)
+I-Ht talebine etkisi :
+0.9 (- 10%)
+Belediye başkanının popülerliği :
++5
+Nükleer santraller kullanılamaz

@@ -1,0 +1,15 @@
+Paglalagay ng smoke detector sa bawat gusali sa tulong at pagbabantay ng lungsod.  Pinahuhusay ang bisa ng mga bumbero.
+Buwanang gastos : 0 § + 0.002 § bawat tao  ||  Epekto sa panganib ng sunog : 0.5 (- 50%)  ||  Pagtaas ng health quotient : 102 (+ 2%)  ||  Epekto sa demand ng I-M : 1.02 (+ 2%)
+Mga epekto :
+Gastos sa pagpapatupad :
+150 §
+Gastos sa pagbawi :
+25 §
+Buwanang gastos :
+0 § + 0.002 § bawat tao
+Epekto sa panganib ng sunog :
+0.5 (- 50%)
+Pagtaas ng health quotient :
+102 (+ 2%)
+Epekto sa demand ng I-M :
+1.02 (+ 2%)

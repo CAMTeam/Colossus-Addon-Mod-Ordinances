@@ -1,0 +1,13 @@
+Chương trình của thành phố khuyến khích tái chế lốp xe cũ.  Giảm ô nhiễm và việc dùng lốp xe làm xích đu trẻ em hay đồ chơi cho chó trông rất xấu.
+Chi phí hằng tháng : 20 § + 0.001 § mỗi người  ||  Ảnh hưởng đến rác thải : 0.95 (- 5%)  ||  Ô nhiễm nước : 0.95 (- 5%)
+Hiệu ứng :
+Chi phí ban hành :
+250 §
+Chi phí bãi bỏ :
+100 §
+Chi phí hằng tháng :
+20 § + 0.001 § mỗi người
+Ảnh hưởng đến rác thải :
+0.95 (- 5%)
+Ô nhiễm nước :
+0.95 (- 5%) 

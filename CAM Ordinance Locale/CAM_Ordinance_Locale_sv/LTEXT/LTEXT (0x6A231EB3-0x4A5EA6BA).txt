@@ -1,0 +1,14 @@
+Stadsfinansierad satsning på källsortering som ger en effektivare avfallshantering. Minskar mängden avfall som körs till deponier eller avfallsförbränningsverk. Förordningen kräver en kommunal återvinningscentral.
+Månadskostnad : 150 § + 0.003 § per 1 § anslag till återvinning  ||  Vattenföroreningar : 0.9 (- 10%)  ||  Effekt på avfall : 0.85 (- 15%)  ||  Kräver återvinningscentral
+Effekter :
+Införandekostnad :
+150 §
+Upphävandekostnad :
+50 §
+Månadskostnad :
+150 § + 0.003 § per 1 § anslag till återvinning
+Vattenföroreningar :
+0.9 (- 10%)
+Effekt på avfall :
+0.85 (- 15%)
+Kräver återvinningscentral

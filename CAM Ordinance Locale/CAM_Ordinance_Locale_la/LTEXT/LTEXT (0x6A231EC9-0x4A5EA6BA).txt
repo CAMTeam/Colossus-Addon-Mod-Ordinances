@@ -1,0 +1,14 @@
+Hortatio ab urbe sumpta ad purgamenta separanda, qua eorum remotio efficacior fit. Purgamenta ad sterquilinia aut ad officinas cremationis delata minuit. Huic edicto officina urbis ad res iterum utendas necessaria est.
+Sumptus menstruus : 150 § + 0.003 § in singulos 1 § pecuniae rerum iterum utendarum  ||  Aquae inquinatio : 0.9 (- 10%)  ||  Effectus in purgamenta : 0.85 (- 15%)  ||  Officina rerum iterum utendarum requiritur
+Effectus :
+Sumptus sanciendi :
+150 §
+Sumptus abrogandi :
+50 §
+Sumptus menstruus :
+150 § + 0.003 § in singulos 1 § pecuniae rerum iterum utendarum
+Aquae inquinatio :
+0.9 (- 10%)
+Effectus in purgamenta :
+0.85 (- 15%)
+Officina rerum iterum utendarum requiritur

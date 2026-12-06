@@ -1,0 +1,13 @@
+Program, amely újraélesztési tanfolyamokat finanszíroz a lakosságnak; javíthatja a simek egészségét és jólétét.
+Havi költség : 50 § + 0.005 § lakosonként  ||  Egészségi mutató növekedése : 150 (+ 50%)  ||  Képzettségi mutató növekedése : 110 (+ 10%)
+Hatások :
+Bevezetés költsége :
+10 §
+Visszavonás költsége :
+10 §
+Havi költség :
+50 § + 0.005 § lakosonként
+Egészségi mutató növekedése :
+150 (+ 50%)
+Képzettségi mutató növekedése :
+110 (+ 10%)

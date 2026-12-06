@@ -1,0 +1,21 @@
+Door de stad gefinancierd programma om water te besparen.  Vermindert het waterverbruik in de hele stad en daarmee de belasting van het waterleidingnet.
+Maandelijkse kosten : 50 § + 0.005 § per inwoner  ||  Vermindering waterverbruik : 0.75 (- 25%)  ||  Effect op I-Ag-vraag : 0.95 (- 5%)  ||  Effect op I-D-vraag : 0.98 (- 2%)  ||  Effect op I-M-vraag : 0.98 (- 2%)  ||  Effect op I-Ht-vraag : 1.02 (+ 2%)  ||  Populariteit burgemeester : -2
+Effecten :
+Invoeringskosten :
+1000 §
+Intrekkingskosten :
+150 §
+Maandelijkse kosten :
+50 § + 0.005 § per inwoner
+Vermindering waterverbruik :
+0.75 (- 25%)
+Effect op I-Ag-vraag :
+0.95 (- 5%)
+Effect op I-D-vraag :
+0.98 (- 2%)
+Effect op I-M-vraag :
+0.98 (- 2%)
+Effect op I-Ht-vraag :
+1.02 (+ 2%)
+Populariteit burgemeester :
+-2

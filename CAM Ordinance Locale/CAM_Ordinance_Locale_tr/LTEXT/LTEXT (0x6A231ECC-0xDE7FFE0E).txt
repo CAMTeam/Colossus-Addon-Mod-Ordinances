@@ -1,0 +1,19 @@
+Çeşitli bölgelere park sayaçları yerleştirerek şehrin gelirini artıran ve simleri araba kullanmaktan caydıran program.
+Aylık gelir : 0 § + kişi başına 0.015 §  ||  Trafik kaynaklı kirliliğe etkisi : 1.05 (+ 5%)  ||  R§ ulaşım tercihi : toplu taşıma için +5 / araba için -5  ||  R§§ ulaşım tercihi : toplu taşıma için +5 / araba için -5  ||  R§§§ ulaşım tercihi : toplu taşıma için +5 / araba için -5  ||  Belediye başkanının popülerliği : -10
+Etkiler :
+Yürürlüğe koyma maliyeti :
+150 §
+Kaldırma maliyeti :
+0 §
+Aylık gelir :
+0 § + kişi başına 0.015 §
+Trafik kaynaklı kirliliğe etkisi :
+1.05 (+ 5%)
+R§ ulaşım tercihi :
+toplu taşıma için +5 / araba için -5
+R§§ ulaşım tercihi :
+toplu taşıma için +5 / araba için -5
+R§§§ ulaşım tercihi :
+toplu taşıma için +5 / araba için -5
+Belediye başkanının popülerliği :
+-10

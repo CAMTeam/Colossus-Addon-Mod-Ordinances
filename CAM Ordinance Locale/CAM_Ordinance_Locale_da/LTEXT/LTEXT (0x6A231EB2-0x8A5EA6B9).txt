@@ -1,0 +1,19 @@
+Udgangsforbud for unge, som byen påbyder.  En ekstrem foranstaltning for at mindske kriminaliteten.
+Månedlig udgift : 250 § + 0.004 § pr. indbygger  ||  Virkning på brandfare : 1.1 (+ 10%)  ||  Stigning i uddannelseskvotient : 90 (- 10%)  ||  Virkning på sundhedskapacitet : 90 (- 10%)  ||  Virkning på kriminalitet : 0.35 (- 65%)  ||  Borgmesterens popularitet : -20
+Virkninger :
+Indførelsesomkostning :
+1000 §
+Ophævelsesomkostning :
+150 §
+Månedlig udgift :
+250 § + 0.004 § pr. indbygger
+Virkning på brandfare :
+1.1 (+ 10%)
+Stigning i uddannelseskvotient :
+90 (- 10%)
+Virkning på sundhedskapacitet :
+90 (- 10%)
+Virkning på kriminalitet :
+0.35 (- 65%)
+Borgmesterens popularitet :
+-20

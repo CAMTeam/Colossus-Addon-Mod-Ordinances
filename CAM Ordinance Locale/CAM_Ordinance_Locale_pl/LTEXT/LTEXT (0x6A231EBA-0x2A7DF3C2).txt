@@ -1,0 +1,18 @@
+Kampania zwiększająca miejskie finansowanie bibliotek i szkół.  Wzmacnia wpływ tych instytucji na wykształcenie Simów.
+Koszt miesięczny : 150 § + 0.005 § za każde 1 § finansowania bibliotek  ||  Wzrost wskaźnika wykształcenia : 115 (+ 15%)  ||  Spadek wskaźnika wykształcenia : 200 (+100%)  ||  Wpływ na pojemność szkół : 115 (+ 15%)  ||  Wpływ % na zasięg szkół : 115 (+ 15%)
+Efekty :
+Koszt wprowadzenia :
+150 §
+Koszt uchylenia :
+50 §
+Koszt miesięczny :
+150 § + 0.005 § za każde 1 § finansowania bibliotek
+Wzrost wskaźnika wykształcenia :
+115 (+ 15%)
+Spadek wskaźnika wykształcenia :
+200 (+100%)
+Wpływ na pojemność szkół :
+115 (+ 15%)
+Wpływ % na zasięg szkół :
+115 (+ 15%)
+

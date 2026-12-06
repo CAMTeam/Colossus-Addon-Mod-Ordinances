@@ -1,0 +1,16 @@
+Declară orașul tău zonă denuclearizată.  Nu se pot construi centrale nucleare, iar cele existente vor fi dezafectate.  Ecologiștilor le place la nebunie.
+Cost lunar : 50 § + 0.001 § pe locuitor  ||  Efect asupra cererii I-Ag : 1.05 (+ 5%)  ||  Efect asupra cererii I-Ht : 0.9 (- 10%)  ||  Popularitatea primarului : +5
+Efecte :
+Cost de adoptare :
+0 §
+Cost de abrogare :
+100 §
+Cost lunar :
+50 § + 0.001 § pe locuitor
+Efect asupra cererii I-Ag :
+1.05 (+ 5%)
+Efect asupra cererii I-Ht :
+0.9 (- 10%)
+Popularitatea primarului :
++5
+Centrale nucleare indisponibile

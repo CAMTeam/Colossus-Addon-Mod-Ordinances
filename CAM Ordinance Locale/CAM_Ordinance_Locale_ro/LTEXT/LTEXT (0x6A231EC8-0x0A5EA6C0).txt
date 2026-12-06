@@ -1,0 +1,17 @@
+Program finanțat de oraș pentru reducerea emisiilor poluante ale mașinilor.  Scade poluarea aerului în orașele aglomerate.
+Cost lunar : 50 § + 0.004 § pe locuitor  ||  Efect asupra poluării aerului : 0.95 (- 5%)  ||  Efect asupra poluării din trafic : 0.9 (-10%)  ||  Creșterea indicelui de sănătate : 102 (+ 2%)  ||  Popularitatea primarului : +2
+Efecte :
+Cost de adoptare :
+200 §
+Cost de abrogare :
+100 §
+Cost lunar :
+50 § + 0.004 § pe locuitor
+Efect asupra poluării aerului :
+0.95 (- 5%)
+Efect asupra poluării din trafic :
+0.9 (-10%)
+Creșterea indicelui de sănătate :
+102 (+ 2%)
+Popularitatea primarului :
++2

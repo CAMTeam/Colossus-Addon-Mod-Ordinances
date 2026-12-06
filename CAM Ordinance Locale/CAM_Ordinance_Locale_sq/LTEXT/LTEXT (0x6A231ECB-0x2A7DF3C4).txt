@@ -1,0 +1,15 @@
+Fushatë promovuese për rritjen e turizmit.  Tregtia e vlerëson investimin.
+Kostoja mujore : 250 § + 0.01 § për çdo 1 § fonde për monumentet  ||  Efekti në kërkesën Cs§ : 1.05 (+ 5%)  ||  Efekti në kërkesën Cs§§ : 1.05 (+ 5%)  ||  Efekti në kërkesën Cs§§§ : 1.05 (+ 5%)
+Efektet :
+Kostoja e miratimit :
+200 §
+Kostoja e shfuqizimit :
+50 §
+Kostoja mujore :
+250 § + 0.01 § për çdo 1 § fonde për monumentet
+Efekti në kërkesën Cs§ :
+1.05 (+ 5%)
+Efekti në kërkesën Cs§§ :
+1.05 (+ 5%)
+Efekti në kërkesën Cs§§§ :
+1.05 (+ 5%)

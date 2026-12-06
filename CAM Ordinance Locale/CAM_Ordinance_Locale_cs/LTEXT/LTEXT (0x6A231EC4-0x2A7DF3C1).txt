@@ -1,0 +1,16 @@
+Prohlásí vaše město za bezjadernou zónu.  Nelze stavět jaderné elektrárny a stávající budou odstaveny.  Ekologové to milují.
+Měsíční náklady : 50 § + 0.001 § na obyvatele  ||  Vliv na poptávku I-Ag : 1.05 (+ 5%)  ||  Vliv na poptávku I-Ht : 0.9 (- 10%)  ||  Obliba starosty : +5
+Účinky :
+Náklady na zavedení :
+0 §
+Náklady na zrušení :
+100 §
+Měsíční náklady :
+50 § + 0.001 § na obyvatele
+Vliv na poptávku I-Ag :
+1.05 (+ 5%)
+Vliv na poptávku I-Ht :
+0.9 (- 10%)
+Obliba starosty :
++5
+Jaderné elektrárny nedostupné

@@ -1,0 +1,19 @@
+Átak sem borgin fjármagnar og hvetur simmana til að aka saman í vinnuna.  Getur dregið úr umferðarteppum vegna ferða til vinnu.
+Mánaðarlegur kostnaður : 50 § + 0.005 § á íbúa  ||  Áhrif á loftmengun : 0.98 (- 2%)  ||  Áhrif á útblástur umferðar : 0.9 (- 10%)  ||  R§-ferðamáti : +15 fyrir almenningssamgöngur / -15 fyrir bíla  ||  R§§-ferðamáti : +15 fyrir almenningssamgöngur / -15 fyrir bíla  ||  R§§§-ferðamáti : +25 fyrir almenningssamgöngur / -25 fyrir bíla
+Áhrif :
+Kostnaður við setningu :
+800 §
+Kostnaður við afnám :
+100 §
+Mánaðarlegur kostnaður :
+50 § + 0.005 § á íbúa
+Áhrif á loftmengun :
+0.98 (- 2%)
+Áhrif á útblástur umferðar :
+0.9 (- 10%)
+R§-ferðamáti :
++15 fyrir almenningssamgöngur / -15 fyrir bíla
+R§§-ferðamáti :
++15 fyrir almenningssamgöngur / -15 fyrir bíla
+R§§§-ferðamáti :
++25 fyrir almenningssamgöngur / -25 fyrir bíla

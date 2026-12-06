@@ -1,0 +1,16 @@
+Declara a sua cidade zona livre de energia nuclear.  Não poderão ser construídas centrais nucleares e as existentes serão desativadas.  Os ambientalistas adoram.
+Custo mensal : 50 § + 0.001 § por habitante  ||  Efeito na procura I-Ag : 1.05 (+ 5%)  ||  Efeito na procura I-Ht : 0.9 (- 10%)  ||  Popularidade do presidente da câmara : +5
+Efeitos :
+Custo de aprovação :
+0 §
+Custo de revogação :
+100 §
+Custo mensal :
+50 § + 0.001 § por habitante
+Efeito na procura I-Ag :
+1.05 (+ 5%)
+Efeito na procura I-Ht :
+0.9 (- 10%)
+Popularidade do presidente da câmara :
++5
+Centrais nucleares indisponíveis

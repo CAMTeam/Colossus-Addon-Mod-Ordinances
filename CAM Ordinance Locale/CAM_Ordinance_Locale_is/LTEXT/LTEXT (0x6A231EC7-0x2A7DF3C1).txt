@@ -1,0 +1,16 @@
+Lýsir borgina þína kjarnorkulaust svæði.  Ekki er hægt að reisa kjarnorkuver og núverandi verum verður lokað.  Umhverfisverndarsinnar elska þetta.
+Mánaðarlegur kostnaður : 50 § + 0.001 § á íbúa  ||  Áhrif á I-Ag-eftirspurn : 1.05 (+ 5%)  ||  Áhrif á I-Ht-eftirspurn : 0.9 (- 10%)  ||  Vinsældir borgarstjóra : +5
+Áhrif :
+Kostnaður við setningu :
+0 §
+Kostnaður við afnám :
+100 §
+Mánaðarlegur kostnaður :
+50 § + 0.001 § á íbúa
+Áhrif á I-Ag-eftirspurn :
+1.05 (+ 5%)
+Áhrif á I-Ht-eftirspurn :
+0.9 (- 10%)
+Vinsældir borgarstjóra :
++5
+Kjarnorkuver ekki í boði

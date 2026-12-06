@@ -1,0 +1,13 @@
+Kunnallinen ohjelma, joka kannustaa vanhojen renkaiden kierrätykseen.  Vähentää saasteita ja renkaiden rumaa käyttöä lasten keinuina tai koirien puruleluina.
+Kuukausikustannus : 20 § + 0.001 § asukasta kohden  ||  Vaikutus jätteisiin : 0.95 (- 5%)  ||  Veden saastuminen : 0.95 (- 5%)
+Vaikutukset :
+Käyttöönottokustannus :
+250 §
+Kumoamiskustannus :
+100 §
+Kuukausikustannus :
+20 § + 0.001 § asukasta kohden
+Vaikutus jätteisiin :
+0.95 (- 5%)
+Veden saastuminen :
+0.95 (- 5%) 

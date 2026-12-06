@@ -1,0 +1,13 @@
+Programm zur Finanzierung von Wiederbelebungskursen für Bürger; kann die Gesundheit und das Wohlbefinden Ihrer Sims verbessern.
+Monatliche Kosten : 50 § + 0.005 § pro Einwohner  ||  Anstieg des Gesundheitsquotienten : 150 (+ 50%)  ||  Anstieg des Bildungsquotienten : 110 (+ 10%)
+Auswirkungen :
+Einführungskosten :
+10 §
+Aufhebungskosten :
+10 §
+Monatliche Kosten :
+50 § + 0.005 § pro Einwohner
+Anstieg des Gesundheitsquotienten :
+150 (+ 50%)
+Anstieg des Bildungsquotienten :
+110 (+ 10%)

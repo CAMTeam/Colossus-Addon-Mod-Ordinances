@@ -1,0 +1,18 @@
+Byfinansiert program som gir helsetjenester til dem som trenger det.  Forbedrer helsen til de mest trengende simmene dine.
+Månedlig kostnad : 150 § + 0.005 § per 1 § bevilget til klinikker  ||  Økning i helsekvotient : 115 (+ 15%)  ||  Fall i helsekvotient : 200 (+100%)  ||  Virkning på helsekapasitet : 115 (+ 15%)  ||  Virkning på helsedekningens radius : 115 (+ 15%)
+Virkninger :
+Innføringskostnad :
+150 §
+Opphevingskostnad :
+50 §
+Månedlig kostnad :
+150 § + 0.005 § per 1 § bevilget til klinikker
+Økning i helsekvotient :
+115 (+ 15%)
+Fall i helsekvotient :
+200 (+100%)
+Virkning på helsekapasitet :
+115 (+ 15%)
+Virkning på helsedekningens radius :
+115 (+ 15%)
+

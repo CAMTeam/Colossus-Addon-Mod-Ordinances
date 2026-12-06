@@ -1,0 +1,18 @@
+Von der Stadt finanziertes Programm, das Bedürftigen medizinische Versorgung bietet.  Verbessert die Gesundheit Ihrer bedürftigsten Sims.
+Monatliche Kosten : 150 § + 0.005 § je 1 § Mittel für Kliniken  ||  Anstieg des Gesundheitsquotienten : 115 (+ 15%)  ||  Abfall des Gesundheitsquotienten : 200 (+100%)  ||  Auswirkung auf Gesundheitskapazität : 115 (+ 15%)  ||  Auswirkung auf Versorgungsradius (Gesundheit) : 115 (+ 15%)
+Auswirkungen :
+Einführungskosten :
+150 §
+Aufhebungskosten :
+50 §
+Monatliche Kosten :
+150 § + 0.005 § je 1 § Mittel für Kliniken
+Anstieg des Gesundheitsquotienten :
+115 (+ 15%)
+Abfall des Gesundheitsquotienten :
+200 (+100%)
+Auswirkung auf Gesundheitskapazität :
+115 (+ 15%)
+Auswirkung auf Versorgungsradius (Gesundheit) :
+115 (+ 15%)
+

@@ -1,0 +1,19 @@
+Campagne financée par la ville incitant les Sims à covoiturer pour aller au travail.  Peut aider à réduire les embouteillages des trajets domicile-travail.
+Coût mensuel : 50 § + 0.005 § par habitant  ||  Effet sur la pollution de l'air : 0.98 (- 2%)  ||  Effet sur la pollution due au trafic : 0.9 (- 10%)  ||  Mode de déplacement R§ : +15 pour les transports en commun / -15 pour la voiture  ||  Mode de déplacement R§§ : +15 pour les transports en commun / -15 pour la voiture  ||  Mode de déplacement R§§§ : +25 pour les transports en commun / -25 pour la voiture
+Effets :
+Coût d'adoption :
+800 §
+Coût d'abrogation :
+100 §
+Coût mensuel :
+50 § + 0.005 § par habitant
+Effet sur la pollution de l'air :
+0.98 (- 2%)
+Effet sur la pollution due au trafic :
+0.9 (- 10%)
+Mode de déplacement R§ :
++15 pour les transports en commun / -15 pour la voiture
+Mode de déplacement R§§ :
++15 pour les transports en commun / -15 pour la voiture
+Mode de déplacement R§§§ :
++25 pour les transports en commun / -25 pour la voiture

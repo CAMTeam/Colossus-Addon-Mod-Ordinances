@@ -1,0 +1,21 @@
+A város által finanszírozott program a víztakarékosság ösztönzésére.  Csökkenti a vízfogyasztást az egész városban, így a vízhálózat terhelését is.
+Havi költség : 50 § + 0.005 § lakosonként  ||  Vízfogyasztás csökkenése : 0.75 (- 25%)  ||  Hatás a(z) I-Ag keresletre : 0.95 (- 5%)  ||  Hatás a(z) I-D keresletre : 0.98 (- 2%)  ||  Hatás a(z) I-M keresletre : 0.98 (- 2%)  ||  Hatás a(z) I-Ht keresletre : 1.02 (+ 2%)  ||  Polgármester népszerűsége : -2
+Hatások :
+Bevezetés költsége :
+1000 §
+Visszavonás költsége :
+150 §
+Havi költség :
+50 § + 0.005 § lakosonként
+Vízfogyasztás csökkenése :
+0.75 (- 25%)
+Hatás a(z) I-Ag keresletre :
+0.95 (- 5%)
+Hatás a(z) I-D keresletre :
+0.98 (- 2%)
+Hatás a(z) I-M keresletre :
+0.98 (- 2%)
+Hatás a(z) I-Ht keresletre :
+1.02 (+ 2%)
+Polgármester népszerűsége :
+-2

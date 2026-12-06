@@ -1,0 +1,17 @@
+Kaupungin rahoittama ohjelma autojen pakokaasupäästöjen vähentämiseksi.  Vähentää ilmansaasteita ruuhkaisissa kaupungeissa.
+Kuukausikustannus : 50 § + 0.004 § asukasta kohden  ||  Vaikutus ilmansaasteisiin : 0.95 (- 5%)  ||  Vaikutus liikenteen päästöihin : 0.9 (-10%)  ||  Terveysosamäärän nousu : 102 (+ 2%)  ||  Pormestarin suosio : +2
+Vaikutukset :
+Käyttöönottokustannus :
+200 §
+Kumoamiskustannus :
+100 §
+Kuukausikustannus :
+50 § + 0.004 § asukasta kohden
+Vaikutus ilmansaasteisiin :
+0.95 (- 5%)
+Vaikutus liikenteen päästöihin :
+0.9 (-10%)
+Terveysosamäärän nousu :
+102 (+ 2%)
+Pormestarin suosio :
++2

@@ -1,0 +1,14 @@
+Mestom financovaná podpora triedenia odpadu, vďaka ktorej je jeho likvidácia efektívnejšia. Znižuje množstvo odpadu odvážaného na skládky alebo do spaľovní. Toto nariadenie vyžaduje mestské recyklačné centrum.
+Mesačné náklady : 150 § + 0.003 § za každých 1 § financovania na recykláciu  ||  Znečistenie vody : 0.9 (- 10%)  ||  Vplyv na odpad : 0.85 (- 15%)  ||  Vyžaduje recyklačné centrum
+Účinky :
+Náklady na zavedenie :
+150 §
+Náklady na zrušenie :
+50 §
+Mesačné náklady :
+150 § + 0.003 § za každých 1 § financovania na recykláciu
+Znečistenie vody :
+0.9 (- 10%)
+Vplyv na odpad :
+0.85 (- 15%)
+Vyžaduje recyklačné centrum

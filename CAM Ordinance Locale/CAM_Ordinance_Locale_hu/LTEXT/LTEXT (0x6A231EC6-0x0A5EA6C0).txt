@@ -1,0 +1,17 @@
+A város által finanszírozott program az autók károsanyag-kibocsátásának csökkentésére.  Csökkenti a légszennyezést a zsúfolt városokban.
+Havi költség : 50 § + 0.004 § lakosonként  ||  Hatás a légszennyezésre : 0.95 (- 5%)  ||  Hatás a közlekedési légszennyezésre : 0.9 (-10%)  ||  Egészségi mutató növekedése : 102 (+ 2%)  ||  Polgármester népszerűsége : +2
+Hatások :
+Bevezetés költsége :
+200 §
+Visszavonás költsége :
+100 §
+Havi költség :
+50 § + 0.004 § lakosonként
+Hatás a légszennyezésre :
+0.95 (- 5%)
+Hatás a közlekedési légszennyezésre :
+0.9 (-10%)
+Egészségi mutató növekedése :
+102 (+ 2%)
+Polgármester népszerűsége :
++2

@@ -1,0 +1,14 @@
+Mestom financovaný program zachytávania plynov z mestských skládok.  Znižuje znečistenie ovzdušia zo skládok.
+Mesačné náklady : 20 § + 0.001 § na obyvateľa  ||  Vplyv na znečistenie ovzdušia : 0.95 (- 5%)  ||  Vyžaduje skládku a plynovú elektráreň
+Účinky :
+Náklady na zavedenie :
+200 §
+Náklady na zrušenie :
+50 §
+Mesačné náklady :
+20 § + 0.001 § na obyvateľa
+Vplyv na znečistenie ovzdušia :
+0.95 (- 5%)
+Vyžaduje skládku
+Vyžaduje plynovú elektráreň
+

@@ -1,0 +1,13 @@
+Kommunalt program som oppmuntrer til gjenvinning av gamle dekk.  Reduserer forurensningen og den stygge bruken som husker eller tyggeleker for hunder.
+Månedlig kostnad : 20 § + 0.001 § per innbygger  ||  Virkning på avfall : 0.95 (- 5%)  ||  Vannforurensning : 0.95 (- 5%)
+Virkninger :
+Innføringskostnad :
+250 §
+Opphevingskostnad :
+100 §
+Månedlig kostnad :
+20 § + 0.001 § per innbygger
+Virkning på avfall :
+0.95 (- 5%)
+Vannforurensning :
+0.95 (- 5%) 

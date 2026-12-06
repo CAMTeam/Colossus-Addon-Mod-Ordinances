@@ -1,0 +1,15 @@
+Door de stad opgelegd programma dat het papierafval van bedrijven beperkt.  Vermindert de hoeveelheid afval.
+Maandelijkse kosten : 20 § + 0.0035 § per inwoner  ||  Effect op afval : 0.85 (- 15%)  ||  Effect op Co§§-vraag : 0.99 (- 1%)  ||  Effect op Co§§§-vraag : 0.99 (- 1%)
+Effecten :
+Invoeringskosten :
+250 §
+Intrekkingskosten :
+50 §
+Maandelijkse kosten :
+20 § + 0.0035 § per inwoner
+Effect op afval :
+0.85 (- 15%)
+Effect op Co§§-vraag :
+0.99 (- 1%)
+Effect op Co§§§-vraag :
+0.99 (- 1%)

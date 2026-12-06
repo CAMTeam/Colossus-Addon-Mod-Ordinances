@@ -1,0 +1,21 @@
+Program i financuar nga qyteti për nxitjen e kursimit të ujit.  Pakëson konsumin e ujit në të gjithë qytetin dhe ngarkesën e rrjetit të ujit.
+Kostoja mujore : 50 § + 0.005 § për banor  ||  Ulja e konsumit të ujit : 0.75 (- 25%)  ||  Efekti në kërkesën I-Ag : 0.95 (- 5%)  ||  Efekti në kërkesën I-D : 0.98 (- 2%)  ||  Efekti në kërkesën I-M : 0.98 (- 2%)  ||  Efekti në kërkesën I-Ht : 1.02 (+ 2%)  ||  Popullariteti i kryetarit : -2
+Efektet :
+Kostoja e miratimit :
+1000 §
+Kostoja e shfuqizimit :
+150 §
+Kostoja mujore :
+50 § + 0.005 § për banor
+Ulja e konsumit të ujit :
+0.75 (- 25%)
+Efekti në kërkesën I-Ag :
+0.95 (- 5%)
+Efekti në kërkesën I-D :
+0.98 (- 2%)
+Efekti në kërkesën I-M :
+0.98 (- 2%)
+Efekti në kërkesën I-Ht :
+1.02 (+ 2%)
+Popullariteti i kryetarit :
+-2

@@ -1,0 +1,14 @@
+Finansowany przez miasto program wychwytywania gazów z miejskich wysypisk.  Zmniejsza zanieczyszczenie powietrza przez wysypiska.
+Koszt miesięczny : 20 § + 0.001 § na mieszkańca  ||  Wpływ na zanieczyszczenie powietrza : 0.95 (- 5%)  ||  Wymaga wysypiska i elektrowni gazowej
+Efekty :
+Koszt wprowadzenia :
+200 §
+Koszt uchylenia :
+50 §
+Koszt miesięczny :
+20 § + 0.001 § na mieszkańca
+Wpływ na zanieczyszczenie powietrza :
+0.95 (- 5%)
+Wymaga wysypiska
+Wymaga elektrowni gazowej
+

@@ -1,0 +1,15 @@
+Kampanja matkailun lisäämiseksi.  Kaupalliset palvelut arvostavat sijoitusta.
+Kuukausikustannus : 250 § + 0.01 § per 1 § maamerkkien rahoitusta  ||  Vaikutus Cs§-kysyntään : 1.05 (+ 5%)  ||  Vaikutus Cs§§-kysyntään : 1.05 (+ 5%)  ||  Vaikutus Cs§§§-kysyntään : 1.05 (+ 5%)
+Vaikutukset :
+Käyttöönottokustannus :
+200 §
+Kumoamiskustannus :
+50 §
+Kuukausikustannus :
+250 § + 0.01 § per 1 § maamerkkien rahoitusta
+Vaikutus Cs§-kysyntään :
+1.05 (+ 5%)
+Vaikutus Cs§§-kysyntään :
+1.05 (+ 5%)
+Vaikutus Cs§§§-kysyntään :
+1.05 (+ 5%)

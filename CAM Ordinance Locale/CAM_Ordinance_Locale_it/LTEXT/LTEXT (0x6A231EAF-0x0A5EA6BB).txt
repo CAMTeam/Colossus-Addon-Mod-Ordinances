@@ -1,0 +1,15 @@
+Installazione di rilevatori di fumo in ogni edificio, sostenuta e controllata dal comune.  Aumenta l'efficacia dei vigili del fuoco.
+Costo mensile : 0 § + 0.002 § per abitante  ||  Effetto sull'infiammabilità : 0.5 (- 50%)  ||  Aumento del quoziente di salute : 102 (+ 2%)  ||  Effetto sulla domanda I-M : 1.02 (+ 2%)
+Effetti :
+Costo di attivazione :
+150 §
+Costo di revoca :
+25 §
+Costo mensile :
+0 § + 0.002 § per abitante
+Effetto sull'infiammabilità :
+0.5 (- 50%)
+Aumento del quoziente di salute :
+102 (+ 2%)
+Effetto sulla domanda I-M :
+1.02 (+ 2%)

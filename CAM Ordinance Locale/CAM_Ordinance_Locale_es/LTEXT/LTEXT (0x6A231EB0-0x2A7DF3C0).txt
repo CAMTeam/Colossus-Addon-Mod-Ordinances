@@ -1,0 +1,18 @@
+Programa financiado por el ayuntamiento para llevar atención sanitaria a los necesitados.  Mejora la salud de tus Sims más necesitados.
+Coste mensual : 150 § + 0.005 § por cada 1 § de fondos para las clínicas  ||  Aumento del cociente de salud : 115 (+ 15%)  ||  Descenso del cociente de salud : 200 (+100%)  ||  Efecto en la capacidad sanitaria : 115 (+ 15%)  ||  Efecto en el radio de cobertura sanitaria : 115 (+ 15%)
+Efectos :
+Coste de aprobación :
+150 §
+Coste de derogación :
+50 §
+Coste mensual :
+150 § + 0.005 § por cada 1 § de fondos para las clínicas
+Aumento del cociente de salud :
+115 (+ 15%)
+Descenso del cociente de salud :
+200 (+100%)
+Efecto en la capacidad sanitaria :
+115 (+ 15%)
+Efecto en el radio de cobertura sanitaria :
+115 (+ 15%)
+

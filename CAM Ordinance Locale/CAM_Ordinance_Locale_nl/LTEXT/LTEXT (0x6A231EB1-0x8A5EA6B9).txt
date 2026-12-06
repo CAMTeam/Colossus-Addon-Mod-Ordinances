@@ -1,0 +1,19 @@
+Door de stad opgelegde avondklok voor jongeren.  Een extreme maatregel om de criminaliteit te verminderen.
+Maandelijkse kosten : 250 § + 0.004 § per inwoner  ||  Effect op brandbaarheid : 1.1 (+ 10%)  ||  Stijging onderwijsquotiënt : 90 (- 10%)  ||  Effect op zorgcapaciteit : 90 (- 10%)  ||  Effect op criminaliteit : 0.35 (- 65%)  ||  Populariteit burgemeester : -20
+Effecten :
+Invoeringskosten :
+1000 §
+Intrekkingskosten :
+150 §
+Maandelijkse kosten :
+250 § + 0.004 § per inwoner
+Effect op brandbaarheid :
+1.1 (+ 10%)
+Stijging onderwijsquotiënt :
+90 (- 10%)
+Effect op zorgcapaciteit :
+90 (- 10%)
+Effect op criminaliteit :
+0.35 (- 65%)
+Populariteit burgemeester :
+-20

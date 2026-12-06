@@ -1,0 +1,19 @@
+Interdictum ab urbe impositum ne iuvenes noctu exeant.  Remedium extremum ad scelera minuenda.
+Sumptus menstruus : 250 § + 0.004 § in singulos cives  ||  Effectus in periculum ignis : 1.1 (+ 10%)  ||  Index eruditionis auctus : 90 (- 10%)  ||  Effectus in capacitatem valetudinariorum : 90 (- 10%)  ||  Effectus in scelera : 0.35 (- 65%)  ||  Gratia praefecti urbis : -20
+Effectus :
+Sumptus sanciendi :
+1000 §
+Sumptus abrogandi :
+150 §
+Sumptus menstruus :
+250 § + 0.004 § in singulos cives
+Effectus in periculum ignis :
+1.1 (+ 10%)
+Index eruditionis auctus :
+90 (- 10%)
+Effectus in capacitatem valetudinariorum :
+90 (- 10%)
+Effectus in scelera :
+0.35 (- 65%)
+Gratia praefecti urbis :
+-20

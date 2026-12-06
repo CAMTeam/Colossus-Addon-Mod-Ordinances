@@ -1,0 +1,15 @@
+Chương trình bắt buộc của thành phố nhằm hạn chế rác giấy của doanh nghiệp.  Giảm lượng rác thải.
+Chi phí hằng tháng : 20 § + 0.0035 § mỗi người  ||  Ảnh hưởng đến rác thải : 0.85 (- 15%)  ||  Ảnh hưởng đến nhu cầu Co§§ : 0.99 (- 1%)  ||  Ảnh hưởng đến nhu cầu Co§§§ : 0.99 (- 1%)
+Hiệu ứng :
+Chi phí ban hành :
+250 §
+Chi phí bãi bỏ :
+50 §
+Chi phí hằng tháng :
+20 § + 0.0035 § mỗi người
+Ảnh hưởng đến rác thải :
+0.85 (- 15%)
+Ảnh hưởng đến nhu cầu Co§§ :
+0.99 (- 1%)
+Ảnh hưởng đến nhu cầu Co§§§ :
+0.99 (- 1%)

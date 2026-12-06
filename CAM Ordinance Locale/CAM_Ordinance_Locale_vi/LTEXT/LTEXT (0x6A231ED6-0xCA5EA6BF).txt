@@ -1,0 +1,26 @@
+Chương trình bắt buộc của thành phố đặt ra tiêu chuẩn không khí và nước sạch cho ngành công nghiệp.  Giảm ô nhiễm không khí và nước nhưng sẽ ảnh hưởng đến nhu cầu công nghiệp.
+Chi phí hằng tháng : 200 § + 0.008 § mỗi người  ||  Ảnh hưởng đến ô nhiễm không khí : 0.8 (- 20%)  ||  Ảnh hưởng đến khí thải giao thông : 0.60 (-40%)  ||  Ô nhiễm nước : 50 (- 50%)  ||  Ảnh hưởng đến nhu cầu I-D : 0.85 (- 15%)  ||  Ảnh hưởng đến nhu cầu I-Ht : 1.05 (+ 5%)  ||  Lựa chọn phương tiện R§ & R§§ & R§§§ : -5 cho ô tô
+Hiệu ứng :
+Chi phí ban hành :
+500 §
+Chi phí bãi bỏ :
+350 §
+Chi phí hằng tháng :
+200 § + 0.008 § mỗi người
+Ảnh hưởng đến ô nhiễm không khí :
+0.8 (- 20%)
+Ảnh hưởng đến khí thải giao thông :
+0.60 (-40%)
+Ô nhiễm nước :
+50 (- 50%)
+Ảnh hưởng đến nhu cầu I-D :
+0.85 (- 15%)
+Ảnh hưởng đến nhu cầu I-Ht :
+1.05 (+ 5%)
+Lựa chọn phương tiện R§ :
+-5 cho ô tô
+Lựa chọn phương tiện R§§ :
+-5 cho ô tô
+Lựa chọn phương tiện R§§§ :
+-5 cho ô tô
+

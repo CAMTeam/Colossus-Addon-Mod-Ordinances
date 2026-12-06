@@ -1,0 +1,18 @@
+Door de stad gefinancierd programma dat zorg biedt aan wie het nodig heeft.  Verbetert de gezondheid van je armste Sims.
+Maandelijkse kosten : 150 § + 0.005 § per 1 § budget voor klinieken  ||  Stijging gezondheidsquotiënt : 115 (+ 15%)  ||  Daling gezondheidsquotiënt : 200 (+100%)  ||  Effect op zorgcapaciteit : 115 (+ 15%)  ||  Effect op dekkingsstraal zorg : 115 (+ 15%)
+Effecten :
+Invoeringskosten :
+150 §
+Intrekkingskosten :
+50 §
+Maandelijkse kosten :
+150 § + 0.005 § per 1 § budget voor klinieken
+Stijging gezondheidsquotiënt :
+115 (+ 15%)
+Daling gezondheidsquotiënt :
+200 (+100%)
+Effect op zorgcapaciteit :
+115 (+ 15%)
+Effect op dekkingsstraal zorg :
+115 (+ 15%)
+

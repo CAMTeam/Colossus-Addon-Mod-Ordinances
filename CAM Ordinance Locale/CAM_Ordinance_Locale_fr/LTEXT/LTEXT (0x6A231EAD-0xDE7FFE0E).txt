@@ -1,0 +1,19 @@
+Programme qui augmente les recettes de la ville et dissuade les Sims de prendre la voiture en installant des parcmètres dans divers quartiers.
+Recette mensuelle : 0 § + 0.015 § par habitant  ||  Effet sur la pollution due au trafic : 1.05 (+ 5%)  ||  Mode de déplacement R§ : +5 pour les transports en commun / -5 pour la voiture  ||  Mode de déplacement R§§ : +5 pour les transports en commun / -5 pour la voiture  ||  Mode de déplacement R§§§ : +5 pour les transports en commun / -5 pour la voiture  ||  Popularité du maire : -10
+Effets :
+Coût d'adoption :
+150 §
+Coût d'abrogation :
+0 §
+Recette mensuelle :
+0 § + 0.015 § par habitant
+Effet sur la pollution due au trafic :
+1.05 (+ 5%)
+Mode de déplacement R§ :
++5 pour les transports en commun / -5 pour la voiture
+Mode de déplacement R§§ :
++5 pour les transports en commun / -5 pour la voiture
+Mode de déplacement R§§§ :
++5 pour les transports en commun / -5 pour la voiture
+Popularité du maire :
+-10

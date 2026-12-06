@@ -1,0 +1,15 @@
+Kampania promocyjna mająca zwiększyć ruch turystyczny.  Handel i usługi doceniają tę inwestycję.
+Koszt miesięczny : 250 § + 0.01 § za każde 1 § finansowania zabytków  ||  Wpływ na popyt Cs§ : 1.05 (+ 5%)  ||  Wpływ na popyt Cs§§ : 1.05 (+ 5%)  ||  Wpływ na popyt Cs§§§ : 1.05 (+ 5%)
+Efekty :
+Koszt wprowadzenia :
+200 §
+Koszt uchylenia :
+50 §
+Koszt miesięczny :
+250 § + 0.01 § za każde 1 § finansowania zabytków
+Wpływ na popyt Cs§ :
+1.05 (+ 5%)
+Wpływ na popyt Cs§§ :
+1.05 (+ 5%)
+Wpływ na popyt Cs§§§ :
+1.05 (+ 5%)

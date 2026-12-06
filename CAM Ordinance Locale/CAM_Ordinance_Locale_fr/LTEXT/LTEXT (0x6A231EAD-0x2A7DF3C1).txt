@@ -1,0 +1,16 @@
+Déclare votre ville zone dénucléarisée.  Aucune centrale nucléaire ne pourra être construite et les centrales existantes seront démantelées.  Les écologistes adorent.
+Coût mensuel : 50 § + 0.001 § par habitant  ||  Effet sur la demande I-Ag : 1.05 (+ 5%)  ||  Effet sur la demande I-Ht : 0.9 (- 10%)  ||  Popularité du maire : +5
+Effets :
+Coût d'adoption :
+0 §
+Coût d'abrogation :
+100 §
+Coût mensuel :
+50 § + 0.001 § par habitant
+Effet sur la demande I-Ag :
+1.05 (+ 5%)
+Effet sur la demande I-Ht :
+0.9 (- 10%)
+Popularité du maire :
++5
+Centrales nucléaires indisponibles

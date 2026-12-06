@@ -1,0 +1,13 @@
+Program finansujący kursy resuscytacji dla mieszkańców; może poprawić zdrowie i samopoczucie Simów.
+Koszt miesięczny : 50 § + 0.005 § na mieszkańca  ||  Wzrost wskaźnika zdrowia : 150 (+ 50%)  ||  Wzrost wskaźnika wykształcenia : 110 (+ 10%)
+Efekty :
+Koszt wprowadzenia :
+10 §
+Koszt uchylenia :
+10 §
+Koszt miesięczny :
+50 § + 0.005 § na mieszkańca
+Wzrost wskaźnika zdrowia :
+150 (+ 50%)
+Wzrost wskaźnika wykształcenia :
+110 (+ 10%)

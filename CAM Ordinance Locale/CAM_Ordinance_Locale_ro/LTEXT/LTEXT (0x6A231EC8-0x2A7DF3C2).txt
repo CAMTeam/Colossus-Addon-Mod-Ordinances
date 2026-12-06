@@ -1,0 +1,18 @@
+Campanie care mărește finanțarea orașului pentru biblioteci și școli.  Sporește efectul acestor instituții asupra educației similor.
+Cost lunar : 150 § + 0.005 § la fiecare 1 § din fondurile pentru biblioteci  ||  Creșterea indicelui de educație : 115 (+ 15%)  ||  Scăderea indicelui de educație : 200 (+100%)  ||  Efect asupra capacității școlilor : 115 (+ 15%)  ||  Efect % asupra razei de acoperire a școlilor : 115 (+ 15%)
+Efecte :
+Cost de adoptare :
+150 §
+Cost de abrogare :
+50 §
+Cost lunar :
+150 § + 0.005 § la fiecare 1 § din fondurile pentru biblioteci
+Creșterea indicelui de educație :
+115 (+ 15%)
+Scăderea indicelui de educație :
+200 (+100%)
+Efect asupra capacității școlilor :
+115 (+ 15%)
+Efect % asupra razei de acoperire a școlilor :
+115 (+ 15%)
+

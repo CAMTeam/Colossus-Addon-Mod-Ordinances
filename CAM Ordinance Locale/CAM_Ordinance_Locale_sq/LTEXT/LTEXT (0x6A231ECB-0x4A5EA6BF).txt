@@ -1,0 +1,13 @@
+Program që financon kurse të ringjalljes kardiopulmonare për qytetarët; mund të përmirësojë shëndetin dhe mirëqenien e simëve.
+Kostoja mujore : 50 § + 0.005 § për banor  ||  Rritja e treguesit të shëndetit : 150 (+ 50%)  ||  Rritja e treguesit të arsimit : 110 (+ 10%)
+Efektet :
+Kostoja e miratimit :
+10 §
+Kostoja e shfuqizimit :
+10 §
+Kostoja mujore :
+50 § + 0.005 § për banor
+Rritja e treguesit të shëndetit :
+150 (+ 50%)
+Rritja e treguesit të arsimit :
+110 (+ 10%)

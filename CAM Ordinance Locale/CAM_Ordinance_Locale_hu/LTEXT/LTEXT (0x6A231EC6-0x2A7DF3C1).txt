@@ -1,0 +1,16 @@
+Atommentes övezetté nyilvánítja a várost.  Nem építhetők atomerőművek, a meglévőket pedig leszerelik.  A környezetvédők imádják.
+Havi költség : 50 § + 0.001 § lakosonként  ||  Hatás a(z) I-Ag keresletre : 1.05 (+ 5%)  ||  Hatás a(z) I-Ht keresletre : 0.9 (- 10%)  ||  Polgármester népszerűsége : +5
+Hatások :
+Bevezetés költsége :
+0 §
+Visszavonás költsége :
+100 §
+Havi költség :
+50 § + 0.001 § lakosonként
+Hatás a(z) I-Ag keresletre :
+1.05 (+ 5%)
+Hatás a(z) I-Ht keresletre :
+0.9 (- 10%)
+Polgármester népszerűsége :
++5
+Atomerőművek nem elérhetők

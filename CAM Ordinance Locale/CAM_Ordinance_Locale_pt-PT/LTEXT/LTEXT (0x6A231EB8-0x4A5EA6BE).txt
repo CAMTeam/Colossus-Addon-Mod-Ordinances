@@ -1,0 +1,14 @@
+Programa financiado pela câmara municipal para levar o desporto aos jovens da cidade.  Ajuda a reduzir a criminalidade e aumenta a eficácia das escolas.
+Custo mensal : 100 § + 0.003 § por cada 1 § de verba para os parques  ||  Efeito na criminalidade : 0.85 (- 15%)  ||  Aumento do QE escolar : 103 (+ 3%)  ||  Requer parque
+Efeitos :
+Custo de aprovação :
+200 §
+Custo de revogação :
+50 §
+Custo mensal :
+100 § + 0.003 § por cada 1 § de verba para os parques
+Efeito na criminalidade :
+0.85 (- 15%)
+Aumento do QE escolar :
+103 (+ 3%)
+Requer parque

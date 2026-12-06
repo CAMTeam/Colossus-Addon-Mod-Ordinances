@@ -1,0 +1,15 @@
+Áætlun sem borgin setur til að takmarka pappírsúrgang fyrirtækja.  Dregur úr magni sorps.
+Mánaðarlegur kostnaður : 20 § + 0.0035 § á íbúa  ||  Áhrif á sorp : 0.85 (- 15%)  ||  Áhrif á Co§§-eftirspurn : 0.99 (- 1%)  ||  Áhrif á Co§§§-eftirspurn : 0.99 (- 1%)
+Áhrif :
+Kostnaður við setningu :
+250 §
+Kostnaður við afnám :
+50 §
+Mánaðarlegur kostnaður :
+20 § + 0.0035 § á íbúa
+Áhrif á sorp :
+0.85 (- 15%)
+Áhrif á Co§§-eftirspurn :
+0.99 (- 1%)
+Áhrif á Co§§§-eftirspurn :
+0.99 (- 1%)

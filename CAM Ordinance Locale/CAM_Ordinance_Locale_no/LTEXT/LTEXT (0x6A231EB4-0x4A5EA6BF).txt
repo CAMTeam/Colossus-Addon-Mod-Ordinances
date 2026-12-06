@@ -1,0 +1,13 @@
+Program som finansierer HLR-kurs for innbyggerne; kan forbedre simmenes helse og trivsel.
+Månedlig kostnad : 50 § + 0.005 § per innbygger  ||  Økning i helsekvotient : 150 (+ 50%)  ||  Økning i utdanningskvotient : 110 (+ 10%)
+Virkninger :
+Innføringskostnad :
+10 §
+Opphevingskostnad :
+10 §
+Månedlig kostnad :
+50 § + 0.005 § per innbygger
+Økning i helsekvotient :
+150 (+ 50%)
+Økning i utdanningskvotient :
+110 (+ 10%)

@@ -1,0 +1,19 @@
+Programm, das durch Parkuhren in verschiedenen Gebieten die Einnahmen der Stadt erhöht und Sims vom Autofahren abhält.
+Monatliche Einnahmen : 0 § + 0.015 § pro Einwohner  ||  Auswirkung auf Verkehrsabgase : 1.05 (+ 5%)  ||  R§-Verkehrsmittelwahl : +5 für Nahverkehr / -5 für Autos  ||  R§§-Verkehrsmittelwahl : +5 für Nahverkehr / -5 für Autos  ||  R§§§-Verkehrsmittelwahl : +5 für Nahverkehr / -5 für Autos  ||  Beliebtheit des Bürgermeisters : -10
+Auswirkungen :
+Einführungskosten :
+150 §
+Aufhebungskosten :
+0 §
+Monatliche Einnahmen :
+0 § + 0.015 § pro Einwohner
+Auswirkung auf Verkehrsabgase :
+1.05 (+ 5%)
+R§-Verkehrsmittelwahl :
++5 für Nahverkehr / -5 für Autos
+R§§-Verkehrsmittelwahl :
++5 für Nahverkehr / -5 für Autos
+R§§§-Verkehrsmittelwahl :
++5 für Nahverkehr / -5 für Autos
+Beliebtheit des Bürgermeisters :
+-10

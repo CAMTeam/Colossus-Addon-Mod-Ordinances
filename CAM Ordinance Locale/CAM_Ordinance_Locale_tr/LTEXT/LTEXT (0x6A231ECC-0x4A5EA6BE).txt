@@ -1,0 +1,14 @@
+Şehrin gençlerine spor imkânı sunan, şehrin finanse ettiği program.  Suçu azaltmaya yardımcı olur ve okulların etkinliğini artırır.
+Aylık maliyet : 100 § + parklar için ayrılan her 1 § başına 0.003 §  ||  Suça etkisi : 0.85 (- 15%)  ||  Eğitim endeksinde artış : 103 (+ 3%)  ||  Park gerekir
+Etkiler :
+Yürürlüğe koyma maliyeti :
+200 §
+Kaldırma maliyeti :
+50 §
+Aylık maliyet :
+100 § + parklar için ayrılan her 1 § başına 0.003 §
+Suça etkisi :
+0.85 (- 15%)
+Eğitim endeksinde artış :
+103 (+ 3%)
+Park gerekir

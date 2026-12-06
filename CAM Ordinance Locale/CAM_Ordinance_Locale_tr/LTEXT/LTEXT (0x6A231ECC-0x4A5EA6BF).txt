@@ -1,0 +1,13 @@
+Halka yönelik kalp masajı ve suni solunum kurslarını finanse eden program; simlerin sağlığını ve refahını iyileştirebilir.
+Aylık maliyet : 50 § + kişi başına 0.005 §  ||  Sağlık endeksinde artış : 150 (+ 50%)  ||  Eğitim endeksinde artış : 110 (+ 10%)
+Etkiler :
+Yürürlüğe koyma maliyeti :
+10 §
+Kaldırma maliyeti :
+10 §
+Aylık maliyet :
+50 § + kişi başına 0.005 §
+Sağlık endeksinde artış :
+150 (+ 50%)
+Eğitim endeksinde artış :
+110 (+ 10%)

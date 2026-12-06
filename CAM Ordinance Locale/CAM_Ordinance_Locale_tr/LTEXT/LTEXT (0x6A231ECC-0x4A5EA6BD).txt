@@ -1,0 +1,12 @@
+Mahallede suçu önlemeye çalışan sakinleri eğiten ve destekleyen, şehrin finanse ettiği program.  Şehirde suçla mücadelenin etkinliğini artırır.
+Aylık maliyet : 100 § + kişi başına 0.001 §  ||  Suça etkisi : 0.80 (- 20%)  ||  Polis karakolu gerekir
+Etkiler :
+Yürürlüğe koyma maliyeti :
+150 §
+Kaldırma maliyeti :
+0 §
+Aylık maliyet :
+100 § + kişi başına 0.001 §
+Suça etkisi :
+0.80 (- 20%)
+Polis karakolu gerekir

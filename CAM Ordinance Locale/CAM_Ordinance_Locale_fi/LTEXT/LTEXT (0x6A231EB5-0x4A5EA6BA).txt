@@ -1,0 +1,14 @@
+Kaupungin rahoittama jätteiden lajittelun edistäminen, joka tehostaa jätehuoltoa. Vähentää kaatopaikoille tai jätteenpolttolaitoksiin vietävän jätteen määrää. Tämä asetus edellyttää kunnallista kierrätyslaitosta.
+Kuukausikustannus : 150 § + 0.003 § per 1 § kierrätyksen rahoitusta  ||  Veden saastuminen : 0.9 (- 10%)  ||  Vaikutus jätteisiin : 0.85 (- 15%)  ||  Vaatii kierrätyskeskuksen
+Vaikutukset :
+Käyttöönottokustannus :
+150 §
+Kumoamiskustannus :
+50 §
+Kuukausikustannus :
+150 § + 0.003 § per 1 § kierrätyksen rahoitusta
+Veden saastuminen :
+0.9 (- 10%)
+Vaikutus jätteisiin :
+0.85 (- 15%)
+Vaatii kierrätyskeskuksen

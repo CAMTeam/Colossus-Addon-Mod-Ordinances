@@ -1,0 +1,15 @@
+Kampanyang pang-promosyon para dumami ang turista.  Pinahahalagahan ng mga negosyo ang pamumuhunang ito.
+Buwanang gastos : 250 § + 0.01 § bawat 1 § na pondo para sa mga landmark  ||  Epekto sa demand ng Cs§ : 1.05 (+ 5%)  ||  Epekto sa demand ng Cs§§ : 1.05 (+ 5%)  ||  Epekto sa demand ng Cs§§§ : 1.05 (+ 5%)
+Mga epekto :
+Gastos sa pagpapatupad :
+200 §
+Gastos sa pagbawi :
+50 §
+Buwanang gastos :
+250 § + 0.01 § bawat 1 § na pondo para sa mga landmark
+Epekto sa demand ng Cs§ :
+1.05 (+ 5%)
+Epekto sa demand ng Cs§§ :
+1.05 (+ 5%)
+Epekto sa demand ng Cs§§§ :
+1.05 (+ 5%)

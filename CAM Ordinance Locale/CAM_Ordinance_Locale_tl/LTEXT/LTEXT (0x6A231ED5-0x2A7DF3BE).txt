@@ -1,0 +1,19 @@
+Kampanyang pinopondohan ng lungsod na humihikayat sa mga Sim na sumabay sa iisang sasakyan papunta sa trabaho.  Makatutulong na bawasan ang trapiko dahil sa pagbibiyahe.
+Buwanang gastos : 50 § + 0.005 § bawat tao  ||  Epekto sa polusyon sa hangin : 0.98 (- 2%)  ||  Epekto sa usok ng trapiko : 0.9 (- 10%)  ||  Pagpili ng transportasyon ng R§ : +15 para sa pampublikong sasakyan / -15 para sa kotse  ||  Pagpili ng transportasyon ng R§§ : +15 para sa pampublikong sasakyan / -15 para sa kotse  ||  Pagpili ng transportasyon ng R§§§ : +25 para sa pampublikong sasakyan / -25 para sa kotse
+Mga epekto :
+Gastos sa pagpapatupad :
+800 §
+Gastos sa pagbawi :
+100 §
+Buwanang gastos :
+50 § + 0.005 § bawat tao
+Epekto sa polusyon sa hangin :
+0.98 (- 2%)
+Epekto sa usok ng trapiko :
+0.9 (- 10%)
+Pagpili ng transportasyon ng R§ :
++15 para sa pampublikong sasakyan / -15 para sa kotse
+Pagpili ng transportasyon ng R§§ :
++15 para sa pampublikong sasakyan / -15 para sa kotse
+Pagpili ng transportasyon ng R§§§ :
++25 para sa pampublikong sasakyan / -25 para sa kotse

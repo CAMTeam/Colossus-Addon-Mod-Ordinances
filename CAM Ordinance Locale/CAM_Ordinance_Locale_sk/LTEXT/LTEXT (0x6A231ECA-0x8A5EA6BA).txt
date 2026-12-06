@@ -1,0 +1,13 @@
+Mestský program na podporu recyklácie starých pneumatík.  Znižuje znečistenie a ich nevzhľadné využitie ako hojdačiek alebo hryzačiek pre psov.
+Mesačné náklady : 20 § + 0.001 § na obyvateľa  ||  Vplyv na odpad : 0.95 (- 5%)  ||  Znečistenie vody : 0.95 (- 5%)
+Účinky :
+Náklady na zavedenie :
+250 §
+Náklady na zrušenie :
+100 §
+Mesačné náklady :
+20 § + 0.001 § na obyvateľa
+Vplyv na odpad :
+0.95 (- 5%)
+Znečistenie vody :
+0.95 (- 5%) 

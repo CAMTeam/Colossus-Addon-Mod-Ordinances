@@ -1,0 +1,14 @@
+Byfinansieret fremme af affaldssortering, der giver en mere effektiv bortskaffelse. Mindsker mængden af affald, der køres til lossepladser eller forbrændingsanlæg. Denne vedtægt kræver et kommunalt genbrugsanlæg.
+Månedlig udgift : 150 § + 0.003 § pr. 1 § bevilget til genbrug  ||  Vandforurening : 0.9 (- 10%)  ||  Virkning på affald : 0.85 (- 15%)  ||  Kræver genbrugsstation
+Virkninger :
+Indførelsesomkostning :
+150 §
+Ophævelsesomkostning :
+50 §
+Månedlig udgift :
+150 § + 0.003 § pr. 1 § bevilget til genbrug
+Vandforurening :
+0.9 (- 10%)
+Virkning på affald :
+0.85 (- 15%)
+Kræver genbrugsstation

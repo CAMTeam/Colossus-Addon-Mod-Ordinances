@@ -1,0 +1,17 @@
+Programa financiado pela prefeitura para reduzir as emissões poluentes dos automóveis.  Diminui a poluição do ar em cidades muito congestionadas.
+Custo mensal : 50 § + 0.004 § por habitante  ||  Efeito na poluição do ar : 0.95 (- 5%)  ||  Efeito na poluição do trânsito : 0.9 (-10%)  ||  Aumento do quociente de saúde : 102 (+ 2%)  ||  Popularidade do prefeito : +2
+Efeitos :
+Custo de implantação :
+200 §
+Custo de revogação :
+100 §
+Custo mensal :
+50 § + 0.004 § por habitante
+Efeito na poluição do ar :
+0.95 (- 5%)
+Efeito na poluição do trânsito :
+0.9 (-10%)
+Aumento do quociente de saúde :
+102 (+ 2%)
+Popularidade do prefeito :
++2

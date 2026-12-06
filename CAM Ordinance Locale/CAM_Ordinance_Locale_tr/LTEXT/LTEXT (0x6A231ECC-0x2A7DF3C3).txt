@@ -1,0 +1,19 @@
+Toplu taşımayı teşvik eden, şehrin finanse ettiği işe gidiş servis otobüsleri.  İşe gidiş gelişten kaynaklanan trafik sıkışıklığını azaltmaya yardımcı olur.
+Aylık maliyet : 50 § + kişi başına 0.005 §  ||  Hava kirliliğine etkisi : 0.98 (- 2%)  ||  Trafik kaynaklı kirliliğe etkisi : 0.9 (- 10%)  ||  R§ ulaşım tercihi : toplu taşıma için +15 / en hızlı rota için -15  ||  R§§ ulaşım tercihi : toplu taşıma için +25 / en hızlı rota için -25  ||  R§§§ ulaşım tercihi : toplu taşıma için +15 / en hızlı rota için -15
+Etkiler :
+Yürürlüğe koyma maliyeti :
+800 §
+Kaldırma maliyeti :
+100 §
+Aylık maliyet :
+50 § + kişi başına 0.005 §
+Hava kirliliğine etkisi :
+0.98 (- 2%)
+Trafik kaynaklı kirliliğe etkisi :
+0.9 (- 10%)
+R§ ulaşım tercihi :
+toplu taşıma için +15 / en hızlı rota için -15
+R§§ ulaşım tercihi :
+toplu taşıma için +25 / en hızlı rota için -25
+R§§§ ulaşım tercihi :
+toplu taşıma için +15 / en hızlı rota için -15

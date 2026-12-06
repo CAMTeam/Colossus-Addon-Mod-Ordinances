@@ -1,0 +1,13 @@
+Ohjelma, joka rahoittaa asukkaiden elvytyskoulutusta; voi parantaa simiesi terveyttä ja hyvinvointia.
+Kuukausikustannus : 50 § + 0.005 § asukasta kohden  ||  Terveysosamäärän nousu : 150 (+ 50%)  ||  Koulutusosamäärän nousu : 110 (+ 10%)
+Vaikutukset :
+Käyttöönottokustannus :
+10 §
+Kumoamiskustannus :
+10 §
+Kuukausikustannus :
+50 § + 0.005 § asukasta kohden
+Terveysosamäärän nousu :
+150 (+ 50%)
+Koulutusosamäärän nousu :
+110 (+ 10%)

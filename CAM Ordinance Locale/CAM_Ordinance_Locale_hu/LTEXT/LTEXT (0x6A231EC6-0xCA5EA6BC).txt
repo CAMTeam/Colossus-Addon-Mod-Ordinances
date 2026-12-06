@@ -1,0 +1,19 @@
+A város által finanszírozott program az energiatakarékosság ösztönzésére.  Csökkenti az áramfogyasztást az egész városban.
+Havi költség : 0 § + 0.005 § lakosonként  ||  Áramfogyasztás csökkenése : 0.75 (- 25%)  ||  Hatás a(z) I-D keresletre : 0.98 (- 2%)  ||  Hatás a(z) I-M keresletre : 0.98 (- 2%)  ||  Hatás a(z) I-Ht keresletre : 1.02 (+ 2%)  ||  Polgármester népszerűsége : -2
+Hatások :
+Bevezetés költsége :
+1000 §
+Visszavonás költsége :
+150 §
+Havi költség :
+0 § + 0.005 § lakosonként
+Áramfogyasztás csökkenése :
+0.75 (- 25%)
+Hatás a(z) I-D keresletre :
+0.98 (- 2%)
+Hatás a(z) I-M keresletre :
+0.98 (- 2%)
+Hatás a(z) I-Ht keresletre :
+1.02 (+ 2%)
+Polgármester népszerűsége :
+-2

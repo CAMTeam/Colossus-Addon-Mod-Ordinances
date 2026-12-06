@@ -1,0 +1,15 @@
+Program som staden inför för att begränsa företagens pappersavfall.  Minskar mängden avfall.
+Månadskostnad : 20 § + 0.0035 § per invånare  ||  Effekt på avfall : 0.85 (- 15%)  ||  Effekt på Co§§-efterfrågan : 0.99 (- 1%)  ||  Effekt på Co§§§-efterfrågan : 0.99 (- 1%)
+Effekter :
+Införandekostnad :
+250 §
+Upphävandekostnad :
+50 §
+Månadskostnad :
+20 § + 0.0035 § per invånare
+Effekt på avfall :
+0.85 (- 15%)
+Effekt på Co§§-efterfrågan :
+0.99 (- 1%)
+Effekt på Co§§§-efterfrågan :
+0.99 (- 1%)

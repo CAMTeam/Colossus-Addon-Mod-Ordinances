@@ -1,0 +1,17 @@
+Byfinansieret program, der skal mindske bilernes udstødning.  Sænker luftforureningen i stærkt trafikerede byer.
+Månedlig udgift : 50 § + 0.004 § pr. indbygger  ||  Virkning på luftforurening : 0.95 (- 5%)  ||  Virkning på trafikforurening : 0.9 (-10%)  ||  Stigning i sundhedskvotient : 102 (+ 2%)  ||  Borgmesterens popularitet : +2
+Virkninger :
+Indførelsesomkostning :
+200 §
+Ophævelsesomkostning :
+100 §
+Månedlig udgift :
+50 § + 0.004 § pr. indbygger
+Virkning på luftforurening :
+0.95 (- 5%)
+Virkning på trafikforurening :
+0.9 (-10%)
+Stigning i sundhedskvotient :
+102 (+ 2%)
+Borgmesterens popularitet :
++2

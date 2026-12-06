@@ -1,0 +1,12 @@
+Chương trình do thành phố tài trợ nhằm huấn luyện và hỗ trợ người dân tham gia phòng chống tội phạm.  Tăng hiệu quả giảm tội phạm trong thành phố.
+Chi phí hằng tháng : 100 § + 0.001 § mỗi người  ||  Ảnh hưởng đến tội phạm : 0.80 (- 20%)  ||  Cần đồn cảnh sát
+Hiệu ứng :
+Chi phí ban hành :
+150 §
+Chi phí bãi bỏ :
+0 §
+Chi phí hằng tháng :
+100 § + 0.001 § mỗi người
+Ảnh hưởng đến tội phạm :
+0.80 (- 20%)
+Cần đồn cảnh sát

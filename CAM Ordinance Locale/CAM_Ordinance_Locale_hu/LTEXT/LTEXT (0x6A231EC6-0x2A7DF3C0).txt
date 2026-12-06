@@ -1,0 +1,18 @@
+A város által finanszírozott program, amely egészségügyi ellátást nyújt a rászorulóknak.  Javítja a legrászorultabb simek egészségét.
+Havi költség : 150 § + 0.005 § minden 1 § klinikák támogatása után  ||  Egészségi mutató növekedése : 115 (+ 15%)  ||  Egészségi mutató csökkenése : 200 (+100%)  ||  Hatás az egészségügyi kapacitásra : 115 (+ 15%)  ||  Hatás az egészségügyi ellátási körzetre : 115 (+ 15%)
+Hatások :
+Bevezetés költsége :
+150 §
+Visszavonás költsége :
+50 §
+Havi költség :
+150 § + 0.005 § minden 1 § klinikák támogatása után
+Egészségi mutató növekedése :
+115 (+ 15%)
+Egészségi mutató csökkenése :
+200 (+100%)
+Hatás az egészségügyi kapacitásra :
+115 (+ 15%)
+Hatás az egészségügyi ellátási körzetre :
+115 (+ 15%)
+

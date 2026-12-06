@@ -1,0 +1,26 @@
+Programma imposto dal comune che fissa standard di qualità dell'aria e dell'acqua per l'industria.  Riduce l'inquinamento di aria e acqua, ma ha un impatto sulla domanda industriale.
+Costo mensile : 200 § + 0.008 § per abitante  ||  Effetto sull'inquinamento atmosferico : 0.8 (- 20%)  ||  Effetto sull'inquinamento da traffico : 0.60 (-40%)  ||  Inquinamento idrico : 50 (- 50%)  ||  Effetto sulla domanda I-D : 0.85 (- 15%)  ||  Effetto sulla domanda I-Ht : 1.05 (+ 5%)  ||  Strategia di spostamento R§ & R§§ & R§§§ : -5 per l'auto
+Effetti :
+Costo di attivazione :
+500 §
+Costo di revoca :
+350 §
+Costo mensile :
+200 § + 0.008 § per abitante
+Effetto sull'inquinamento atmosferico :
+0.8 (- 20%)
+Effetto sull'inquinamento da traffico :
+0.60 (-40%)
+Inquinamento idrico :
+50 (- 50%)
+Effetto sulla domanda I-D :
+0.85 (- 15%)
+Effetto sulla domanda I-Ht :
+1.05 (+ 5%)
+Strategia di spostamento R§ :
+-5 per l'auto
+Strategia di spostamento R§§ :
+-5 per l'auto
+Strategia di spostamento R§§§ :
+-5 per l'auto
+

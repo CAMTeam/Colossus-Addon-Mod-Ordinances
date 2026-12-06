@@ -1,0 +1,14 @@
+Campagne financée par la ville pour le tri des déchets, rendant leur traitement plus efficace. Réduit la quantité de déchets envoyés en décharge ou en usine d'incinération. Un centre de recyclage municipal est nécessaire pour cet arrêté.
+Coût mensuel : 150 § + 0.003 § par tranche de 1 § de budget pour le recyclage  ||  Pollution de l'eau : 0.9 (- 10%)  ||  Effet sur les déchets : 0.85 (- 15%)  ||  Centre de recyclage requis
+Effets :
+Coût d'adoption :
+150 §
+Coût d'abrogation :
+50 §
+Coût mensuel :
+150 § + 0.003 § par tranche de 1 § de budget pour le recyclage
+Pollution de l'eau :
+0.9 (- 10%)
+Effet sur les déchets :
+0.85 (- 15%)
+Centre de recyclage requis

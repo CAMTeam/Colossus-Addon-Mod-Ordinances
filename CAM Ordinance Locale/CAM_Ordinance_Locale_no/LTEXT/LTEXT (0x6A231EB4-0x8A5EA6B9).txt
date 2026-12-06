@@ -1,0 +1,19 @@
+Portforbud for ungdom pålagt av byen.  Et ekstremt tiltak for å redusere kriminaliteten.
+Månedlig kostnad : 250 § + 0.004 § per innbygger  ||  Virkning på brannfare : 1.1 (+ 10%)  ||  Økning i utdanningskvotient : 90 (- 10%)  ||  Virkning på helsekapasitet : 90 (- 10%)  ||  Virkning på kriminalitet : 0.35 (- 65%)  ||  Ordførerens popularitet : -20
+Virkninger :
+Innføringskostnad :
+1000 §
+Opphevingskostnad :
+150 §
+Månedlig kostnad :
+250 § + 0.004 § per innbygger
+Virkning på brannfare :
+1.1 (+ 10%)
+Økning i utdanningskvotient :
+90 (- 10%)
+Virkning på helsekapasitet :
+90 (- 10%)
+Virkning på kriminalitet :
+0.35 (- 65%)
+Ordførerens popularitet :
+-20

@@ -1,0 +1,14 @@
+Kaupungin rahoittama ohjelma, joka tuo urheilun kaupungin nuorten ulottuville.  Auttaa vähentämään rikollisuutta ja tehostaa koulujen toimintaa.
+Kuukausikustannus : 100 § + 0.003 § per 1 § puistojen rahoitusta  ||  Vaikutus rikollisuuteen : 0.85 (- 15%)  ||  Koulutusosamäärän nousu : 103 (+ 3%)  ||  Vaatii puiston
+Vaikutukset :
+Käyttöönottokustannus :
+200 §
+Kumoamiskustannus :
+50 §
+Kuukausikustannus :
+100 § + 0.003 § per 1 § puistojen rahoitusta
+Vaikutus rikollisuuteen :
+0.85 (- 15%)
+Koulutusosamäärän nousu :
+103 (+ 3%)
+Vaatii puiston

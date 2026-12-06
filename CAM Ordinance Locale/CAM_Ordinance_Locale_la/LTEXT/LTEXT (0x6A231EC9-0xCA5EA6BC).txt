@@ -1,0 +1,19 @@
+Consilium ab urbe sumptum ad vim electricam parcendam.  Usum vis electricae per totam urbem minuit.
+Sumptus menstruus : 0 § + 0.005 § in singulos cives  ||  Usus vis electricae minutus : 0.75 (- 25%)  ||  Effectus in postulationem I-D : 0.98 (- 2%)  ||  Effectus in postulationem I-M : 0.98 (- 2%)  ||  Effectus in postulationem I-Ht : 1.02 (+ 2%)  ||  Gratia praefecti urbis : -2
+Effectus :
+Sumptus sanciendi :
+1000 §
+Sumptus abrogandi :
+150 §
+Sumptus menstruus :
+0 § + 0.005 § in singulos cives
+Usus vis electricae minutus :
+0.75 (- 25%)
+Effectus in postulationem I-D :
+0.98 (- 2%)
+Effectus in postulationem I-M :
+0.98 (- 2%)
+Effectus in postulationem I-Ht :
+1.02 (+ 2%)
+Gratia praefecti urbis :
+-2

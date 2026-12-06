@@ -1,0 +1,26 @@
+Program som byen pålegger, med krav om ren luft og rent vann for industrien.  Reduserer luft- og vannforurensningen, men påvirker etterspørselen etter industri.
+Månedlig kostnad : 200 § + 0.008 § per innbygger  ||  Virkning på luftforurensning : 0.8 (- 20%)  ||  Virkning på trafikkforurensning : 0.60 (-40%)  ||  Vannforurensning : 50 (- 50%)  ||  Virkning på I-D-etterspørsel : 0.85 (- 15%)  ||  Virkning på I-Ht-etterspørsel : 1.05 (+ 5%)  ||  R§ & R§§ & R§§§-transportvalg : -5 for bil
+Virkninger :
+Innføringskostnad :
+500 §
+Opphevingskostnad :
+350 §
+Månedlig kostnad :
+200 § + 0.008 § per innbygger
+Virkning på luftforurensning :
+0.8 (- 20%)
+Virkning på trafikkforurensning :
+0.60 (-40%)
+Vannforurensning :
+50 (- 50%)
+Virkning på I-D-etterspørsel :
+0.85 (- 15%)
+Virkning på I-Ht-etterspørsel :
+1.05 (+ 5%)
+R§-transportvalg :
+-5 for bil
+R§§-transportvalg :
+-5 for bil
+R§§§-transportvalg :
+-5 for bil
+

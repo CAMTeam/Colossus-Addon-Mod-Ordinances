@@ -1,0 +1,19 @@
+A város által elrendelt kijárási tilalom a fiatalok számára.  Szélsőséges intézkedés a bűnözés csökkentésére.
+Havi költség : 250 § + 0.004 § lakosonként  ||  Hatás a tűzveszélyre : 1.1 (+ 10%)  ||  Képzettségi mutató növekedése : 90 (- 10%)  ||  Hatás az egészségügyi kapacitásra : 90 (- 10%)  ||  Hatás a bűnözésre : 0.35 (- 65%)  ||  Polgármester népszerűsége : -20
+Hatások :
+Bevezetés költsége :
+1000 §
+Visszavonás költsége :
+150 §
+Havi költség :
+250 § + 0.004 § lakosonként
+Hatás a tűzveszélyre :
+1.1 (+ 10%)
+Képzettségi mutató növekedése :
+90 (- 10%)
+Hatás az egészségügyi kapacitásra :
+90 (- 10%)
+Hatás a bűnözésre :
+0.35 (- 65%)
+Polgármester népszerűsége :
+-20

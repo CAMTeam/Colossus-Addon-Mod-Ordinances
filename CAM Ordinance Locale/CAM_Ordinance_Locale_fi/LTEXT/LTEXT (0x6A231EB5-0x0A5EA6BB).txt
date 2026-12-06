@@ -1,0 +1,15 @@
+Kaupungin tukema ja valvoma palovaroittimien asennus jokaiseen rakennukseen.  Tehostaa paloasemiesi toimintaa.
+Kuukausikustannus : 0 § + 0.002 § asukasta kohden  ||  Vaikutus palonarkuuteen : 0.5 (- 50%)  ||  Terveysosamäärän nousu : 102 (+ 2%)  ||  Vaikutus I-M-kysyntään : 1.02 (+ 2%)
+Vaikutukset :
+Käyttöönottokustannus :
+150 §
+Kumoamiskustannus :
+25 §
+Kuukausikustannus :
+0 § + 0.002 § asukasta kohden
+Vaikutus palonarkuuteen :
+0.5 (- 50%)
+Terveysosamäärän nousu :
+102 (+ 2%)
+Vaikutus I-M-kysyntään :
+1.02 (+ 2%)

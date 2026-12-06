@@ -1,0 +1,19 @@
+Kaupungin rahoittama ohjelma energiansäästön edistämiseksi.  Vähentää sähkönkulutusta koko kaupungissa.
+Kuukausikustannus : 0 § + 0.005 § asukasta kohden  ||  Sähkönkulutuksen väheneminen : 0.75 (- 25%)  ||  Vaikutus I-D-kysyntään : 0.98 (- 2%)  ||  Vaikutus I-M-kysyntään : 0.98 (- 2%)  ||  Vaikutus I-Ht-kysyntään : 1.02 (+ 2%)  ||  Pormestarin suosio : -2
+Vaikutukset :
+Käyttöönottokustannus :
+1000 §
+Kumoamiskustannus :
+150 §
+Kuukausikustannus :
+0 § + 0.005 § asukasta kohden
+Sähkönkulutuksen väheneminen :
+0.75 (- 25%)
+Vaikutus I-D-kysyntään :
+0.98 (- 2%)
+Vaikutus I-M-kysyntään :
+0.98 (- 2%)
+Vaikutus I-Ht-kysyntään :
+1.02 (+ 2%)
+Pormestarin suosio :
+-2

@@ -1,0 +1,18 @@
+Chiến dịch tăng ngân sách của thành phố cho thư viện và trường học.  Tăng tác động của các cơ sở này đối với việc học của Sim.
+Chi phí hằng tháng : 150 § + 0.005 § cho mỗi 1 § ngân sách thư viện  ||  Tăng chỉ số giáo dục : 115 (+ 15%)  ||  Giảm chỉ số giáo dục : 200 (+100%)  ||  Ảnh hưởng đến sức chứa trường học : 115 (+ 15%)  ||  Ảnh hưởng % đến bán kính phục vụ trường học : 115 (+ 15%)
+Hiệu ứng :
+Chi phí ban hành :
+150 §
+Chi phí bãi bỏ :
+50 §
+Chi phí hằng tháng :
+150 § + 0.005 § cho mỗi 1 § ngân sách thư viện
+Tăng chỉ số giáo dục :
+115 (+ 15%)
+Giảm chỉ số giáo dục :
+200 (+100%)
+Ảnh hưởng đến sức chứa trường học :
+115 (+ 15%)
+Ảnh hưởng % đến bán kính phục vụ trường học :
+115 (+ 15%)
+

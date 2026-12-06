@@ -1,0 +1,18 @@
+Kütüphane ve okullara ayrılan şehir bütçesini artıran kampanya.  Bu kurumların simlerin eğitimi üzerindeki etkisini güçlendirir.
+Aylık maliyet : 150 § + kütüphaneler için ayrılan her 1 § başına 0.005 §  ||  Eğitim endeksinde artış : 115 (+ 15%)  ||  Eğitim endeksinde düşüş : 200 (+100%)  ||  Okul kapasitesine etkisi : 115 (+ 15%)  ||  Okul hizmet alanına etkisi (%) : 115 (+ 15%)
+Etkiler :
+Yürürlüğe koyma maliyeti :
+150 §
+Kaldırma maliyeti :
+50 §
+Aylık maliyet :
+150 § + kütüphaneler için ayrılan her 1 § başına 0.005 §
+Eğitim endeksinde artış :
+115 (+ 15%)
+Eğitim endeksinde düşüş :
+200 (+100%)
+Okul kapasitesine etkisi :
+115 (+ 15%)
+Okul hizmet alanına etkisi (%) :
+115 (+ 15%)
+

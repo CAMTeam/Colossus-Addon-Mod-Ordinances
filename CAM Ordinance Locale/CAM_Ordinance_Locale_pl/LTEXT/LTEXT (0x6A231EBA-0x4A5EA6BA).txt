@@ -1,0 +1,14 @@
+Finansowana przez miasto promocja segregacji śmieci, dzięki której ich utylizacja jest wydajniejsza. Zmniejsza ilość odpadów trafiających na wysypiska lub do spalarni. To rozporządzenie wymaga miejskiego zakładu recyklingu.
+Koszt miesięczny : 150 § + 0.003 § za każde 1 § finansowania recyklingu  ||  Zanieczyszczenie wody : 0.9 (- 10%)  ||  Wpływ na ilość śmieci : 0.85 (- 15%)  ||  Wymaga centrum recyklingu
+Efekty :
+Koszt wprowadzenia :
+150 §
+Koszt uchylenia :
+50 §
+Koszt miesięczny :
+150 § + 0.003 § za każde 1 § finansowania recyklingu
+Zanieczyszczenie wody :
+0.9 (- 10%)
+Wpływ na ilość śmieci :
+0.85 (- 15%)
+Wymaga centrum recyklingu

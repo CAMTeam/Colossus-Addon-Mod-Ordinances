@@ -1,0 +1,13 @@
+Programma che finanzia corsi di rianimazione cardiopolmonare per i cittadini e può migliorare la salute e il benessere dei Sim.
+Costo mensile : 50 § + 0.005 § per abitante  ||  Aumento del quoziente di salute : 150 (+ 50%)  ||  Aumento del QI scolastico : 110 (+ 10%)
+Effetti :
+Costo di attivazione :
+10 §
+Costo di revoca :
+10 §
+Costo mensile :
+50 § + 0.005 § per abitante
+Aumento del quoziente di salute :
+150 (+ 50%)
+Aumento del QI scolastico :
+110 (+ 10%)

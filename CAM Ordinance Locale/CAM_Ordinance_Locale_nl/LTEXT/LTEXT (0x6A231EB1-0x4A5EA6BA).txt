@@ -1,0 +1,14 @@
+Door de stad gefinancierde stimulering van afvalscheiding voor een efficiëntere afvalverwerking. Vermindert de hoeveelheid afval die naar stortplaatsen of afvalverbrandingscentrales gaat. Voor deze verordening is een gemeentelijk recyclingcentrum nodig.
+Maandelijkse kosten : 150 § + 0.003 § per 1 § budget voor recycling  ||  Watervervuiling : 0.9 (- 10%)  ||  Effect op afval : 0.85 (- 15%)  ||  Recyclingcentrum vereist
+Effecten :
+Invoeringskosten :
+150 §
+Intrekkingskosten :
+50 §
+Maandelijkse kosten :
+150 § + 0.003 § per 1 § budget voor recycling
+Watervervuiling :
+0.9 (- 10%)
+Effect op afval :
+0.85 (- 15%)
+Recyclingcentrum vereist
