@@ -1,15 +1,15 @@
-City assisted and monitored installation of smoke detectors in every building.  This increases the effectiveness of your fire departments.
-Monthly Cost : 0 § + 0.002 § per person  ||  Flammability Effect : 0.5 (- 50%)  ||  Health Quotient Boost Effect : 102 (+ 2%)  ||  I-M Demand Effect : 1.02 (+ 2%)
-Effects :
-Enactment Cost :
+由市政府协助并监督为每栋建筑安装烟雾探测器。可提升消防部门的效率。
+每月费用：0 § + 每人 0.002 §  ||  易燃性影响：0.5 (- 50%)  ||  健康指数提升影响：102 (+ 2%)  ||  制造业需求影响：1.02 (+ 2%)
+效果：
+颁布费用：
 150 §
-Retractment Cost :
+撤销费用：
 25 §
-Monthly Cost :
-0 § + 0.002 § per person
-Flammability Effect :
+每月费用：
+0 § + 每人 0.002 §
+易燃性影响：
 0.5 (- 50%)
-Health Quotient Boost Effect :
+健康指数提升影响：
 102 (+ 2%)
-I-M Demand Effect :
+制造业需求影响：
 1.02 (+ 2%)

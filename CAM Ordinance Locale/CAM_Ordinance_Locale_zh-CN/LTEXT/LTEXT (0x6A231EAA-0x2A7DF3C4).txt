@@ -1,15 +1,15 @@
-Promotion campaign targeted at increasing tourism.  Commercial services appreciate the investment.
-Monthly Cost : 250 § + 0.01 § per 1 § funding of Landmarks  ||  Cs§ Demand Effect : 1.05 (+ 5%)  ||  Cs§§ Demand Effect : 1.05 (+ 5%)  ||  Cs§§§ Demand Effect : 1.05 (+ 5%)
-Effects :
-Enactment Cost :
+旨在促进旅游业发展的推广活动。商业服务业界会感激这笔投资。
+每月费用：250 § + 每 1 § 地标拨款 0.01 §  ||  低收入服务业需求影响：1.05 (+ 5%)  ||  中等收入服务业需求影响：1.05 (+ 5%)  ||  高收入服务业需求影响：1.05 (+ 5%)
+效果：
+颁布费用：
 200 §
-Retractment Cost :
+撤销费用：
 50 §
-Monthly Cost :
-250 § + 0.01 § per 1 § funding of Landmarks
-Cs§ Demand Effect :
+每月费用：
+250 § + 每 1 § 地标拨款 0.01 §
+低收入服务业需求影响：
 1.05 (+ 5%)
-Cs§§ Demand Effect :
+中等收入服务业需求影响：
 1.05 (+ 5%)
-Cs§§§ Demand Effect :
+高收入服务业需求影响：
 1.05 (+ 5%)

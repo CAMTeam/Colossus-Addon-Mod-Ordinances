@@ -1,19 +1,19 @@
-City funded promotion incenting Sims to carpool to work.  Can help reduce traffic congestion due to commuting.
-Monthly Cost : 50 § + 0.005 § per person  ||  Air Pollution Effect : 0.98 (- 2%)  ||  Traffic Air Pollution Effect : 0.9 (- 10%)  ||  R§ Travel Strategy : +15 for Mass transit / -15 for cars  ||  R§§ Travel Strategy : +15 for Mass transit / -15 for cars  ||  R§§§ Travel Strategy : +25 for Mass transit / -25 for cars
-Effects :
-Enactment Cost :
+由市政府出资推广，鼓励市民拼车上班。有助于缓解通勤造成的交通拥堵。
+每月费用：50 § + 每人 0.005 §  ||  空气污染影响：0.98 (- 2%)  ||  交通空气污染影响：0.9 (- 10%)  ||  低收入市民出行策略：公共交通 +15 / 私家车 -15  ||  中等收入市民出行策略：公共交通 +15 / 私家车 -15  ||  高收入市民出行策略：公共交通 +25 / 私家车 -25
+效果：
+颁布费用：
 800 §
-Retractment Cost :
+撤销费用：
 100 §
-Monthly Cost :
-50 § + 0.005 § per person
-Air Pollution Effect :
+每月费用：
+50 § + 每人 0.005 §
+空气污染影响：
 0.98 (- 2%)
-Traffic Air Pollution Effect :
+交通空气污染影响：
 0.9 (- 10%)
-R§ Travel Strategy :
-+15 for Mass transit / -15 for cars
-R§§ Travel Strategy :
-+15 for Mass transit / -15 for cars
-R§§§ Travel Strategy :
-+25 for Mass transit / -25 for cars
+低收入市民出行策略：
+公共交通 +15 / 私家车 -15
+中等收入市民出行策略：
+公共交通 +15 / 私家车 -15
+高收入市民出行策略：
+公共交通 +25 / 私家车 -25

@@ -1,18 +1,18 @@
-City funded program to bring health services to the needy.  Will improve the health of your most needy Sims.
-Monthly Cost : 150 § + 0.005 § per 1 § funding of Medical Clinics  ||  Health Quotient Boost Effect : 115 (+ 15%)  ||  Health Quotient Decay Effect : 200 (+100%)  ||  Health Capacity Effect : 115 (+ 15%)  ||  Health Coverage Radius Effect : 115 (+ 15%)
-Effects :
-Enactment Cost :
+由市政府资助的项目，旨在为贫困人群提供医疗服务。这将改善您最贫困的模拟市民的健康状况。
+每月费用：150 § + 每 1 § 医疗诊所拨款 0.005 §  ||  健康指数提升影响：115 (+ 15%)  ||  健康指数衰减影响：200 (+100%)  ||  健康容量影响：115 (+ 15%)  ||  健康覆盖半径影响：115 (+ 15%)
+效果：
+颁布费用：
 150 §
-Retractment Cost :
+撤销费用：
 50 §
-Monthly Cost :
-150 § + 0.005 § per 1 § funding of Medical Clinics
-Health Quotient Boost Effect :
+每月费用：
+150 § + 每 1 § 医疗诊所拨款 0.005 §
+健康指数提升影响：
 115 (+ 15%)
-Health Quotient Decay Effect :
+健康指数衰减影响：
 200 (+100%)
-Health Capacity Effect :
+健康容量影响：
 115 (+ 15%)
-Health Coverage Radius Effect :
+健康覆盖半径影响：
 115 (+ 15%)
 

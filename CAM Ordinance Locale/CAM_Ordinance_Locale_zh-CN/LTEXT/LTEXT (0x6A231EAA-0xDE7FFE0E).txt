@@ -1,19 +1,19 @@
-Program to increase the city's income and discouraging sims to take cars by installing parking meters in various areas.
-Monthly Income : 0 § + 0.015 § per person  ||  Traffic Air Pollution Effect : 1.05 (+ 5%)  ||  R§ Travel Strategy : +5 for Mass transit / -5 for cars  ||  R§§ Travel Strategy : +5 for Mass transit / -5 for cars  ||  R§§§ Travel Strategy : +5 for Mass transit / -5 for cars  ||  Mayor Rating : -10
-Effects :
-Enactment Cost :
+通过在各地安装停车收费表来增加城市收入、并劝退市民驾车出行的计划。
+每月收入：0 § + 每人 0.015 §  ||  交通空气污染影响：1.05 (+ 5%)  ||  低收入市民出行策略：公共交通 +5 / 私家车 -5  ||  中等收入市民出行策略：公共交通 +5 / 私家车 -5  ||  高收入市民出行策略：公共交通 +5 / 私家车 -5  ||  市长评价：-10
+效果：
+颁布费用：
 150 §
-Retractment Cost :
+撤销费用：
 0 §
-Monthly Income :
-0 § + 0.015 § per person
-Traffic Air Pollution Effect :
+每月收入：
+0 § + 每人 0.015 §
+交通空气污染影响：
 1.05 (+ 5%)
-R§ Travel Strategy :
-+5 for Mass transit / -5 for cars
-R§§ Travel Strategy :
-+5 for Mass transit / -5 for cars
-R§§§ Travel Strategy :
-+5 for Mass transit / -5 for cars
-Mayor Rating :
+低收入市民出行策略：
+公共交通 +5 / 私家车 -5
+中等收入市民出行策略：
+公共交通 +5 / 私家车 -5
+高收入市民出行策略：
+公共交通 +5 / 私家车 -5
+市长评价：
 -10

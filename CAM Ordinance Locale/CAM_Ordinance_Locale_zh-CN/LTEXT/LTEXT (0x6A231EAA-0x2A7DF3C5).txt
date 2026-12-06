@@ -1,21 +1,21 @@
-City funded program promoting the conservation of water.  Reduces water consumption city-wide and, therefore, the load on the city's water system.
-Monthly Cost : 50 §+ 0.005 § per person  ||  Water Use Reduction : 0.75 (- 25%)  ||  I-Ag Demand Effect : 0.95 (- 5%)  ||  I-D Demand Effect : 0.98 (- 2%)  ||  I-M Demand Effect : 0.98 (- 2%)  ||  I-Ht Demand Effect : 1.02 (+ 2%)  ||  Mayor Rating : -2
-Effects :
-Enactment Cost :
+由市政府出资、鼓励节约用水的计划。可降低全市用水量，从而减轻城市供水系统的负荷。
+每月费用：50 §+ 每人 0.005 §  ||  用水量削减：0.75 (- 25%)  ||  农业需求影响：0.95 (- 5%)  ||  污染工业需求影响：0.98 (- 2%)  ||  制造业需求影响：0.98 (- 2%)  ||  高科技工业需求影响：1.02 (+ 2%)  ||  市长评价：-2
+效果：
+颁布费用：
 1000 §
-Retractment Cost :
+撤销费用：
 150 §
-Monthly Cost :
-50 §+ 0.005 § per person
-Water Use Reduction :
+每月费用：
+50 §+ 每人 0.005 §
+用水量削减：
 0.75 (- 25%)
-I-Ag Demand Effect :
+农业需求影响：
 0.95 (- 5%)
-I-D Demand Effect :
+污染工业需求影响：
 0.98 (- 2%)
-I-M Demand Effect :
+制造业需求影响：
 0.98 (- 2%)
-I-Ht Demand Effect :
+高科技工业需求影响：
 1.02 (+ 2%)
-Mayor Rating :
+市长评价：
 -2

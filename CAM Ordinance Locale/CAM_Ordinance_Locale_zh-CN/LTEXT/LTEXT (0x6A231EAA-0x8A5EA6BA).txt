@@ -1,13 +1,13 @@
-City program to encourage the recycling of old tires.  Reduces pollution and unsightly use of these as childrens' swings or doggie chew toys.
-Monthly Cost : 20 § + 0.001 § per person  ||  Garbage Effect : 0.95 (- 5%)  ||  Water Pollution : 0.95 (- 5%)
-Effects :
-Enactment Cost :
+该市政计划旨在鼓励回收旧轮胎。此举不仅能减少污染，还能避免将这些旧轮胎用作儿童秋千或狗狗咀嚼玩具等不雅用途。
+每月费用：20 § + 每人 0.001 §  ||  垃圾影响：0.95 (- 5%)  ||  水污染：0.95 (- 5%)
+效果：
+颁布费用：
 250 §
-Retractment Cost :
+撤销费用：
 100 §
-Monthly Cost :
-20 § + 0.001 § per person
-Garbage Effect :
+每月费用：
+20 § + 每人 0.001 §
+垃圾影响：
 0.95 (- 5%)
-Water Pollution :
+水污染：
 0.95 (- 5%) 

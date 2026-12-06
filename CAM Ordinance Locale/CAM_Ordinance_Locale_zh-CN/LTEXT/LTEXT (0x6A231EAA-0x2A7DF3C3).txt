@@ -1,19 +1,19 @@
-City funded shuttles for commuters, promoting use of mass transit.   Helps reduce traffic congestion due to commuting.
-Monthly Cost : 50 § + 0.005 § per person  ||  Air Pollution Effect : 0.98 (- 2%)  ||  Traffic Air Pollution Effect : 0.9 (- 10%)  ||  R§ Travel Strategy : +15 for Mass transit / -15 for fastest route  ||  R§§ Travel Strategy : +25 for Mass transit / -25 for fastest route  ||  R§§§ Travel Strategy : +15 for Mass transit / -15 for fastest route
-Effects :
-Enactment Cost :
+由市政府出资、为通勤者提供班车，鼓励使用公共交通。有助于缓解通勤造成的交通拥堵。
+每月费用：50 § + 每人 0.005 §  ||  空气污染影响：0.98 (- 2%)  ||  交通空气污染影响：0.9 (- 10%)  ||  低收入市民出行策略：公共交通 +15 / 最快路线 -15  ||  中等收入市民出行策略：公共交通 +25 / 最快路线 -25  ||  高收入市民出行策略：公共交通 +15 / 最快路线 -15
+效果：
+颁布费用：
 800 §
-Retractment Cost :
+撤销费用：
 100 §
-Monthly Cost :
-50 § + 0.005 § per person
-Air Pollution Effect :
+每月费用：
+50 § + 每人 0.005 §
+空气污染影响：
 0.98 (- 2%)
-Traffic Air Pollution Effect :
+交通空气污染影响：
 0.9 (- 10%)
-R§ Travel Strategy :
-+15 for Mass transit / -15 for fastest route
-R§§ Travel Strategy :
-+25 for Mass transit / -25 for fastest route
-R§§§ Travel Strategy :
-+15 for Mass transit / -15 for fastest route
+低收入市民出行策略：
+公共交通 +15 / 最快路线 -15
+中等收入市民出行策略：
+公共交通 +25 / 最快路线 -25
+高收入市民出行策略：
+公共交通 +15 / 最快路线 -15

@@ -1,14 +1,14 @@
-City funded promotion of trash presort resulting in more efficient garbage disposal. Lowers quantity of garbage taken to landfills or waste to energy plants. A city recycling plant is necessary for this ordinance.
-Monthly Cost : 150 § + 0.003 § per 1 § funding of Recycling  ||  Water Pollution : 0.9 (- 10%)  ||  Garbage Effect : 0.85 (- 15%)  ||  Recycling center required
-Effects :
-Enactment Cost :
+由市政府出资推广垃圾预分类，使垃圾处理更高效。可减少运往垃圾填埋场或垃圾发电厂的垃圾量。此法案需要一座回收中心。
+每月费用：150 § + 每 1 § 回收中心拨款 0.003 §  ||  水污染：0.9 (- 10%)  ||  垃圾影响：0.85 (- 15%)  ||  需要回收中心
+效果：
+颁布费用：
 150 §
-Retractment Cost :
+撤销费用：
 50 §
-Monthly Cost :
-150 § + 0.003 § per 1 § funding of Recycling
-Water Pollution :
+每月费用：
+150 § + 每 1 § 回收中心拨款 0.003 §
+水污染：
 0.9 (- 10%)
-Garbage Effect :
+垃圾影响：
 0.85 (- 15%)
-Recycling center required
+需要回收中心

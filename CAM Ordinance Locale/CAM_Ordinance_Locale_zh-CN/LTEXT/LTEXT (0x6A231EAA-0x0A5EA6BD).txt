@@ -1,15 +1,15 @@
-City enforced program limiting the paper waste created by businesses.  Reduces the amount of garbage output.
-Monthly Cost : 20 § + 0.0035 § per person  ||  Garbage Effect : 0.85 (- 15%)  ||  Co§§ Demand Effect : 0.99 (- 1%)  ||  Co§§§ Demand Effect : 0.99 (- 1%)
-Effects :
-Enactment Cost :
+由市政府强制执行，限制企业纸张浪费的计划。可减少垃圾产出量。
+每月费用：20 § + 每人 0.0035 §  ||  垃圾影响：0.85 (- 15%)  ||  中等收入商业需求影响：0.99 (- 1%)  ||  高收入商业需求影响：0.99 (- 1%)
+效果：
+颁布费用：
 250 §
-Retractment Cost :
+撤销费用：
 50 §
-Monthly Cost :
-20 § + 0.0035 § per person
-Garbage Effect :
+每月费用：
+20 § + 每人 0.0035 §
+垃圾影响：
 0.85 (- 15%)
-Co§§ Demand Effect :
+中等收入商业需求影响：
 0.99 (- 1%)
-Co§§§ Demand Effect :
+高收入商业需求影响：
 0.99 (- 1%)

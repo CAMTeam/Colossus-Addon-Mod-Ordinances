@@ -1,19 +1,19 @@
-City funded program promoting the conservation of power.  Reduces power consumption city-wide.
-Monthly Cost : 0 § + 0.005 § per person  ||  Power Reduction Effect : 0.75 (- 25%)  ||  I-D Demand Effect : 0.98 (- 2%)  ||  I-M Demand Effect : 0.98 (- 2%)  ||  I-Ht Demand Effect : 1.02 (+ 2%)  ||  Mayor Rating : -2
-Effects :
-Enactment Cost :
+由市政府出资、鼓励节约用电的计划。可降低全市用电量。
+每月费用：0 § + 每人 0.005 §  ||  电力削减影响：0.75 (- 25%)  ||  污染工业需求影响：0.98 (- 2%)  ||  制造业需求影响：0.98 (- 2%)  ||  高科技工业需求影响：1.02 (+ 2%)  ||  市长评价：-2
+效果：
+颁布费用：
 1000 §
-Retractment Cost :
+撤销费用：
 150 §
-Monthly Cost :
-0 § + 0.005 § per person
-Power Reduction Effect :
+每月费用：
+0 § + 每人 0.005 §
+电力削减影响：
 0.75 (- 25%)
-I-D Demand Effect :
+污染工业需求影响：
 0.98 (- 2%)
-I-M Demand Effect :
+制造业需求影响：
 0.98 (- 2%)
-I-Ht Demand Effect :
+高科技工业需求影响：
 1.02 (+ 2%)
-Mayor Rating :
+市长评价：
 -2

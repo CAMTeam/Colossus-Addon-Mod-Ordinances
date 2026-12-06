@@ -1,12 +1,12 @@
-City funded program to educate and respond to neighborhood crime prevention advocates.  Increases crime reduction effectiveness in your city.
-Monthly Cost : 100 § + 0.001 § per person  ||  Crime Effect : 0.80 (- 20%)  ||  Police station required
-Effects :
-Enactment Cost :
+由市政府出资、教育并响应社区犯罪预防倡导者的计划。可提升城市的犯罪削减效果。
+每月费用：100 § + 每人 0.001 §  ||  犯罪影响：0.80 (- 20%)  ||  需要警察局
+效果：
+颁布费用：
 150 §
-Retractment Cost :
+撤销费用：
 0 §
-Monthly Cost :
-100 § + 0.001 § per person
-Crime Effect :
+每月费用：
+100 § + 每人 0.001 §
+犯罪影响：
 0.80 (- 20%)
-Police station required
+需要警察局
