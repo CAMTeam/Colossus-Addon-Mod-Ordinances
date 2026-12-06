@@ -142,7 +142,7 @@ SC4 picks the LTEXT for the game's language by adding a language offset to the G
 | Korean | `0x14` | `0x6A231EBE` | `CAM_Ordinance_Locale_ko` |
 | Brazilian Portuguese | `0x23` | `0x6A231ECD` | `CAM_Ordinance_Locale_pt-BR` |
 
-US and UK English (`0x01`, `0x02`) use the default text. The offsets are the ones documented on [SC4 Devotion](https://www.sc4devotion.com/forums/index.php?topic=532.0) and used by [SC4LTEXTT](https://github.com/noah-severyn/SC4LTEXTT); those of Thai and Korean have not been confirmed in game.
+US and UK English (`0x01`, `0x02`) use the default text. The offsets are the language IDs of the game: `SimCity 4.exe` (1.1.641) maps each ID to its name, language code and locale folder (for example `0x11` Simplified Chinese, `zh`, `SChinese`), and they match the table documented on [SC4 Devotion](https://www.sc4devotion.com/forums/index.php?topic=532.0) and used by [SC4LTEXTT](https://github.com/noah-severyn/SC4LTEXTT).
 
 The Simplified Chinese text is a translation by a contributor; Traditional Chinese is converted from it. The other languages are machine translations made from the English text, with the same numbers and layout: corrections by native speakers are welcome.
 
