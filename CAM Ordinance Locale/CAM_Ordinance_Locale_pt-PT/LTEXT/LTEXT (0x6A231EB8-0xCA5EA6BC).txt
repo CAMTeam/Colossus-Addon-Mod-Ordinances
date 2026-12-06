@@ -1,0 +1,19 @@
+Programa financiado pela câmara municipal para promover a poupança de energia.  Reduz o consumo de eletricidade em toda a cidade.
+Custo mensal : 0 § + 0.005 § por habitante  ||  Redução do consumo de eletricidade : 0.75 (- 25%)  ||  Efeito na procura I-D : 0.98 (- 2%)  ||  Efeito na procura I-M : 0.98 (- 2%)  ||  Efeito na procura I-Ht : 1.02 (+ 2%)  ||  Popularidade do presidente da câmara : -2
+Efeitos :
+Custo de aprovação :
+1000 §
+Custo de revogação :
+150 §
+Custo mensal :
+0 § + 0.005 § por habitante
+Redução do consumo de eletricidade :
+0.75 (- 25%)
+Efeito na procura I-D :
+0.98 (- 2%)
+Efeito na procura I-M :
+0.98 (- 2%)
+Efeito na procura I-Ht :
+1.02 (+ 2%)
+Popularidade do presidente da câmara :
+-2

@@ -1,0 +1,14 @@
+A város által finanszírozott program, amely sportolási lehetőséget ad a város fiataljainak.  Segít csökkenteni a bűnözést, és növeli az iskolák hatékonyságát.
+Havi költség : 100 § + 0.003 § minden 1 § parkok támogatása után  ||  Hatás a bűnözésre : 0.85 (- 15%)  ||  Képzettségi mutató növekedése : 103 (+ 3%)  ||  Park szükséges
+Hatások :
+Bevezetés költsége :
+200 §
+Visszavonás költsége :
+50 §
+Havi költség :
+100 § + 0.003 § minden 1 § parkok támogatása után
+Hatás a bűnözésre :
+0.85 (- 15%)
+Képzettségi mutató növekedése :
+103 (+ 3%)
+Park szükséges

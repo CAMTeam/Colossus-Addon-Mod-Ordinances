@@ -1,0 +1,19 @@
+Interdicție de circulație pentru tineri impusă de oraș.  O măsură extremă pentru reducerea criminalității.
+Cost lunar : 250 § + 0.004 § pe locuitor  ||  Efect asupra inflamabilității : 1.1 (+ 10%)  ||  Creșterea indicelui de educație : 90 (- 10%)  ||  Efect asupra capacității sanitare : 90 (- 10%)  ||  Efect asupra criminalității : 0.35 (- 65%)  ||  Popularitatea primarului : -20
+Efecte :
+Cost de adoptare :
+1000 §
+Cost de abrogare :
+150 §
+Cost lunar :
+250 § + 0.004 § pe locuitor
+Efect asupra inflamabilității :
+1.1 (+ 10%)
+Creșterea indicelui de educație :
+90 (- 10%)
+Efect asupra capacității sanitare :
+90 (- 10%)
+Efect asupra criminalității :
+0.35 (- 65%)
+Popularitatea primarului :
+-20

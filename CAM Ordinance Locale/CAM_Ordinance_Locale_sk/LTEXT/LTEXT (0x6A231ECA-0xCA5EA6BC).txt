@@ -1,0 +1,19 @@
+Mestom financovaný program na podporu úspor energie.  Znižuje spotrebu elektriny v celom meste.
+Mesačné náklady : 0 § + 0.005 § na obyvateľa  ||  Zníženie spotreby elektriny : 0.75 (- 25%)  ||  Vplyv na dopyt I-D : 0.98 (- 2%)  ||  Vplyv na dopyt I-M : 0.98 (- 2%)  ||  Vplyv na dopyt I-Ht : 1.02 (+ 2%)  ||  Obľúbenosť starostu : -2
+Účinky :
+Náklady na zavedenie :
+1000 §
+Náklady na zrušenie :
+150 §
+Mesačné náklady :
+0 § + 0.005 § na obyvateľa
+Zníženie spotreby elektriny :
+0.75 (- 25%)
+Vplyv na dopyt I-D :
+0.98 (- 2%)
+Vplyv na dopyt I-M :
+0.98 (- 2%)
+Vplyv na dopyt I-Ht :
+1.02 (+ 2%)
+Obľúbenosť starostu :
+-2

@@ -1,0 +1,14 @@
+Campanha financiada pela câmara municipal para a separação do lixo, que torna a sua eliminação mais eficiente. Reduz a quantidade de lixo levada para aterros ou centrais de incineração. Esta postura exige um centro de reciclagem municipal.
+Custo mensal : 150 § + 0.003 § por cada 1 § de verba para a reciclagem  ||  Poluição da água : 0.9 (- 10%)  ||  Efeito no lixo : 0.85 (- 15%)  ||  Requer centro de reciclagem
+Efeitos :
+Custo de aprovação :
+150 §
+Custo de revogação :
+50 §
+Custo mensal :
+150 § + 0.003 § por cada 1 § de verba para a reciclagem
+Poluição da água :
+0.9 (- 10%)
+Efeito no lixo :
+0.85 (- 15%)
+Requer centro de reciclagem

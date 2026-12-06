@@ -1,0 +1,15 @@
+Městem nařízený program omezující papírový odpad firem.  Snižuje množství odpadu.
+Měsíční náklady : 20 § + 0.0035 § na obyvatele  ||  Vliv na odpad : 0.85 (- 15%)  ||  Vliv na poptávku Co§§ : 0.99 (- 1%)  ||  Vliv na poptávku Co§§§ : 0.99 (- 1%)
+Účinky :
+Náklady na zavedení :
+250 §
+Náklady na zrušení :
+50 §
+Měsíční náklady :
+20 § + 0.0035 § na obyvatele
+Vliv na odpad :
+0.85 (- 15%)
+Vliv na poptávku Co§§ :
+0.99 (- 1%)
+Vliv na poptávku Co§§§ :
+0.99 (- 1%)

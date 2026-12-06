@@ -1,0 +1,15 @@
+Instalimi i detektorëve të tymit në çdo ndërtesë, me mbështetjen dhe mbikëqyrjen e qytetit.  Rrit efikasitetin e zjarrfikësve.
+Kostoja mujore : 0 § + 0.002 § për banor  ||  Efekti në rrezikun nga zjarri : 0.5 (- 50%)  ||  Rritja e treguesit të shëndetit : 102 (+ 2%)  ||  Efekti në kërkesën I-M : 1.02 (+ 2%)
+Efektet :
+Kostoja e miratimit :
+150 §
+Kostoja e shfuqizimit :
+25 §
+Kostoja mujore :
+0 § + 0.002 § për banor
+Efekti në rrezikun nga zjarri :
+0.5 (- 50%)
+Rritja e treguesit të shëndetit :
+102 (+ 2%)
+Efekti në kërkesën I-M :
+1.02 (+ 2%)

@@ -1,0 +1,14 @@
+Programang pinopondohan ng lungsod para dalhin ang palakasan sa kabataan ng lungsod.  Nakatutulong na bawasan ang krimen at pinahuhusay ang mga paaralan.
+Buwanang gastos : 100 § + 0.003 § bawat 1 § na pondo para sa mga parke  ||  Epekto sa krimen : 0.85 (- 15%)  ||  Pagtaas ng education quotient : 103 (+ 3%)  ||  Kailangan ng parke
+Mga epekto :
+Gastos sa pagpapatupad :
+200 §
+Gastos sa pagbawi :
+50 §
+Buwanang gastos :
+100 § + 0.003 § bawat 1 § na pondo para sa mga parke
+Epekto sa krimen :
+0.85 (- 15%)
+Pagtaas ng education quotient :
+103 (+ 3%)
+Kailangan ng parke

@@ -120,7 +120,9 @@ LTEXT entries (localized strings) are stored as UTF-8 text. Some descriptions us
 
 #### Languages
 
-SC4 picks the LTEXT for the game's language by adding a language offset to the Group ID of the pointer; the Instance ID stays the same. If there is no LTEXT at the offset of the game's language, it uses the one at offset `0x00`. The exemplars point to Group `0x6A231EAA`, so every language has its own TGIs and all the locale `.dat` files are installed together:
+SC4 picks the LTEXT for the game's language by adding a language offset to the Group ID of the pointer; the Instance ID stays the same. If there is no LTEXT at the offset of the game's language, it uses the one at offset `0x00`. The exemplars point to Group `0x6A231EAA`, so every language has its own TGIs and all the locale `.dat` files are installed together.
+
+The offsets are the language IDs of the game: `SimCity 4.exe` (1.1.641) maps each ID to its name, language code and locale folder (for example `0x11` Simplified Chinese, `zh`, `SChinese`), and they match the table documented on [SC4 Devotion](https://www.sc4devotion.com/forums/index.php?topic=532.0) and used by [SC4LTEXTT](https://github.com/noah-severyn/SC4LTEXTT). The game knows 44 IDs; the mod covers all of them except the regional variants, which fall back to the default English text:
 
 | Language | Offset | Group | Folder |
 |---|:---:|---|---|
@@ -134,17 +136,39 @@ SC4 picks the LTEXT for the game's language by adding a language offset to the G
 | Swedish | `0x09` | `0x6A231EB3` | `CAM_Ordinance_Locale_sv` |
 | Norwegian | `0x0A` | `0x6A231EB4` | `CAM_Ordinance_Locale_no` |
 | Finnish | `0x0B` | `0x6A231EB5` | `CAM_Ordinance_Locale_fi` |
+| Hebrew | `0x0C` | `0x6A231EB6` | `CAM_Ordinance_Locale_he` |
+| Russian | `0x0D` | `0x6A231EB7` | `CAM_Ordinance_Locale_ru` |
+| European Portuguese | `0x0E` | `0x6A231EB8` | `CAM_Ordinance_Locale_pt-PT` |
 | Japanese | `0x0F` | `0x6A231EB9` | `CAM_Ordinance_Locale_ja` |
 | Polish | `0x10` | `0x6A231EBA` | `CAM_Ordinance_Locale_pl` |
 | Simplified Chinese | `0x11` | `0x6A231EBB` | `CAM_Ordinance_Locale_zh-CN` |
 | Traditional Chinese | `0x12` | `0x6A231EBC` | `CAM_Ordinance_Locale_zh-TW` |
 | Thai | `0x13` | `0x6A231EBD` | `CAM_Ordinance_Locale_th` |
 | Korean | `0x14` | `0x6A231EBE` | `CAM_Ordinance_Locale_ko` |
+| Hindi | `0x15` | `0x6A231EBF` | `CAM_Ordinance_Locale_hi` |
+| Arabic | `0x16` | `0x6A231EC0` | `CAM_Ordinance_Locale_ar` |
+| Bulgarian | `0x17` | `0x6A231EC1` | `CAM_Ordinance_Locale_bg` |
+| Cyrillic | `0x18` | `0x6A231EC2` | `CAM_Ordinance_Locale_cyrillic` |
+| Ukrainian | `0x19` | `0x6A231EC3` | `CAM_Ordinance_Locale_uk` |
+| Czech | `0x1A` | `0x6A231EC4` | `CAM_Ordinance_Locale_cs` |
+| Greek | `0x1B` | `0x6A231EC5` | `CAM_Ordinance_Locale_el` |
+| Hungarian | `0x1C` | `0x6A231EC6` | `CAM_Ordinance_Locale_hu` |
+| Icelandic | `0x1D` | `0x6A231EC7` | `CAM_Ordinance_Locale_is` |
+| Romanian | `0x1E` | `0x6A231EC8` | `CAM_Ordinance_Locale_ro` |
+| Latin | `0x1F` | `0x6A231EC9` | `CAM_Ordinance_Locale_la` |
+| Slovak | `0x20` | `0x6A231ECA` | `CAM_Ordinance_Locale_sk` |
+| Albanian | `0x21` | `0x6A231ECB` | `CAM_Ordinance_Locale_sq` |
+| Turkish | `0x22` | `0x6A231ECC` | `CAM_Ordinance_Locale_tr` |
 | Brazilian Portuguese | `0x23` | `0x6A231ECD` | `CAM_Ordinance_Locale_pt-BR` |
+| Tagalog | `0x2B` | `0x6A231ED5` | `CAM_Ordinance_Locale_tl` |
+| Vietnamese | `0x2C` | `0x6A231ED6` | `CAM_Ordinance_Locale_vi` |
 
-US and UK English (`0x01`, `0x02`) use the default text. The offsets are the language IDs of the game: `SimCity 4.exe` (1.1.641) maps each ID to its name, language code and locale folder (for example `0x11` Simplified Chinese, `zh`, `SChinese`), and they match the table documented on [SC4 Devotion](https://www.sc4devotion.com/forums/index.php?topic=532.0) and used by [SC4LTEXTT](https://github.com/noah-severyn/SC4LTEXTT).
+Not translated (default English text): US and UK English (`0x01`, `0x02`) and the regional variants Swiss, Canadian and Belgian French, Swiss German, Swiss Italian, Belgian Dutch and Mexican Spanish (`0x24`–`0x2A`).
 
-The Simplified Chinese text is a translation by a contributor; Traditional Chinese is converted from it. The other languages are machine translations made from the English text, with the same numbers and layout: corrections by native speakers are welcome.
+- Only 18 of these languages had an official edition of the game (English, UK English, French, German, Italian, Spanish, Dutch, Danish, Swedish, Norwegian, Finnish, Japanese, Polish, Simplified and Traditional Chinese, Thai, Korean, Brazilian Portuguese). The others are shown only by a game set to that language ID, with a `SimCityLocale.dat` in the matching folder (as in fan translations).
+- `0x18` "Cyrillic" has the language code `ru` in the game, so it uses the Russian text.
+- Hebrew and Arabic are written right to left and Hindi needs complex text shaping: the game's text renderer may not display them correctly.
+- The Simplified Chinese text is a translation by a contributor; Traditional Chinese is converted from it. The other languages are machine translations made from the English text, with the same numbers and layout: corrections by native speakers are welcome.
 
 ### TGI files
 

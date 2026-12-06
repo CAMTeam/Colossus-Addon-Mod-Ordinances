@@ -1,0 +1,19 @@
+Programang pinopondohan ng lungsod para hikayatin ang pagtitipid ng enerhiya.  Binabawasan ang konsumo ng kuryente sa buong lungsod.
+Buwanang gastos : 0 § + 0.005 § bawat tao  ||  Pagbawas ng konsumo ng kuryente : 0.75 (- 25%)  ||  Epekto sa demand ng I-D : 0.98 (- 2%)  ||  Epekto sa demand ng I-M : 0.98 (- 2%)  ||  Epekto sa demand ng I-Ht : 1.02 (+ 2%)  ||  Popularidad ng alkalde : -2
+Mga epekto :
+Gastos sa pagpapatupad :
+1000 §
+Gastos sa pagbawi :
+150 §
+Buwanang gastos :
+0 § + 0.005 § bawat tao
+Pagbawas ng konsumo ng kuryente :
+0.75 (- 25%)
+Epekto sa demand ng I-D :
+0.98 (- 2%)
+Epekto sa demand ng I-M :
+0.98 (- 2%)
+Epekto sa demand ng I-Ht :
+1.02 (+ 2%)
+Popularidad ng alkalde :
+-2

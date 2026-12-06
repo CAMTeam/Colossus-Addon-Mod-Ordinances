@@ -1,0 +1,12 @@
+Program finanțat de oraș pentru instruirea și sprijinirea locuitorilor implicați în prevenirea criminalității.  Crește eficiența luptei împotriva infracționalității.
+Cost lunar : 100 § + 0.001 § pe locuitor  ||  Efect asupra criminalității : 0.80 (- 20%)  ||  Necesită secție de poliție
+Efecte :
+Cost de adoptare :
+150 §
+Cost de abrogare :
+0 §
+Cost lunar :
+100 § + 0.001 § pe locuitor
+Efect asupra criminalității :
+0.80 (- 20%)
+Necesită secție de poliție

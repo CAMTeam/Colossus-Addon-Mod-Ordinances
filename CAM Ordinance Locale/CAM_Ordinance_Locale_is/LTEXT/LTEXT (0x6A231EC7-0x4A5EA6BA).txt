@@ -1,0 +1,14 @@
+Átak sem borgin fjármagnar um flokkun sorps sem gerir förgun skilvirkari. Dregur úr sorpi sem fer á urðunarstaði eða í sorpbrennslustöðvar. Þessi samþykkt krefst endurvinnslustöðvar borgarinnar.
+Mánaðarlegur kostnaður : 150 § + 0.003 § á hverja 1 § framlags til endurvinnslu  ||  Vatnsmengun : 0.9 (- 10%)  ||  Áhrif á sorp : 0.85 (- 15%)  ||  Krefst endurvinnslustöðvar
+Áhrif :
+Kostnaður við setningu :
+150 §
+Kostnaður við afnám :
+50 §
+Mánaðarlegur kostnaður :
+150 § + 0.003 § á hverja 1 § framlags til endurvinnslu
+Vatnsmengun :
+0.9 (- 10%)
+Áhrif á sorp :
+0.85 (- 15%)
+Krefst endurvinnslustöðvar

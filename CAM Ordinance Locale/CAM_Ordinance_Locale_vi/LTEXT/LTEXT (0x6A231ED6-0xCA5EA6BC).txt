@@ -1,0 +1,19 @@
+Chương trình do thành phố tài trợ nhằm khuyến khích tiết kiệm năng lượng.  Giảm lượng điện tiêu thụ trên toàn thành phố.
+Chi phí hằng tháng : 0 § + 0.005 § mỗi người  ||  Giảm lượng điện sử dụng : 0.75 (- 25%)  ||  Ảnh hưởng đến nhu cầu I-D : 0.98 (- 2%)  ||  Ảnh hưởng đến nhu cầu I-M : 0.98 (- 2%)  ||  Ảnh hưởng đến nhu cầu I-Ht : 1.02 (+ 2%)  ||  Mức tín nhiệm thị trưởng : -2
+Hiệu ứng :
+Chi phí ban hành :
+1000 §
+Chi phí bãi bỏ :
+150 §
+Chi phí hằng tháng :
+0 § + 0.005 § mỗi người
+Giảm lượng điện sử dụng :
+0.75 (- 25%)
+Ảnh hưởng đến nhu cầu I-D :
+0.98 (- 2%)
+Ảnh hưởng đến nhu cầu I-M :
+0.98 (- 2%)
+Ảnh hưởng đến nhu cầu I-Ht :
+1.02 (+ 2%)
+Mức tín nhiệm thị trưởng :
+-2

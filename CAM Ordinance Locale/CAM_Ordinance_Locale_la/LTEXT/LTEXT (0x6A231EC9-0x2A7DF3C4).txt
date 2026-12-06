@@ -1,0 +1,15 @@
+Hortatio ad peregrinatores alliciendos.  Mercatores hanc impensam probant.
+Sumptus menstruus : 250 § + 0.01 § in singulos 1 § pecuniae monumentorum  ||  Effectus in postulationem Cs§ : 1.05 (+ 5%)  ||  Effectus in postulationem Cs§§ : 1.05 (+ 5%)  ||  Effectus in postulationem Cs§§§ : 1.05 (+ 5%)
+Effectus :
+Sumptus sanciendi :
+200 §
+Sumptus abrogandi :
+50 §
+Sumptus menstruus :
+250 § + 0.01 § in singulos 1 § pecuniae monumentorum
+Effectus in postulationem Cs§ :
+1.05 (+ 5%)
+Effectus in postulationem Cs§§ :
+1.05 (+ 5%)
+Effectus in postulationem Cs§§§ :
+1.05 (+ 5%)

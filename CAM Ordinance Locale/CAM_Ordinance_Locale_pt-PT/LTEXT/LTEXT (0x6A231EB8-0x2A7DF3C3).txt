@@ -1,0 +1,19 @@
+Autocarros financiados pela câmara municipal para os trabalhadores, que promovem os transportes públicos.  Ajuda a reduzir o trânsito nas deslocações diárias.
+Custo mensal : 50 § + 0.005 § por habitante  ||  Efeito na poluição do ar : 0.98 (- 2%)  ||  Efeito na poluição do trânsito : 0.9 (- 10%)  ||  Escolha de transporte R§ : +15 para transportes públicos / -15 para o percurso mais rápido  ||  Escolha de transporte R§§ : +25 para transportes públicos / -25 para o percurso mais rápido  ||  Escolha de transporte R§§§ : +15 para transportes públicos / -15 para o percurso mais rápido
+Efeitos :
+Custo de aprovação :
+800 §
+Custo de revogação :
+100 §
+Custo mensal :
+50 § + 0.005 § por habitante
+Efeito na poluição do ar :
+0.98 (- 2%)
+Efeito na poluição do trânsito :
+0.9 (- 10%)
+Escolha de transporte R§ :
++15 para transportes públicos / -15 para o percurso mais rápido
+Escolha de transporte R§§ :
++25 para transportes públicos / -25 para o percurso mais rápido
+Escolha de transporte R§§§ :
++15 para transportes públicos / -15 para o percurso mais rápido

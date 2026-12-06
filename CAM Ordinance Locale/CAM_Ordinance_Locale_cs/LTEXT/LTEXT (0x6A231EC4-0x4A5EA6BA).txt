@@ -1,0 +1,14 @@
+Městem financovaná podpora třídění odpadu, díky níž je jeho likvidace efektivnější. Snižuje množství odpadu odváženého na skládky nebo do spaloven. Tato vyhláška vyžaduje městské recyklační centrum.
+Měsíční náklady : 150 § + 0.003 § za každých 1 § financování na recyklaci  ||  Znečištění vody : 0.9 (- 10%)  ||  Vliv na odpad : 0.85 (- 15%)  ||  Vyžaduje recyklační centrum
+Účinky :
+Náklady na zavedení :
+150 §
+Náklady na zrušení :
+50 §
+Měsíční náklady :
+150 § + 0.003 § za každých 1 § financování na recyklaci
+Znečištění vody :
+0.9 (- 10%)
+Vliv na odpad :
+0.85 (- 15%)
+Vyžaduje recyklační centrum

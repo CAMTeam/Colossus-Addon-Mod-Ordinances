@@ -1,0 +1,19 @@
+Skutlur sem borgin fjármagnar fyrir launþega og hvetja til notkunar almenningssamgangna.  Hjálpar til við að draga úr umferðarteppum vegna ferða til vinnu.
+Mánaðarlegur kostnaður : 50 § + 0.005 § á íbúa  ||  Áhrif á loftmengun : 0.98 (- 2%)  ||  Áhrif á útblástur umferðar : 0.9 (- 10%)  ||  R§-ferðamáti : +15 fyrir almenningssamgöngur / -15 fyrir fljótlegustu leið  ||  R§§-ferðamáti : +25 fyrir almenningssamgöngur / -25 fyrir fljótlegustu leið  ||  R§§§-ferðamáti : +15 fyrir almenningssamgöngur / -15 fyrir fljótlegustu leið
+Áhrif :
+Kostnaður við setningu :
+800 §
+Kostnaður við afnám :
+100 §
+Mánaðarlegur kostnaður :
+50 § + 0.005 § á íbúa
+Áhrif á loftmengun :
+0.98 (- 2%)
+Áhrif á útblástur umferðar :
+0.9 (- 10%)
+R§-ferðamáti :
++15 fyrir almenningssamgöngur / -15 fyrir fljótlegustu leið
+R§§-ferðamáti :
++25 fyrir almenningssamgöngur / -25 fyrir fljótlegustu leið
+R§§§-ferðamáti :
++15 fyrir almenningssamgöngur / -15 fyrir fljótlegustu leið

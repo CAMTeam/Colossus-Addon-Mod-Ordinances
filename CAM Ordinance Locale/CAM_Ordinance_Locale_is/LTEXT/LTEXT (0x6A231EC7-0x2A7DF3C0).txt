@@ -1,0 +1,18 @@
+Áætlun sem borgin fjármagnar til að veita þurfandi heilbrigðisþjónustu.  Bætir heilsu þeirra simma sem þurfa mest á henni að halda.
+Mánaðarlegur kostnaður : 150 § + 0.005 § á hverja 1 § framlags til heilsugæslu  ||  Hækkun heilsuvísitölu : 115 (+ 15%)  ||  Lækkun heilsuvísitölu : 200 (+100%)  ||  Áhrif á afkastagetu heilbrigðisþjónustu : 115 (+ 15%)  ||  Áhrif á þjónustusvæði heilbrigðisþjónustu : 115 (+ 15%)
+Áhrif :
+Kostnaður við setningu :
+150 §
+Kostnaður við afnám :
+50 §
+Mánaðarlegur kostnaður :
+150 § + 0.005 § á hverja 1 § framlags til heilsugæslu
+Hækkun heilsuvísitölu :
+115 (+ 15%)
+Lækkun heilsuvísitölu :
+200 (+100%)
+Áhrif á afkastagetu heilbrigðisþjónustu :
+115 (+ 15%)
+Áhrif á þjónustusvæði heilbrigðisþjónustu :
+115 (+ 15%)
+

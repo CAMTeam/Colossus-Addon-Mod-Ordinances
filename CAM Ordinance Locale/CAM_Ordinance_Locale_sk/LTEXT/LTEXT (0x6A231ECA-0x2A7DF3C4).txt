@@ -1,0 +1,15 @@
+Propagačná kampaň na podporu cestovného ruchu.  Obchody túto investíciu oceňujú.
+Mesačné náklady : 250 § + 0.01 § za každých 1 § financovania na pamiatky  ||  Vplyv na dopyt Cs§ : 1.05 (+ 5%)  ||  Vplyv na dopyt Cs§§ : 1.05 (+ 5%)  ||  Vplyv na dopyt Cs§§§ : 1.05 (+ 5%)
+Účinky :
+Náklady na zavedenie :
+200 §
+Náklady na zrušenie :
+50 §
+Mesačné náklady :
+250 § + 0.01 § za každých 1 § financovania na pamiatky
+Vplyv na dopyt Cs§ :
+1.05 (+ 5%)
+Vplyv na dopyt Cs§§ :
+1.05 (+ 5%)
+Vplyv na dopyt Cs§§§ :
+1.05 (+ 5%)

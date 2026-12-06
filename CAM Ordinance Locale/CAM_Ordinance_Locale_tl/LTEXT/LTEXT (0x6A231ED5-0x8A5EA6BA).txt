@@ -1,0 +1,13 @@
+Programa ng lungsod na humihikayat sa pag-recycle ng mga lumang gulong.  Binabawasan ang polusyon at ang pangit na paggamit sa mga ito bilang duyan ng bata o laruan ng aso.
+Buwanang gastos : 20 § + 0.001 § bawat tao  ||  Epekto sa basura : 0.95 (- 5%)  ||  Polusyon sa tubig : 0.95 (- 5%)
+Mga epekto :
+Gastos sa pagpapatupad :
+250 §
+Gastos sa pagbawi :
+100 §
+Buwanang gastos :
+20 § + 0.001 § bawat tao
+Epekto sa basura :
+0.95 (- 5%)
+Polusyon sa tubig :
+0.95 (- 5%) 

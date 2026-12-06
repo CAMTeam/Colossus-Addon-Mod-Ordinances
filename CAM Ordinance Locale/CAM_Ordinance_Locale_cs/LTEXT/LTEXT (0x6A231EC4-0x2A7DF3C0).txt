@@ -1,0 +1,18 @@
+Městem financovaný program zdravotní péče pro potřebné.  Zlepšuje zdraví nejpotřebnějších simíků.
+Měsíční náklady : 150 § + 0.005 § za každých 1 § financování na kliniky  ||  Zvýšení ukazatele zdraví : 115 (+ 15%)  ||  Pokles ukazatele zdraví : 200 (+100%)  ||  Vliv na kapacitu zdravotnictví : 115 (+ 15%)  ||  Vliv na dosah zdravotnictví : 115 (+ 15%)
+Účinky :
+Náklady na zavedení :
+150 §
+Náklady na zrušení :
+50 §
+Měsíční náklady :
+150 § + 0.005 § za každých 1 § financování na kliniky
+Zvýšení ukazatele zdraví :
+115 (+ 15%)
+Pokles ukazatele zdraví :
+200 (+100%)
+Vliv na kapacitu zdravotnictví :
+115 (+ 15%)
+Vliv na dosah zdravotnictví :
+115 (+ 15%)
+

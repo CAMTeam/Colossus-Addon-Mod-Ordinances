@@ -1,0 +1,15 @@
+Programang ipinatutupad ng lungsod para limitahan ang basurang papel ng mga negosyo.  Binabawasan ang dami ng basura.
+Buwanang gastos : 20 § + 0.0035 § bawat tao  ||  Epekto sa basura : 0.85 (- 15%)  ||  Epekto sa demand ng Co§§ : 0.99 (- 1%)  ||  Epekto sa demand ng Co§§§ : 0.99 (- 1%)
+Mga epekto :
+Gastos sa pagpapatupad :
+250 §
+Gastos sa pagbawi :
+50 §
+Buwanang gastos :
+20 § + 0.0035 § bawat tao
+Epekto sa basura :
+0.85 (- 15%)
+Epekto sa demand ng Co§§ :
+0.99 (- 1%)
+Epekto sa demand ng Co§§§ :
+0.99 (- 1%)

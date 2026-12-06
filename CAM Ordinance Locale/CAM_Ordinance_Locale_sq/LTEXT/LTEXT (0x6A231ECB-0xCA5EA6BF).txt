@@ -1,0 +1,26 @@
+Program i detyruar nga qyteti që vendos standarde për ajër dhe ujë të pastër për industrinë.  Pakëson ndotjen e ajrit dhe të ujit, por ndikon në kërkesën industriale.
+Kostoja mujore : 200 § + 0.008 § për banor  ||  Efekti në ndotjen e ajrit : 0.8 (- 20%)  ||  Efekti në ndotjen nga trafiku : 0.60 (-40%)  ||  Ndotja e ujit : 50 (- 50%)  ||  Efekti në kërkesën I-D : 0.85 (- 15%)  ||  Efekti në kërkesën I-Ht : 1.05 (+ 5%)  ||  Zgjedhja e transportit R§ & R§§ & R§§§ : -5 për makinat
+Efektet :
+Kostoja e miratimit :
+500 §
+Kostoja e shfuqizimit :
+350 §
+Kostoja mujore :
+200 § + 0.008 § për banor
+Efekti në ndotjen e ajrit :
+0.8 (- 20%)
+Efekti në ndotjen nga trafiku :
+0.60 (-40%)
+Ndotja e ujit :
+50 (- 50%)
+Efekti në kërkesën I-D :
+0.85 (- 15%)
+Efekti në kërkesën I-Ht :
+1.05 (+ 5%)
+Zgjedhja e transportit R§ :
+-5 për makinat
+Zgjedhja e transportit R§§ :
+-5 për makinat
+Zgjedhja e transportit R§§§ :
+-5 për makinat
+

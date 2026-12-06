@@ -1,0 +1,18 @@
+Kampány, amely növeli a könyvtárak és iskolák városi támogatását.  Erősíti ezeknek az intézményeknek a simek oktatására gyakorolt hatását.
+Havi költség : 150 § + 0.005 § minden 1 § könyvtárak támogatása után  ||  Képzettségi mutató növekedése : 115 (+ 15%)  ||  Képzettségi mutató csökkenése : 200 (+100%)  ||  Hatás az iskolai kapacitásra : 115 (+ 15%)  ||  Hatás % az iskolai körzetre : 115 (+ 15%)
+Hatások :
+Bevezetés költsége :
+150 §
+Visszavonás költsége :
+50 §
+Havi költség :
+150 § + 0.005 § minden 1 § könyvtárak támogatása után
+Képzettségi mutató növekedése :
+115 (+ 15%)
+Képzettségi mutató csökkenése :
+200 (+100%)
+Hatás az iskolai kapacitásra :
+115 (+ 15%)
+Hatás % az iskolai körzetre :
+115 (+ 15%)
+

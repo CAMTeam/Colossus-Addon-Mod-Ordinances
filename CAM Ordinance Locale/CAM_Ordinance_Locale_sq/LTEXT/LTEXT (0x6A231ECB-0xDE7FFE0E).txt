@@ -1,0 +1,19 @@
+Program që rrit të ardhurat e qytetit dhe i dekurajon simët nga përdorimi i makinës, duke vendosur parkometra në zona të ndryshme.
+Të ardhurat mujore : 0 § + 0.015 § për banor  ||  Efekti në ndotjen nga trafiku : 1.05 (+ 5%)  ||  Zgjedhja e transportit R§ : +5 për transportin publik / -5 për makinat  ||  Zgjedhja e transportit R§§ : +5 për transportin publik / -5 për makinat  ||  Zgjedhja e transportit R§§§ : +5 për transportin publik / -5 për makinat  ||  Popullariteti i kryetarit : -10
+Efektet :
+Kostoja e miratimit :
+150 §
+Kostoja e shfuqizimit :
+0 §
+Të ardhurat mujore :
+0 § + 0.015 § për banor
+Efekti në ndotjen nga trafiku :
+1.05 (+ 5%)
+Zgjedhja e transportit R§ :
++5 për transportin publik / -5 për makinat
+Zgjedhja e transportit R§§ :
++5 për transportin publik / -5 për makinat
+Zgjedhja e transportit R§§§ :
++5 për transportin publik / -5 për makinat
+Popullariteti i kryetarit :
+-10

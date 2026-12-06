@@ -1,0 +1,13 @@
+Városi program a régi gumiabroncsok újrahasznosításának ösztönzésére.  Csökkenti a szennyezést és csúnya felhasználásukat hintaként vagy kutyajátékként.
+Havi költség : 20 § + 0.001 § lakosonként  ||  Hatás a hulladékra : 0.95 (- 5%)  ||  Vízszennyezés : 0.95 (- 5%)
+Hatások :
+Bevezetés költsége :
+250 §
+Visszavonás költsége :
+100 §
+Havi költség :
+20 § + 0.001 § lakosonként
+Hatás a hulladékra :
+0.95 (- 5%)
+Vízszennyezés :
+0.95 (- 5%) 

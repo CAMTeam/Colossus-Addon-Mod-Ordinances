@@ -1,0 +1,15 @@
+Program impus de oraș care limitează deșeurile de hârtie ale firmelor.  Reduce cantitatea de gunoi.
+Cost lunar : 20 § + 0.0035 § pe locuitor  ||  Efect asupra gunoiului : 0.85 (- 15%)  ||  Efect asupra cererii Co§§ : 0.99 (- 1%)  ||  Efect asupra cererii Co§§§ : 0.99 (- 1%)
+Efecte :
+Cost de adoptare :
+250 §
+Cost de abrogare :
+50 §
+Cost lunar :
+20 § + 0.0035 § pe locuitor
+Efect asupra gunoiului :
+0.85 (- 15%)
+Efect asupra cererii Co§§ :
+0.99 (- 1%)
+Efect asupra cererii Co§§§ :
+0.99 (- 1%)

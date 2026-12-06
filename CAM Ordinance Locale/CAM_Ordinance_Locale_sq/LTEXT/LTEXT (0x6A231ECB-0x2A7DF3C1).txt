@@ -1,0 +1,16 @@
+Shpall qytetin tënd zonë të lirë nga energjia bërthamore.  Nuk mund të ndërtohen centrale bërthamore dhe ato ekzistuese do të mbyllen.  Ambientalistët e adhurojnë këtë.
+Kostoja mujore : 50 § + 0.001 § për banor  ||  Efekti në kërkesën I-Ag : 1.05 (+ 5%)  ||  Efekti në kërkesën I-Ht : 0.9 (- 10%)  ||  Popullariteti i kryetarit : +5
+Efektet :
+Kostoja e miratimit :
+0 §
+Kostoja e shfuqizimit :
+100 §
+Kostoja mujore :
+50 § + 0.001 § për banor
+Efekti në kërkesën I-Ag :
+1.05 (+ 5%)
+Efekti në kërkesën I-Ht :
+0.9 (- 10%)
+Popullariteti i kryetarit :
++5
+Centralet bërthamore nuk janë të disponueshme

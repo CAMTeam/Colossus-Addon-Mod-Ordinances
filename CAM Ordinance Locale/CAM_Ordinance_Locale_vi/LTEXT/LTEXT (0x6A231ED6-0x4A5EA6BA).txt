@@ -1,0 +1,14 @@
+Chiến dịch do thành phố tài trợ nhằm phân loại rác, giúp việc xử lý rác hiệu quả hơn. Giảm lượng rác đưa đến bãi rác hoặc nhà máy đốt rác. Sắc lệnh này cần có nhà máy tái chế của thành phố.
+Chi phí hằng tháng : 150 § + 0.003 § cho mỗi 1 § ngân sách tái chế  ||  Ô nhiễm nước : 0.9 (- 10%)  ||  Ảnh hưởng đến rác thải : 0.85 (- 15%)  ||  Cần trung tâm tái chế
+Hiệu ứng :
+Chi phí ban hành :
+150 §
+Chi phí bãi bỏ :
+50 §
+Chi phí hằng tháng :
+150 § + 0.003 § cho mỗi 1 § ngân sách tái chế
+Ô nhiễm nước :
+0.9 (- 10%)
+Ảnh hưởng đến rác thải :
+0.85 (- 15%)
+Cần trung tâm tái chế

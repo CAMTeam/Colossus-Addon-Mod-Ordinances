@@ -1,0 +1,18 @@
+Kampaň, ktorá zvyšuje mestské financovanie knižníc a škôl.  Posilňuje vplyv týchto inštitúcií na vzdelanie simov.
+Mesačné náklady : 150 § + 0.005 § za každých 1 § financovania na knižnice  ||  Zvýšenie ukazovateľa vzdelania : 115 (+ 15%)  ||  Pokles ukazovateľa vzdelania : 200 (+100%)  ||  Vplyv na kapacitu škôl : 115 (+ 15%)  ||  Vplyv % na dosah škôl : 115 (+ 15%)
+Účinky :
+Náklady na zavedenie :
+150 §
+Náklady na zrušenie :
+50 §
+Mesačné náklady :
+150 § + 0.005 § za každých 1 § financovania na knižnice
+Zvýšenie ukazovateľa vzdelania :
+115 (+ 15%)
+Pokles ukazovateľa vzdelania :
+200 (+100%)
+Vplyv na kapacitu škôl :
+115 (+ 15%)
+Vplyv % na dosah škôl :
+115 (+ 15%)
+

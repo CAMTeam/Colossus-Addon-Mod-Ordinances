@@ -1,0 +1,15 @@
+Turizmi artırmaya yönelik tanıtım kampanyası.  Ticaret bu yatırımı takdir eder.
+Aylık maliyet : 250 § + simge yapılar için ayrılan her 1 § başına 0.01 §  ||  Cs§ talebine etkisi : 1.05 (+ 5%)  ||  Cs§§ talebine etkisi : 1.05 (+ 5%)  ||  Cs§§§ talebine etkisi : 1.05 (+ 5%)
+Etkiler :
+Yürürlüğe koyma maliyeti :
+200 §
+Kaldırma maliyeti :
+50 §
+Aylık maliyet :
+250 § + simge yapılar için ayrılan her 1 § başına 0.01 §
+Cs§ talebine etkisi :
+1.05 (+ 5%)
+Cs§§ talebine etkisi :
+1.05 (+ 5%)
+Cs§§§ talebine etkisi :
+1.05 (+ 5%)

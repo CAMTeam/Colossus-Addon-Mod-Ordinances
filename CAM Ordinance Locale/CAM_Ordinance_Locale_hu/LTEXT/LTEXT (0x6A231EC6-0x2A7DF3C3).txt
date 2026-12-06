@@ -1,0 +1,19 @@
+A város által finanszírozott ingázóbuszok, amelyek a tömegközlekedés használatát ösztönzik.  Segít csökkenteni az ingázás okozta dugókat.
+Havi költség : 50 § + 0.005 § lakosonként  ||  Hatás a légszennyezésre : 0.98 (- 2%)  ||  Hatás a közlekedési légszennyezésre : 0.9 (- 10%)  ||  R§ közlekedési mód : +15 tömegközlekedésre / -15 leggyorsabb útvonalra  ||  R§§ közlekedési mód : +25 tömegközlekedésre / -25 leggyorsabb útvonalra  ||  R§§§ közlekedési mód : +15 tömegközlekedésre / -15 leggyorsabb útvonalra
+Hatások :
+Bevezetés költsége :
+800 §
+Visszavonás költsége :
+100 §
+Havi költség :
+50 § + 0.005 § lakosonként
+Hatás a légszennyezésre :
+0.98 (- 2%)
+Hatás a közlekedési légszennyezésre :
+0.9 (- 10%)
+R§ közlekedési mód :
++15 tömegközlekedésre / -15 leggyorsabb útvonalra
+R§§ közlekedési mód :
++25 tömegközlekedésre / -25 leggyorsabb útvonalra
+R§§§ közlekedési mód :
++15 tömegközlekedésre / -15 leggyorsabb útvonalra

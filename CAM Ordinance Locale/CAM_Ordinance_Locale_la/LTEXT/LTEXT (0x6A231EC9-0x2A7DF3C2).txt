@@ -1,0 +1,18 @@
+Hortatio quae pecuniam urbis bibliothecis et scholis auget.  Vim harum institutionum in eruditionem Simium auget.
+Sumptus menstruus : 150 § + 0.005 § in singulos 1 § pecuniae bibliothecarum  ||  Index eruditionis auctus : 115 (+ 15%)  ||  Index eruditionis deminutus : 200 (+100%)  ||  Effectus in capacitatem scholarum : 115 (+ 15%)  ||  Effectus % in ambitum scholarum : 115 (+ 15%)
+Effectus :
+Sumptus sanciendi :
+150 §
+Sumptus abrogandi :
+50 §
+Sumptus menstruus :
+150 § + 0.005 § in singulos 1 § pecuniae bibliothecarum
+Index eruditionis auctus :
+115 (+ 15%)
+Index eruditionis deminutus :
+200 (+100%)
+Effectus in capacitatem scholarum :
+115 (+ 15%)
+Effectus % in ambitum scholarum :
+115 (+ 15%)
+

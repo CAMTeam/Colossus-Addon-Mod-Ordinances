@@ -1,0 +1,13 @@
+Programa municipal que incentiva a reciclagem de pneus velhos.  Reduz a poluição e o seu uso inestético como baloiços para crianças ou brinquedos para cães.
+Custo mensal : 20 § + 0.001 § por habitante  ||  Efeito no lixo : 0.95 (- 5%)  ||  Poluição da água : 0.95 (- 5%)
+Efeitos :
+Custo de aprovação :
+250 §
+Custo de revogação :
+100 §
+Custo mensal :
+20 § + 0.001 § por habitante
+Efeito no lixo :
+0.95 (- 5%)
+Poluição da água :
+0.95 (- 5%) 

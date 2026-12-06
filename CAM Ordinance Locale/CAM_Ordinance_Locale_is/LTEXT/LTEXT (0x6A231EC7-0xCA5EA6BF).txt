@@ -1,0 +1,26 @@
+Áætlun sem borgin setur með kröfum um hreint loft og vatn fyrir iðnaðinn.  Dregur úr loft- og vatnsmengun en hefur áhrif á eftirspurn eftir iðnaði.
+Mánaðarlegur kostnaður : 200 § + 0.008 § á íbúa  ||  Áhrif á loftmengun : 0.8 (- 20%)  ||  Áhrif á útblástur umferðar : 0.60 (-40%)  ||  Vatnsmengun : 50 (- 50%)  ||  Áhrif á I-D-eftirspurn : 0.85 (- 15%)  ||  Áhrif á I-Ht-eftirspurn : 1.05 (+ 5%)  ||  R§ & R§§ & R§§§-ferðamáti : -5 fyrir bíla
+Áhrif :
+Kostnaður við setningu :
+500 §
+Kostnaður við afnám :
+350 §
+Mánaðarlegur kostnaður :
+200 § + 0.008 § á íbúa
+Áhrif á loftmengun :
+0.8 (- 20%)
+Áhrif á útblástur umferðar :
+0.60 (-40%)
+Vatnsmengun :
+50 (- 50%)
+Áhrif á I-D-eftirspurn :
+0.85 (- 15%)
+Áhrif á I-Ht-eftirspurn :
+1.05 (+ 5%)
+R§-ferðamáti :
+-5 fyrir bíla
+R§§-ferðamáti :
+-5 fyrir bíla
+R§§§-ferðamáti :
+-5 fyrir bíla
+

@@ -1,0 +1,14 @@
+Kampanyang pinopondohan ng lungsod para sa paghihiwalay ng basura, na nagpapahusay sa pagtatapon nito. Binabawasan ang basurang dinadala sa mga tambakan o sa mga plantang sinusunog ang basura. Kailangan ng recycling center ng lungsod para sa ordinansang ito.
+Buwanang gastos : 150 § + 0.003 § bawat 1 § na pondo para sa recycling  ||  Polusyon sa tubig : 0.9 (- 10%)  ||  Epekto sa basura : 0.85 (- 15%)  ||  Kailangan ng recycling center
+Mga epekto :
+Gastos sa pagpapatupad :
+150 §
+Gastos sa pagbawi :
+50 §
+Buwanang gastos :
+150 § + 0.003 § bawat 1 § na pondo para sa recycling
+Polusyon sa tubig :
+0.9 (- 10%)
+Epekto sa basura :
+0.85 (- 15%)
+Kailangan ng recycling center

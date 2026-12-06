@@ -1,0 +1,12 @@
+Consilium ab urbe sumptum quo cives in scelerum praeventione versantes instituuntur et adiuvantur.  Pugnam contra scelera in urbe efficaciorem facit.
+Sumptus menstruus : 100 § + 0.001 § in singulos cives  ||  Effectus in scelera : 0.80 (- 20%)  ||  Statio custodum requiritur
+Effectus :
+Sumptus sanciendi :
+150 §
+Sumptus abrogandi :
+0 §
+Sumptus menstruus :
+100 § + 0.001 § in singulos cives
+Effectus in scelera :
+0.80 (- 20%)
+Statio custodum requiritur

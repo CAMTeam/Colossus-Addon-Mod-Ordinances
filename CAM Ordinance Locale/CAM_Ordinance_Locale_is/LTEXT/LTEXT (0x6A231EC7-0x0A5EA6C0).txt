@@ -1,0 +1,17 @@
+Áætlun sem borgin fjármagnar til að draga úr útblæstri bíla.  Minnkar loftmengun í borgum með mikla umferð.
+Mánaðarlegur kostnaður : 50 § + 0.004 § á íbúa  ||  Áhrif á loftmengun : 0.95 (- 5%)  ||  Áhrif á útblástur umferðar : 0.9 (-10%)  ||  Hækkun heilsuvísitölu : 102 (+ 2%)  ||  Vinsældir borgarstjóra : +2
+Áhrif :
+Kostnaður við setningu :
+200 §
+Kostnaður við afnám :
+100 §
+Mánaðarlegur kostnaður :
+50 § + 0.004 § á íbúa
+Áhrif á loftmengun :
+0.95 (- 5%)
+Áhrif á útblástur umferðar :
+0.9 (-10%)
+Hækkun heilsuvísitölu :
+102 (+ 2%)
+Vinsældir borgarstjóra :
++2

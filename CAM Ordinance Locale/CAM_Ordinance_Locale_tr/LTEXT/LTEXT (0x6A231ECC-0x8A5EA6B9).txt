@@ -1,0 +1,19 @@
+Şehrin gençlere uyguladığı sokağa çıkma yasağı.  Suçu azaltmak için aşırı bir önlem.
+Aylık maliyet : 250 § + kişi başına 0.004 §  ||  Yangın riskine etkisi : 1.1 (+ 10%)  ||  Eğitim endeksinde artış : 90 (- 10%)  ||  Sağlık kapasitesine etkisi : 90 (- 10%)  ||  Suça etkisi : 0.35 (- 65%)  ||  Belediye başkanının popülerliği : -20
+Etkiler :
+Yürürlüğe koyma maliyeti :
+1000 §
+Kaldırma maliyeti :
+150 §
+Aylık maliyet :
+250 § + kişi başına 0.004 §
+Yangın riskine etkisi :
+1.1 (+ 10%)
+Eğitim endeksinde artış :
+90 (- 10%)
+Sağlık kapasitesine etkisi :
+90 (- 10%)
+Suça etkisi :
+0.35 (- 65%)
+Belediye başkanının popülerliği :
+-20

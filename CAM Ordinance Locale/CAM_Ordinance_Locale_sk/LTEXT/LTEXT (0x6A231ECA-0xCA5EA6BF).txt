@@ -1,0 +1,26 @@
+Mestom nariadený program, ktorý priemyslu stanovuje normy čistoty ovzdušia a vody.  Znižuje znečistenie ovzdušia a vody, ale ovplyvní dopyt po priemysle.
+Mesačné náklady : 200 § + 0.008 § na obyvateľa  ||  Vplyv na znečistenie ovzdušia : 0.8 (- 20%)  ||  Vplyv na výfukové plyny : 0.60 (-40%)  ||  Znečistenie vody : 50 (- 50%)  ||  Vplyv na dopyt I-D : 0.85 (- 15%)  ||  Vplyv na dopyt I-Ht : 1.05 (+ 5%)  ||  Voľba dopravy R§ & R§§ & R§§§ : -5 pre autá
+Účinky :
+Náklady na zavedenie :
+500 §
+Náklady na zrušenie :
+350 §
+Mesačné náklady :
+200 § + 0.008 § na obyvateľa
+Vplyv na znečistenie ovzdušia :
+0.8 (- 20%)
+Vplyv na výfukové plyny :
+0.60 (-40%)
+Znečistenie vody :
+50 (- 50%)
+Vplyv na dopyt I-D :
+0.85 (- 15%)
+Vplyv na dopyt I-Ht :
+1.05 (+ 5%)
+Voľba dopravy R§ :
+-5 pre autá
+Voľba dopravy R§§ :
+-5 pre autá
+Voľba dopravy R§§§ :
+-5 pre autá
+

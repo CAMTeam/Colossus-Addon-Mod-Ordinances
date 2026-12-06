@@ -1,0 +1,19 @@
+Fushatë e financuar nga qyteti që i nxit simët të shkojnë së bashku në punë me një makinë.  Mund të pakësojë bllokimet e trafikut nga udhëtimet për në punë.
+Kostoja mujore : 50 § + 0.005 § për banor  ||  Efekti në ndotjen e ajrit : 0.98 (- 2%)  ||  Efekti në ndotjen nga trafiku : 0.9 (- 10%)  ||  Zgjedhja e transportit R§ : +15 për transportin publik / -15 për makinat  ||  Zgjedhja e transportit R§§ : +15 për transportin publik / -15 për makinat  ||  Zgjedhja e transportit R§§§ : +25 për transportin publik / -25 për makinat
+Efektet :
+Kostoja e miratimit :
+800 §
+Kostoja e shfuqizimit :
+100 §
+Kostoja mujore :
+50 § + 0.005 § për banor
+Efekti në ndotjen e ajrit :
+0.98 (- 2%)
+Efekti në ndotjen nga trafiku :
+0.9 (- 10%)
+Zgjedhja e transportit R§ :
++15 për transportin publik / -15 për makinat
+Zgjedhja e transportit R§§ :
++15 për transportin publik / -15 për makinat
+Zgjedhja e transportit R§§§ :
++25 për transportin publik / -25 për makinat

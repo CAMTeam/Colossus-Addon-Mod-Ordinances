@@ -1,0 +1,18 @@
+Kampanyang nagdaragdag ng pondo ng lungsod para sa mga aklatan at paaralan.  Pinalalakas ang epekto ng mga institusyong ito sa edukasyon ng mga Sim.
+Buwanang gastos : 150 § + 0.005 § bawat 1 § na pondo para sa mga aklatan  ||  Pagtaas ng education quotient : 115 (+ 15%)  ||  Pagbaba ng education quotient : 200 (+100%)  ||  Epekto sa kapasidad ng paaralan : 115 (+ 15%)  ||  Epekto % sa saklaw ng paaralan : 115 (+ 15%)
+Mga epekto :
+Gastos sa pagpapatupad :
+150 §
+Gastos sa pagbawi :
+50 §
+Buwanang gastos :
+150 § + 0.005 § bawat 1 § na pondo para sa mga aklatan
+Pagtaas ng education quotient :
+115 (+ 15%)
+Pagbaba ng education quotient :
+200 (+100%)
+Epekto sa kapasidad ng paaralan :
+115 (+ 15%)
+Epekto % sa saklaw ng paaralan :
+115 (+ 15%)
+

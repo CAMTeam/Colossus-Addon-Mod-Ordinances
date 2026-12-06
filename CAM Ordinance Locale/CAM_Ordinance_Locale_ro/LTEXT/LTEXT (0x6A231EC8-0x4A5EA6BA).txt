@@ -1,0 +1,14 @@
+Campanie finanțată de oraș pentru colectarea selectivă, care face eliminarea deșeurilor mai eficientă. Reduce cantitatea de gunoi dusă la gropi sau la incineratoare. Această ordonanță necesită un centru de reciclare al orașului.
+Cost lunar : 150 § + 0.003 § la fiecare 1 § din fondurile pentru reciclare  ||  Poluarea apei : 0.9 (- 10%)  ||  Efect asupra gunoiului : 0.85 (- 15%)  ||  Necesită centru de reciclare
+Efecte :
+Cost de adoptare :
+150 §
+Cost de abrogare :
+50 §
+Cost lunar :
+150 § + 0.003 § la fiecare 1 § din fondurile pentru reciclare
+Poluarea apei :
+0.9 (- 10%)
+Efect asupra gunoiului :
+0.85 (- 15%)
+Necesită centru de reciclare

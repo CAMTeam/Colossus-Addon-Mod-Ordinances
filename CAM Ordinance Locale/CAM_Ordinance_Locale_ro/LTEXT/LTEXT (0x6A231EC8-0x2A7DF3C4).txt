@@ -1,0 +1,15 @@
+Campanie de promovare pentru creșterea turismului.  Comercianții apreciază investiția.
+Cost lunar : 250 § + 0.01 § la fiecare 1 § din fondurile pentru monumente  ||  Efect asupra cererii Cs§ : 1.05 (+ 5%)  ||  Efect asupra cererii Cs§§ : 1.05 (+ 5%)  ||  Efect asupra cererii Cs§§§ : 1.05 (+ 5%)
+Efecte :
+Cost de adoptare :
+200 §
+Cost de abrogare :
+50 §
+Cost lunar :
+250 § + 0.01 § la fiecare 1 § din fondurile pentru monumente
+Efect asupra cererii Cs§ :
+1.05 (+ 5%)
+Efect asupra cererii Cs§§ :
+1.05 (+ 5%)
+Efect asupra cererii Cs§§§ :
+1.05 (+ 5%)

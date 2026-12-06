@@ -1,0 +1,12 @@
+Áætlun sem borgin fjármagnar til að þjálfa og styðja íbúa sem vinna að forvörnum gegn glæpum.  Gerir baráttuna gegn glæpum í borginni skilvirkari.
+Mánaðarlegur kostnaður : 100 § + 0.001 § á íbúa  ||  Áhrif á glæpi : 0.80 (- 20%)  ||  Krefst lögreglustöðvar
+Áhrif :
+Kostnaður við setningu :
+150 §
+Kostnaður við afnám :
+0 §
+Mánaðarlegur kostnaður :
+100 § + 0.001 § á íbúa
+Áhrif á glæpi :
+0.80 (- 20%)
+Krefst lögreglustöðvar

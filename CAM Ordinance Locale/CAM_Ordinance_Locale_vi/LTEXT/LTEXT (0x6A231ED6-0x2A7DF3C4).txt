@@ -1,0 +1,15 @@
+Chiến dịch quảng bá nhằm tăng lượng khách du lịch.  Giới thương mại đánh giá cao khoản đầu tư này.
+Chi phí hằng tháng : 250 § + 0.01 § cho mỗi 1 § ngân sách công trình biểu tượng  ||  Ảnh hưởng đến nhu cầu Cs§ : 1.05 (+ 5%)  ||  Ảnh hưởng đến nhu cầu Cs§§ : 1.05 (+ 5%)  ||  Ảnh hưởng đến nhu cầu Cs§§§ : 1.05 (+ 5%)
+Hiệu ứng :
+Chi phí ban hành :
+200 §
+Chi phí bãi bỏ :
+50 §
+Chi phí hằng tháng :
+250 § + 0.01 § cho mỗi 1 § ngân sách công trình biểu tượng
+Ảnh hưởng đến nhu cầu Cs§ :
+1.05 (+ 5%)
+Ảnh hưởng đến nhu cầu Cs§§ :
+1.05 (+ 5%)
+Ảnh hưởng đến nhu cầu Cs§§§ :
+1.05 (+ 5%)

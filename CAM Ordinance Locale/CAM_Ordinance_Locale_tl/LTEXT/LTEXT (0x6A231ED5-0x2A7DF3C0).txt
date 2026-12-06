@@ -1,0 +1,18 @@
+Programang pinopondohan ng lungsod para maghatid ng serbisyong pangkalusugan sa mga nangangailangan.  Pinabubuti ang kalusugan ng mga pinakanangangailangang Sim.
+Buwanang gastos : 150 § + 0.005 § bawat 1 § na pondo para sa mga klinika  ||  Pagtaas ng health quotient : 115 (+ 15%)  ||  Pagbaba ng health quotient : 200 (+100%)  ||  Epekto sa kapasidad pangkalusugan : 115 (+ 15%)  ||  Epekto sa saklaw ng serbisyong pangkalusugan : 115 (+ 15%)
+Mga epekto :
+Gastos sa pagpapatupad :
+150 §
+Gastos sa pagbawi :
+50 §
+Buwanang gastos :
+150 § + 0.005 § bawat 1 § na pondo para sa mga klinika
+Pagtaas ng health quotient :
+115 (+ 15%)
+Pagbaba ng health quotient :
+200 (+100%)
+Epekto sa kapasidad pangkalusugan :
+115 (+ 15%)
+Epekto sa saklaw ng serbisyong pangkalusugan :
+115 (+ 15%)
+

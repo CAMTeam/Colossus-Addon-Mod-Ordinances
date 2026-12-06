@@ -1,0 +1,15 @@
+Kynningarátak til að auka ferðamennsku.  Verslunin kann að meta fjárfestinguna.
+Mánaðarlegur kostnaður : 250 § + 0.01 § á hverja 1 § framlags til kennileita  ||  Áhrif á Cs§-eftirspurn : 1.05 (+ 5%)  ||  Áhrif á Cs§§-eftirspurn : 1.05 (+ 5%)  ||  Áhrif á Cs§§§-eftirspurn : 1.05 (+ 5%)
+Áhrif :
+Kostnaður við setningu :
+200 §
+Kostnaður við afnám :
+50 §
+Mánaðarlegur kostnaður :
+250 § + 0.01 § á hverja 1 § framlags til kennileita
+Áhrif á Cs§-eftirspurn :
+1.05 (+ 5%)
+Áhrif á Cs§§-eftirspurn :
+1.05 (+ 5%)
+Áhrif á Cs§§§-eftirspurn :
+1.05 (+ 5%)

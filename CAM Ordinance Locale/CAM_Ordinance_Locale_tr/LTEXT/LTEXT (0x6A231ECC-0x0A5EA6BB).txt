@@ -1,0 +1,15 @@
+Şehrin desteği ve denetimiyle her binaya duman dedektörü takılır.  İtfaiyenin etkinliğini artırır.
+Aylık maliyet : 0 § + kişi başına 0.002 §  ||  Yangın riskine etkisi : 0.5 (- 50%)  ||  Sağlık endeksinde artış : 102 (+ 2%)  ||  I-M talebine etkisi : 1.02 (+ 2%)
+Etkiler :
+Yürürlüğe koyma maliyeti :
+150 §
+Kaldırma maliyeti :
+25 §
+Aylık maliyet :
+0 § + kişi başına 0.002 §
+Yangın riskine etkisi :
+0.5 (- 50%)
+Sağlık endeksinde artış :
+102 (+ 2%)
+I-M talebine etkisi :
+1.02 (+ 2%)

@@ -1,0 +1,26 @@
+Program impus de oraș care stabilește standarde de aer și apă curate pentru industrie.  Reduce poluarea aerului și a apei, dar afectează cererea industrială.
+Cost lunar : 200 § + 0.008 § pe locuitor  ||  Efect asupra poluării aerului : 0.8 (- 20%)  ||  Efect asupra poluării din trafic : 0.60 (-40%)  ||  Poluarea apei : 50 (- 50%)  ||  Efect asupra cererii I-D : 0.85 (- 15%)  ||  Efect asupra cererii I-Ht : 1.05 (+ 5%)  ||  Alegerea transportului R§ & R§§ & R§§§ : -5 pentru mașini
+Efecte :
+Cost de adoptare :
+500 §
+Cost de abrogare :
+350 §
+Cost lunar :
+200 § + 0.008 § pe locuitor
+Efect asupra poluării aerului :
+0.8 (- 20%)
+Efect asupra poluării din trafic :
+0.60 (-40%)
+Poluarea apei :
+50 (- 50%)
+Efect asupra cererii I-D :
+0.85 (- 15%)
+Efect asupra cererii I-Ht :
+1.05 (+ 5%)
+Alegerea transportului R§ :
+-5 pentru mașini
+Alegerea transportului R§§ :
+-5 pentru mașini
+Alegerea transportului R§§§ :
+-5 pentru mașini
+

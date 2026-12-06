@@ -1,0 +1,19 @@
+Curfew para sa kabataan na ipinatutupad ng lungsod.  Isang matinding hakbang para bawasan ang krimen.
+Buwanang gastos : 250 § + 0.004 § bawat tao  ||  Epekto sa panganib ng sunog : 1.1 (+ 10%)  ||  Pagtaas ng education quotient : 90 (- 10%)  ||  Epekto sa kapasidad pangkalusugan : 90 (- 10%)  ||  Epekto sa krimen : 0.35 (- 65%)  ||  Popularidad ng alkalde : -20
+Mga epekto :
+Gastos sa pagpapatupad :
+1000 §
+Gastos sa pagbawi :
+150 §
+Buwanang gastos :
+250 § + 0.004 § bawat tao
+Epekto sa panganib ng sunog :
+1.1 (+ 10%)
+Pagtaas ng education quotient :
+90 (- 10%)
+Epekto sa kapasidad pangkalusugan :
+90 (- 10%)
+Epekto sa krimen :
+0.35 (- 65%)
+Popularidad ng alkalde :
+-20

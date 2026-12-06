@@ -1,0 +1,15 @@
+A város támogatásával és felügyeletével minden épületbe füstérzékelő kerül.  Növeli a tűzoltóságok hatékonyságát.
+Havi költség : 0 § + 0.002 § lakosonként  ||  Hatás a tűzveszélyre : 0.5 (- 50%)  ||  Egészségi mutató növekedése : 102 (+ 2%)  ||  Hatás a(z) I-M keresletre : 1.02 (+ 2%)
+Hatások :
+Bevezetés költsége :
+150 §
+Visszavonás költsége :
+25 §
+Havi költség :
+0 § + 0.002 § lakosonként
+Hatás a tűzveszélyre :
+0.5 (- 50%)
+Egészségi mutató növekedése :
+102 (+ 2%)
+Hatás a(z) I-M keresletre :
+1.02 (+ 2%)

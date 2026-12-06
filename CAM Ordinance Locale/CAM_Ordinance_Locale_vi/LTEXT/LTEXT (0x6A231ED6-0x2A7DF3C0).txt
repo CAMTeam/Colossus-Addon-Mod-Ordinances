@@ -1,0 +1,18 @@
+Chương trình do thành phố tài trợ nhằm mang dịch vụ y tế đến người nghèo.  Cải thiện sức khỏe của những Sim khó khăn nhất.
+Chi phí hằng tháng : 150 § + 0.005 § cho mỗi 1 § ngân sách phòng khám  ||  Tăng chỉ số sức khỏe : 115 (+ 15%)  ||  Giảm chỉ số sức khỏe : 200 (+100%)  ||  Ảnh hưởng đến sức chứa y tế : 115 (+ 15%)  ||  Ảnh hưởng đến bán kính phục vụ y tế : 115 (+ 15%)
+Hiệu ứng :
+Chi phí ban hành :
+150 §
+Chi phí bãi bỏ :
+50 §
+Chi phí hằng tháng :
+150 § + 0.005 § cho mỗi 1 § ngân sách phòng khám
+Tăng chỉ số sức khỏe :
+115 (+ 15%)
+Giảm chỉ số sức khỏe :
+200 (+100%)
+Ảnh hưởng đến sức chứa y tế :
+115 (+ 15%)
+Ảnh hưởng đến bán kính phục vụ y tế :
+115 (+ 15%)
+

@@ -1,0 +1,12 @@
+Mestom financovaný program školenia a podpory obyvateľov, ktorí sa venujú prevencii kriminality.  Zvyšuje účinnosť boja proti zločinu v meste.
+Mesačné náklady : 100 § + 0.001 § na obyvateľa  ||  Vplyv na kriminalitu : 0.80 (- 20%)  ||  Vyžaduje policajnú stanicu
+Účinky :
+Náklady na zavedenie :
+150 §
+Náklady na zrušenie :
+0 §
+Mesačné náklady :
+100 § + 0.001 § na obyvateľa
+Vplyv na kriminalitu :
+0.80 (- 20%)
+Vyžaduje policajnú stanicu

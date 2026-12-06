@@ -1,0 +1,14 @@
+Chương trình do thành phố tài trợ nhằm thu giữ khí thải từ các bãi rác của thành phố.  Giảm ô nhiễm không khí do bãi rác gây ra.
+Chi phí hằng tháng : 20 § + 0.001 § mỗi người  ||  Ảnh hưởng đến ô nhiễm không khí : 0.95 (- 5%)  ||  Cần bãi rác và nhà máy điện khí
+Hiệu ứng :
+Chi phí ban hành :
+200 §
+Chi phí bãi bỏ :
+50 §
+Chi phí hằng tháng :
+20 § + 0.001 § mỗi người
+Ảnh hưởng đến ô nhiễm không khí :
+0.95 (- 5%)
+Cần bãi rác
+Cần nhà máy điện khí
+

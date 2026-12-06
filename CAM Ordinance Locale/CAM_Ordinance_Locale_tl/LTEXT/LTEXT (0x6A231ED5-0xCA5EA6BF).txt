@@ -1,0 +1,26 @@
+Programang ipinatutupad ng lungsod na nagtatakda ng pamantayan sa malinis na hangin at tubig para sa industriya.  Binabawasan ang polusyon sa hangin at tubig, ngunit maaapektuhan ang demand sa industriya.
+Buwanang gastos : 200 § + 0.008 § bawat tao  ||  Epekto sa polusyon sa hangin : 0.8 (- 20%)  ||  Epekto sa usok ng trapiko : 0.60 (-40%)  ||  Polusyon sa tubig : 50 (- 50%)  ||  Epekto sa demand ng I-D : 0.85 (- 15%)  ||  Epekto sa demand ng I-Ht : 1.05 (+ 5%)  ||  Pagpili ng transportasyon ng R§ & R§§ & R§§§ : -5 para sa kotse
+Mga epekto :
+Gastos sa pagpapatupad :
+500 §
+Gastos sa pagbawi :
+350 §
+Buwanang gastos :
+200 § + 0.008 § bawat tao
+Epekto sa polusyon sa hangin :
+0.8 (- 20%)
+Epekto sa usok ng trapiko :
+0.60 (-40%)
+Polusyon sa tubig :
+50 (- 50%)
+Epekto sa demand ng I-D :
+0.85 (- 15%)
+Epekto sa demand ng I-Ht :
+1.05 (+ 5%)
+Pagpili ng transportasyon ng R§ :
+-5 para sa kotse
+Pagpili ng transportasyon ng R§§ :
+-5 para sa kotse
+Pagpili ng transportasyon ng R§§§ :
+-5 para sa kotse
+

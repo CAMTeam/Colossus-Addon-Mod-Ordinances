@@ -1,0 +1,14 @@
+Atıkların ayrıştırılmasını teşvik eden ve atık bertarafını daha verimli kılan, şehrin finanse ettiği kampanya. Çöp sahalarına veya atık yakma santrallerine giden çöp miktarını azaltır. Bu yönetmelik için şehrin bir geri dönüşüm tesisi gerekir.
+Aylık maliyet : 150 § + geri dönüşüm için ayrılan her 1 § başına 0.003 §  ||  Su kirliliği : 0.9 (- 10%)  ||  Çöpe etkisi : 0.85 (- 15%)  ||  Geri dönüşüm merkezi gerekir
+Etkiler :
+Yürürlüğe koyma maliyeti :
+150 §
+Kaldırma maliyeti :
+50 §
+Aylık maliyet :
+150 § + geri dönüşüm için ayrılan her 1 § başına 0.003 §
+Su kirliliği :
+0.9 (- 10%)
+Çöpe etkisi :
+0.85 (- 15%)
+Geri dönüşüm merkezi gerekir

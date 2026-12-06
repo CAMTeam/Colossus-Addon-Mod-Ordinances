@@ -1,0 +1,13 @@
+Áætlun borgarinnar sem hvetur til endurvinnslu gamalla hjólbarða.  Dregur úr mengun og ljótri notkun þeirra sem rólur eða nagleikföng fyrir hunda.
+Mánaðarlegur kostnaður : 20 § + 0.001 § á íbúa  ||  Áhrif á sorp : 0.95 (- 5%)  ||  Vatnsmengun : 0.95 (- 5%)
+Áhrif :
+Kostnaður við setningu :
+250 §
+Kostnaður við afnám :
+100 §
+Mánaðarlegur kostnaður :
+20 § + 0.001 § á íbúa
+Áhrif á sorp :
+0.95 (- 5%)
+Vatnsmengun :
+0.95 (- 5%) 

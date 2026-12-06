@@ -1,0 +1,13 @@
+Programang nagpopondo ng pagsasanay sa CPR para sa mamamayan; mapabubuti nito ang kalusugan at kapakanan ng mga Sim.
+Buwanang gastos : 50 § + 0.005 § bawat tao  ||  Pagtaas ng health quotient : 150 (+ 50%)  ||  Pagtaas ng education quotient : 110 (+ 10%)
+Mga epekto :
+Gastos sa pagpapatupad :
+10 §
+Gastos sa pagbawi :
+10 §
+Buwanang gastos :
+50 § + 0.005 § bawat tao
+Pagtaas ng health quotient :
+150 (+ 50%)
+Pagtaas ng education quotient :
+110 (+ 10%)

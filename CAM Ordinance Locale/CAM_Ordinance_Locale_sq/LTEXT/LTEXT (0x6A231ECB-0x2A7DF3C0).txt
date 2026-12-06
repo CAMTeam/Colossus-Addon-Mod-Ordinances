@@ -1,0 +1,18 @@
+Program i financuar nga qyteti për t'u ofruar kujdes shëndetësor nevojtarëve.  Përmirëson shëndetin e simëve më nevojtarë.
+Kostoja mujore : 150 § + 0.005 § për çdo 1 § fonde për klinikat  ||  Rritja e treguesit të shëndetit : 115 (+ 15%)  ||  Ulja e treguesit të shëndetit : 200 (+100%)  ||  Efekti në kapacitetin shëndetësor : 115 (+ 15%)  ||  Efekti në rrezen e mbulimit shëndetësor : 115 (+ 15%)
+Efektet :
+Kostoja e miratimit :
+150 §
+Kostoja e shfuqizimit :
+50 §
+Kostoja mujore :
+150 § + 0.005 § për çdo 1 § fonde për klinikat
+Rritja e treguesit të shëndetit :
+115 (+ 15%)
+Ulja e treguesit të shëndetit :
+200 (+100%)
+Efekti në kapacitetin shëndetësor :
+115 (+ 15%)
+Efekti në rrezen e mbulimit shëndetësor :
+115 (+ 15%)
+

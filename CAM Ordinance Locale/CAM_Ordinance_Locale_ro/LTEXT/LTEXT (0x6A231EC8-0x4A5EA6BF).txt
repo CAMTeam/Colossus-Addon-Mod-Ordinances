@@ -1,0 +1,13 @@
+Program care finanțează cursuri de resuscitare pentru cetățeni; poate îmbunătăți sănătatea și bunăstarea similor.
+Cost lunar : 50 § + 0.005 § pe locuitor  ||  Creșterea indicelui de sănătate : 150 (+ 50%)  ||  Creșterea indicelui de educație : 110 (+ 10%)
+Efecte :
+Cost de adoptare :
+10 §
+Cost de abrogare :
+10 §
+Cost lunar :
+50 § + 0.005 § pe locuitor
+Creșterea indicelui de sănătate :
+150 (+ 50%)
+Creșterea indicelui de educație :
+110 (+ 10%)

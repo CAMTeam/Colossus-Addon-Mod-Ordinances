@@ -1,0 +1,18 @@
+Átak sem eykur framlög borgarinnar til bókasafna og skóla.  Eykur áhrif þessara stofnana á menntun simmanna.
+Mánaðarlegur kostnaður : 150 § + 0.005 § á hverja 1 § framlags til bókasafna  ||  Hækkun menntunarvísitölu : 115 (+ 15%)  ||  Lækkun menntunarvísitölu : 200 (+100%)  ||  Áhrif á afkastagetu skóla : 115 (+ 15%)  ||  Áhrif % á þjónustusvæði skóla : 115 (+ 15%)
+Áhrif :
+Kostnaður við setningu :
+150 §
+Kostnaður við afnám :
+50 §
+Mánaðarlegur kostnaður :
+150 § + 0.005 § á hverja 1 § framlags til bókasafna
+Hækkun menntunarvísitölu :
+115 (+ 15%)
+Lækkun menntunarvísitölu :
+200 (+100%)
+Áhrif á afkastagetu skóla :
+115 (+ 15%)
+Áhrif % á þjónustusvæði skóla :
+115 (+ 15%)
+

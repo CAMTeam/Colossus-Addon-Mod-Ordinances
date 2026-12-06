@@ -1,0 +1,19 @@
+Program, amely parkolóórák felszerelésével növeli a város bevételeit, és lebeszéli a simeket az autózásról.
+Havi bevétel : 0 § + 0.015 § lakosonként  ||  Hatás a közlekedési légszennyezésre : 1.05 (+ 5%)  ||  R§ közlekedési mód : +5 tömegközlekedésre / -5 autóra  ||  R§§ közlekedési mód : +5 tömegközlekedésre / -5 autóra  ||  R§§§ közlekedési mód : +5 tömegközlekedésre / -5 autóra  ||  Polgármester népszerűsége : -10
+Hatások :
+Bevezetés költsége :
+150 §
+Visszavonás költsége :
+0 §
+Havi bevétel :
+0 § + 0.015 § lakosonként
+Hatás a közlekedési légszennyezésre :
+1.05 (+ 5%)
+R§ közlekedési mód :
++5 tömegközlekedésre / -5 autóra
+R§§ közlekedési mód :
++5 tömegközlekedésre / -5 autóra
+R§§§ közlekedési mód :
++5 tömegközlekedésre / -5 autóra
+Polgármester népszerűsége :
+-10
