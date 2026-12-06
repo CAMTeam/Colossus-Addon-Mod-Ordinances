@@ -42,13 +42,14 @@ This repository stores the content of the mod's `.dat` files as **plain text**, 
 
 ## Packages
 
-The mod is made of three `.dat` files, all installed together:
+The mod is made of four `.dat` files, all installed together:
 
 | Package | `.dat` file | Entries | Description |
 |---|---|:---:|---|
 | [CAM Ordinance](CAM_Ordinance) | `CAM_Ordinance.dat` | 20 | New CAM ordinances and the Exemplar Patch cohorts that apply the CAM effects to the Maxis ordinances. |
 | [Maxis Ordinance Overhaul](CAM_Maxis_Ordinance_Overhaul_Mod) | `CAM_Maxis_Ordinance_Overhaul_Mod.dat` | 19 | Revised Maxis ordinance exemplars (costs, income, availability and effects), based on the Ordinance Overhaul Mod. |
-| [CAM Ordinance Locale](CAM%20Ordinance%20Locale/CAM_Ordinance_Locale_en) | `CAM Ordinance Locale/CAM_Ordinance_Locale_en.dat` | 40 | English names and descriptions of every ordinance, with the updated costs and effects. |
+| [CAM Ordinance Locale](CAM%20Ordinance%20Locale/CAM_Ordinance_Locale_en) | `CAM Ordinance Locale/CAM_Ordinance_Locale_en.dat` | 40 | English names and descriptions of every ordinance, with the updated costs and effects. Used for every game language that has no translation. |
+| [CAM Ordinance Locale (zh-CN)](CAM%20Ordinance%20Locale/CAM_Ordinance_Locale_zh-CN) | `CAM Ordinance Locale/CAM_Ordinance_Locale_zh-CN.dat` | 40 | Simplified Chinese translation, shown when the game runs in Simplified Chinese. |
 
 ## Ordinances
 
@@ -69,8 +70,10 @@ Each `.dat` file is stored as a folder with the same name, with one subfolder pe
 ├── CAM_Maxis_Ordinance_Overhaul_Mod/      → a_CAM/CAM_Maxis_Ordinance_Overhaul_Mod.dat
 │   └── Exemplar/
 ├── CAM Ordinance Locale/
-│   └── CAM_Ordinance_Locale_en/           → a_CAM/CAM Ordinance Locale/CAM_Ordinance_Locale_en.dat
-│       └── LTEXT/
+│   ├── CAM_Ordinance_Locale_en/           → a_CAM/CAM Ordinance Locale/CAM_Ordinance_Locale_en.dat
+│   │   └── LTEXT/                           Group 0x6A231EAA (default)
+│   └── CAM_Ordinance_Locale_zh-CN/        → a_CAM/CAM Ordinance Locale/CAM_Ordinance_Locale_zh-CN.dat
+│       └── LTEXT/                           Group 0x6A231EBB (+0x11, Simplified Chinese)
 ├── package/                               → copied unchanged into the release archive
 │   └── readme_Colossus_Addon_Mod_Ordinances.html   opens the online documentation
 ├── tools/
@@ -116,6 +119,17 @@ The cohorts in `CAM_Ordinance/Cohort` use the **Exemplar Patch Targets** propert
 
 LTEXT entries (localized strings) are stored as UTF-8 text. Some descriptions use Windows (CRLF) line breaks, which are part of the game data: [`.gitattributes`](.gitattributes) disables line-ending conversion so they are preserved exactly.
 
+#### Languages
+
+SC4 picks the LTEXT for the game's language by adding a language offset to the Group ID of the pointer; the Instance ID stays the same. If there is no LTEXT at the offset of the game's language, it uses the one at offset `0x00`. The exemplars point to Group `0x6A231EAA`, so:
+
+| Language | Offset | Group | Folder |
+|---|:---:|---|---|
+| Default (every language without a translation) | `0x00` | `0x6A231EAA` | `CAM_Ordinance_Locale_en` |
+| Simplified Chinese | `0x11` | `0x6A231EBB` | `CAM_Ordinance_Locale_zh-CN` |
+
+A new translation goes in its own `CAM_Ordinance_Locale_<code>` folder, with the same Instance IDs as the English files and Group `0x6A231EAA` plus the offset of its language (for example `0x03` French, `0x04` German, `0x05` Italian, `0x06` Spanish, `0x12` Traditional Chinese). Every language then has its own TGIs, so all the locale `.dat` files can be installed together.
+
 ### TGI files
 
 Next to every entry there is a `.TGI` file with three lines: the **Type**, **Group** and **Instance** IDs of the entry inside the `.dat` package.
@@ -148,6 +162,7 @@ The output goes to `build/a_CAM/`, the same layout as the release archive, so th
 ```text
 build/a_CAM/
 ├── CAM Ordinance Locale/CAM_Ordinance_Locale_en.dat
+├── CAM Ordinance Locale/CAM_Ordinance_Locale_zh-CN.dat
 ├── CAM_Maxis_Ordinance_Overhaul_Mod.dat
 └── CAM_Ordinance.dat
 ```
