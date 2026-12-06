@@ -1,0 +1,14 @@
+Door de stad gefinancierd programma om de jeugd aan het sporten te krijgen.  Helpt de criminaliteit te verminderen en verhoogt de effectiviteit van scholen.
+Maandelijkse kosten : 100 § + 0.003 § per 1 § budget voor parken  ||  Effect op criminaliteit : 0.85 (- 15%)  ||  Stijging onderwijsquotiënt : 103 (+ 3%)  ||  Park vereist
+Effecten :
+Invoeringskosten :
+200 §
+Intrekkingskosten :
+50 §
+Maandelijkse kosten :
+100 § + 0.003 § per 1 § budget voor parken
+Effect op criminaliteit :
+0.85 (- 15%)
+Stijging onderwijsquotiënt :
+103 (+ 3%)
+Park vereist

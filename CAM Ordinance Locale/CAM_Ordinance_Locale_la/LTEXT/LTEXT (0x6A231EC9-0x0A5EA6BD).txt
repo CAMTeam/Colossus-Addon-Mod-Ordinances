@@ -1,0 +1,15 @@
+Consilium ab urbe impositum quod chartae purgamenta negotiorum coercet.  Copiam purgamentorum minuit.
+Sumptus menstruus : 20 § + 0.0035 § in singulos cives  ||  Effectus in purgamenta : 0.85 (- 15%)  ||  Effectus in postulationem Co§§ : 0.99 (- 1%)  ||  Effectus in postulationem Co§§§ : 0.99 (- 1%)
+Effectus :
+Sumptus sanciendi :
+250 §
+Sumptus abrogandi :
+50 §
+Sumptus menstruus :
+20 § + 0.0035 § in singulos cives
+Effectus in purgamenta :
+0.85 (- 15%)
+Effectus in postulationem Co§§ :
+0.99 (- 1%)
+Effectus in postulationem Co§§§ :
+0.99 (- 1%)

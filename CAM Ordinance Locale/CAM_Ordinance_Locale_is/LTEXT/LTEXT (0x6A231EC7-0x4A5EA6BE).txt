@@ -1,0 +1,14 @@
+Áætlun sem borgin fjármagnar til að færa ungmennum borgarinnar íþróttir.  Hjálpar til við að draga úr glæpum og eykur skilvirkni skólanna.
+Mánaðarlegur kostnaður : 100 § + 0.003 § á hverja 1 § framlags til almenningsgarða  ||  Áhrif á glæpi : 0.85 (- 15%)  ||  Hækkun menntunarvísitölu : 103 (+ 3%)  ||  Krefst almenningsgarðs
+Áhrif :
+Kostnaður við setningu :
+200 §
+Kostnaður við afnám :
+50 §
+Mánaðarlegur kostnaður :
+100 § + 0.003 § á hverja 1 § framlags til almenningsgarða
+Áhrif á glæpi :
+0.85 (- 15%)
+Hækkun menntunarvísitölu :
+103 (+ 3%)
+Krefst almenningsgarðs

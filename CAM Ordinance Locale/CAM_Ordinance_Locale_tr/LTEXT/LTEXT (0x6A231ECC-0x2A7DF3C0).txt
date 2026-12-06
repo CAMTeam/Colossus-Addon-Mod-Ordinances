@@ -1,0 +1,18 @@
+İhtiyaç sahiplerine sağlık hizmeti götüren, şehrin finanse ettiği program.  En muhtaç simlerin sağlığını iyileştirir.
+Aylık maliyet : 150 § + klinikler için ayrılan her 1 § başına 0.005 §  ||  Sağlık endeksinde artış : 115 (+ 15%)  ||  Sağlık endeksinde düşüş : 200 (+100%)  ||  Sağlık kapasitesine etkisi : 115 (+ 15%)  ||  Sağlık hizmet alanına etkisi : 115 (+ 15%)
+Etkiler :
+Yürürlüğe koyma maliyeti :
+150 §
+Kaldırma maliyeti :
+50 §
+Aylık maliyet :
+150 § + klinikler için ayrılan her 1 § başına 0.005 §
+Sağlık endeksinde artış :
+115 (+ 15%)
+Sağlık endeksinde düşüş :
+200 (+100%)
+Sağlık kapasitesine etkisi :
+115 (+ 15%)
+Sağlık hizmet alanına etkisi :
+115 (+ 15%)
+

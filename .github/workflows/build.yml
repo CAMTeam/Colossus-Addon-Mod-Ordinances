@@ -42,7 +42,41 @@ jobs:
             "a_CAM/CAM_Ordinance.dat" \
             "a_CAM/CAM_Maxis_Ordinance_Overhaul_Mod.dat" \
             "a_CAM/CAM Ordinance Locale/CAM_Ordinance_Locale_en.dat" \
+            "a_CAM/CAM Ordinance Locale/CAM_Ordinance_Locale_fr.dat" \
+            "a_CAM/CAM Ordinance Locale/CAM_Ordinance_Locale_de.dat" \
+            "a_CAM/CAM Ordinance Locale/CAM_Ordinance_Locale_it.dat" \
+            "a_CAM/CAM Ordinance Locale/CAM_Ordinance_Locale_es.dat" \
+            "a_CAM/CAM Ordinance Locale/CAM_Ordinance_Locale_nl.dat" \
+            "a_CAM/CAM Ordinance Locale/CAM_Ordinance_Locale_da.dat" \
+            "a_CAM/CAM Ordinance Locale/CAM_Ordinance_Locale_sv.dat" \
+            "a_CAM/CAM Ordinance Locale/CAM_Ordinance_Locale_no.dat" \
+            "a_CAM/CAM Ordinance Locale/CAM_Ordinance_Locale_fi.dat" \
+            "a_CAM/CAM Ordinance Locale/CAM_Ordinance_Locale_he.dat" \
+            "a_CAM/CAM Ordinance Locale/CAM_Ordinance_Locale_ru.dat" \
+            "a_CAM/CAM Ordinance Locale/CAM_Ordinance_Locale_pt-PT.dat" \
+            "a_CAM/CAM Ordinance Locale/CAM_Ordinance_Locale_ja.dat" \
+            "a_CAM/CAM Ordinance Locale/CAM_Ordinance_Locale_pl.dat" \
             "a_CAM/CAM Ordinance Locale/CAM_Ordinance_Locale_zh-CN.dat" \
+            "a_CAM/CAM Ordinance Locale/CAM_Ordinance_Locale_zh-TW.dat" \
+            "a_CAM/CAM Ordinance Locale/CAM_Ordinance_Locale_th.dat" \
+            "a_CAM/CAM Ordinance Locale/CAM_Ordinance_Locale_ko.dat" \
+            "a_CAM/CAM Ordinance Locale/CAM_Ordinance_Locale_hi.dat" \
+            "a_CAM/CAM Ordinance Locale/CAM_Ordinance_Locale_ar.dat" \
+            "a_CAM/CAM Ordinance Locale/CAM_Ordinance_Locale_bg.dat" \
+            "a_CAM/CAM Ordinance Locale/CAM_Ordinance_Locale_cyrillic.dat" \
+            "a_CAM/CAM Ordinance Locale/CAM_Ordinance_Locale_uk.dat" \
+            "a_CAM/CAM Ordinance Locale/CAM_Ordinance_Locale_cs.dat" \
+            "a_CAM/CAM Ordinance Locale/CAM_Ordinance_Locale_el.dat" \
+            "a_CAM/CAM Ordinance Locale/CAM_Ordinance_Locale_hu.dat" \
+            "a_CAM/CAM Ordinance Locale/CAM_Ordinance_Locale_is.dat" \
+            "a_CAM/CAM Ordinance Locale/CAM_Ordinance_Locale_ro.dat" \
+            "a_CAM/CAM Ordinance Locale/CAM_Ordinance_Locale_la.dat" \
+            "a_CAM/CAM Ordinance Locale/CAM_Ordinance_Locale_sk.dat" \
+            "a_CAM/CAM Ordinance Locale/CAM_Ordinance_Locale_sq.dat" \
+            "a_CAM/CAM Ordinance Locale/CAM_Ordinance_Locale_tr.dat" \
+            "a_CAM/CAM Ordinance Locale/CAM_Ordinance_Locale_pt-BR.dat" \
+            "a_CAM/CAM Ordinance Locale/CAM_Ordinance_Locale_tl.dat" \
+            "a_CAM/CAM Ordinance Locale/CAM_Ordinance_Locale_vi.dat" \
             "readme_Colossus_Addon_Mod_Ordinances.html"; do
             path="release-package/$FOLDER/$f"
             if [ ! -s "$path" ]; then

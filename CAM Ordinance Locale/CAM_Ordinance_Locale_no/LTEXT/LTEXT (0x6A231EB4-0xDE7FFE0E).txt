@@ -1,0 +1,19 @@
+Program som øker byens inntekter og får simmene til å la bilen stå ved å sette opp parkeringsautomater i ulike områder.
+Månedlig inntekt : 0 § + 0.015 § per innbygger  ||  Virkning på trafikkforurensning : 1.05 (+ 5%)  ||  R§-transportvalg : +5 for kollektivtransport / -5 for bil  ||  R§§-transportvalg : +5 for kollektivtransport / -5 for bil  ||  R§§§-transportvalg : +5 for kollektivtransport / -5 for bil  ||  Ordførerens popularitet : -10
+Virkninger :
+Innføringskostnad :
+150 §
+Opphevingskostnad :
+0 §
+Månedlig inntekt :
+0 § + 0.015 § per innbygger
+Virkning på trafikkforurensning :
+1.05 (+ 5%)
+R§-transportvalg :
++5 for kollektivtransport / -5 for bil
+R§§-transportvalg :
++5 for kollektivtransport / -5 for bil
+R§§§-transportvalg :
++5 for kollektivtransport / -5 for bil
+Ordførerens popularitet :
+-10

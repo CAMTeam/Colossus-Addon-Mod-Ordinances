@@ -1,0 +1,13 @@
+Programma comunale per incoraggiare il riciclaggio dei vecchi pneumatici.  Riduce l'inquinamento e il loro uso antiestetico come altalene per bambini o giochi da masticare per cani.
+Costo mensile : 20 § + 0.001 § per abitante  ||  Effetto sui rifiuti : 0.95 (- 5%)  ||  Inquinamento idrico : 0.95 (- 5%)
+Effetti :
+Costo di attivazione :
+250 §
+Costo di revoca :
+100 §
+Costo mensile :
+20 § + 0.001 § per abitante
+Effetto sui rifiuti :
+0.95 (- 5%)
+Inquinamento idrico :
+0.95 (- 5%) 

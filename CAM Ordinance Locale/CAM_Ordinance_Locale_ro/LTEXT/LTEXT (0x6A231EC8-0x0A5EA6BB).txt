@@ -1,0 +1,15 @@
+Instalarea de detectoare de fum în fiecare clădire, sprijinită și supravegheată de oraș.  Crește eficiența pompierilor.
+Cost lunar : 0 § + 0.002 § pe locuitor  ||  Efect asupra inflamabilității : 0.5 (- 50%)  ||  Creșterea indicelui de sănătate : 102 (+ 2%)  ||  Efect asupra cererii I-M : 1.02 (+ 2%)
+Efecte :
+Cost de adoptare :
+150 §
+Cost de abrogare :
+25 §
+Cost lunar :
+0 § + 0.002 § pe locuitor
+Efect asupra inflamabilității :
+0.5 (- 50%)
+Creșterea indicelui de sănătate :
+102 (+ 2%)
+Efect asupra cererii I-M :
+1.02 (+ 2%)

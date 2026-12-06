@@ -1,0 +1,14 @@
+Programme financé par la ville pour faire découvrir le sport aux jeunes.  Aide à réduire la criminalité et accroît l'efficacité des écoles.
+Coût mensuel : 100 § + 0.003 § par tranche de 1 § de budget pour les parcs  ||  Effet sur la criminalité : 0.85 (- 15%)  ||  Hausse du QE scolaire : 103 (+ 3%)  ||  Parc requis
+Effets :
+Coût d'adoption :
+200 §
+Coût d'abrogation :
+50 §
+Coût mensuel :
+100 § + 0.003 § par tranche de 1 § de budget pour les parcs
+Effet sur la criminalité :
+0.85 (- 15%)
+Hausse du QE scolaire :
+103 (+ 3%)
+Parc requis

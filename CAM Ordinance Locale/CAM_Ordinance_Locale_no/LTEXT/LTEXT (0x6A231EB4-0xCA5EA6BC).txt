@@ -1,0 +1,19 @@
+Byfinansiert program som fremmer strømsparing.  Reduserer strømforbruket i hele byen.
+Månedlig kostnad : 0 § + 0.005 § per innbygger  ||  Redusert strømforbruk : 0.75 (- 25%)  ||  Virkning på I-D-etterspørsel : 0.98 (- 2%)  ||  Virkning på I-M-etterspørsel : 0.98 (- 2%)  ||  Virkning på I-Ht-etterspørsel : 1.02 (+ 2%)  ||  Ordførerens popularitet : -2
+Virkninger :
+Innføringskostnad :
+1000 §
+Opphevingskostnad :
+150 §
+Månedlig kostnad :
+0 § + 0.005 § per innbygger
+Redusert strømforbruk :
+0.75 (- 25%)
+Virkning på I-D-etterspørsel :
+0.98 (- 2%)
+Virkning på I-M-etterspørsel :
+0.98 (- 2%)
+Virkning på I-Ht-etterspørsel :
+1.02 (+ 2%)
+Ordførerens popularitet :
+-2

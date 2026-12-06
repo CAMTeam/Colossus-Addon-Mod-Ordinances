@@ -1,0 +1,18 @@
+Finansowany przez miasto program zapewniający opiekę zdrowotną potrzebującym.  Poprawia zdrowie najuboższych Simów.
+Koszt miesięczny : 150 § + 0.005 § za każde 1 § finansowania przychodni  ||  Wzrost wskaźnika zdrowia : 115 (+ 15%)  ||  Spadek wskaźnika zdrowia : 200 (+100%)  ||  Wpływ na pojemność służby zdrowia : 115 (+ 15%)  ||  Wpływ na zasięg służby zdrowia : 115 (+ 15%)
+Efekty :
+Koszt wprowadzenia :
+150 §
+Koszt uchylenia :
+50 §
+Koszt miesięczny :
+150 § + 0.005 § za każde 1 § finansowania przychodni
+Wzrost wskaźnika zdrowia :
+115 (+ 15%)
+Spadek wskaźnika zdrowia :
+200 (+100%)
+Wpływ na pojemność służby zdrowia :
+115 (+ 15%)
+Wpływ na zasięg służby zdrowia :
+115 (+ 15%)
+

@@ -1,0 +1,17 @@
+Consilium ab urbe sumptum ad fumum vehiculorum minuendum.  Aeris inquinationem in urbibus frequentibus minuit.
+Sumptus menstruus : 50 § + 0.004 § in singulos cives  ||  Effectus in aeris inquinationem : 0.95 (- 5%)  ||  Effectus in fumum vehiculorum : 0.9 (-10%)  ||  Index valetudinis auctus : 102 (+ 2%)  ||  Gratia praefecti urbis : +2
+Effectus :
+Sumptus sanciendi :
+200 §
+Sumptus abrogandi :
+100 §
+Sumptus menstruus :
+50 § + 0.004 § in singulos cives
+Effectus in aeris inquinationem :
+0.95 (- 5%)
+Effectus in fumum vehiculorum :
+0.9 (-10%)
+Index valetudinis auctus :
+102 (+ 2%)
+Gratia praefecti urbis :
++2

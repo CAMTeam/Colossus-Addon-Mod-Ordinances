@@ -1,0 +1,12 @@
+Program i financuar nga qyteti për trajnimin dhe mbështetjen e banorëve që merren me parandalimin e krimit.  Rrit efikasitetin e luftës kundër krimit në qytet.
+Kostoja mujore : 100 § + 0.001 § për banor  ||  Efekti në krim : 0.80 (- 20%)  ||  Kërkon komisariat policie
+Efektet :
+Kostoja e miratimit :
+150 §
+Kostoja e shfuqizimit :
+0 §
+Kostoja mujore :
+100 § + 0.001 § për banor
+Efekti në krim :
+0.80 (- 20%)
+Kërkon komisariat policie

@@ -1,0 +1,14 @@
+Mestom financovaný program, ktorý privádza mládež k športu.  Pomáha znížiť kriminalitu a zvyšuje účinnosť škôl.
+Mesačné náklady : 100 § + 0.003 § za každých 1 § financovania na parky  ||  Vplyv na kriminalitu : 0.85 (- 15%)  ||  Zvýšenie ukazovateľa vzdelania : 103 (+ 3%)  ||  Vyžaduje park
+Účinky :
+Náklady na zavedenie :
+200 §
+Náklady na zrušenie :
+50 §
+Mesačné náklady :
+100 § + 0.003 § za každých 1 § financovania na parky
+Vplyv na kriminalitu :
+0.85 (- 15%)
+Zvýšenie ukazovateľa vzdelania :
+103 (+ 3%)
+Vyžaduje park

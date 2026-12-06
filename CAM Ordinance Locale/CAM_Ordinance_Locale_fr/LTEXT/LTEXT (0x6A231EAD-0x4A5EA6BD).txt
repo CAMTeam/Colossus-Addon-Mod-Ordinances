@@ -1,0 +1,12 @@
+Programme financé par la ville pour former et soutenir les habitants engagés dans la prévention de la délinquance.  Rend la lutte contre la criminalité plus efficace.
+Coût mensuel : 100 § + 0.001 § par habitant  ||  Effet sur la criminalité : 0.80 (- 20%)  ||  Commissariat requis
+Effets :
+Coût d'adoption :
+150 §
+Coût d'abrogation :
+0 §
+Coût mensuel :
+100 § + 0.001 § par habitant
+Effet sur la criminalité :
+0.80 (- 20%)
+Commissariat requis

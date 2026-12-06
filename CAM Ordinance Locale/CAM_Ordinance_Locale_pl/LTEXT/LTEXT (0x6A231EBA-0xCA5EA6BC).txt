@@ -1,0 +1,19 @@
+Finansowany przez miasto program promujący oszczędzanie energii.  Zmniejsza zużycie prądu w całym mieście.
+Koszt miesięczny : 0 § + 0.005 § na mieszkańca  ||  Zmniejszenie zużycia prądu : 0.75 (- 25%)  ||  Wpływ na popyt I-D : 0.98 (- 2%)  ||  Wpływ na popyt I-M : 0.98 (- 2%)  ||  Wpływ na popyt I-Ht : 1.02 (+ 2%)  ||  Popularność burmistrza : -2
+Efekty :
+Koszt wprowadzenia :
+1000 §
+Koszt uchylenia :
+150 §
+Koszt miesięczny :
+0 § + 0.005 § na mieszkańca
+Zmniejszenie zużycia prądu :
+0.75 (- 25%)
+Wpływ na popyt I-D :
+0.98 (- 2%)
+Wpływ na popyt I-M :
+0.98 (- 2%)
+Wpływ na popyt I-Ht :
+1.02 (+ 2%)
+Popularność burmistrza :
+-2

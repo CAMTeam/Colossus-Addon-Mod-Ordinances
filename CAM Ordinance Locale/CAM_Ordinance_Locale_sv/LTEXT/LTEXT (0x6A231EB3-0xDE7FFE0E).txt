@@ -1,0 +1,19 @@
+Program som ökar stadens intäkter och avskräcker simmarna från att ta bilen genom att sätta upp parkeringsautomater i olika områden.
+Månadsintäkt : 0 § + 0.015 § per invånare  ||  Effekt på trafikavgaser : 1.05 (+ 5%)  ||  R§-färdsättsval : +5 för kollektivtrafik / -5 för bil  ||  R§§-färdsättsval : +5 för kollektivtrafik / -5 för bil  ||  R§§§-färdsättsval : +5 för kollektivtrafik / -5 för bil  ||  Borgmästarens popularitet : -10
+Effekter :
+Införandekostnad :
+150 §
+Upphävandekostnad :
+0 §
+Månadsintäkt :
+0 § + 0.015 § per invånare
+Effekt på trafikavgaser :
+1.05 (+ 5%)
+R§-färdsättsval :
++5 för kollektivtrafik / -5 för bil
+R§§-färdsättsval :
++5 för kollektivtrafik / -5 för bil
+R§§§-färdsättsval :
++5 för kollektivtrafik / -5 för bil
+Borgmästarens popularitet :
+-10

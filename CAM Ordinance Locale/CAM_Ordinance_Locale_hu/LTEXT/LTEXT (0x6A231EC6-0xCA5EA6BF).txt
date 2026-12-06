@@ -1,0 +1,26 @@
+A város által előírt program, amely tiszta levegőre és vízre vonatkozó előírásokat szab az iparnak.  Csökkenti a lég- és vízszennyezést, de hatással van az ipari keresletre.
+Havi költség : 200 § + 0.008 § lakosonként  ||  Hatás a légszennyezésre : 0.8 (- 20%)  ||  Hatás a közlekedési légszennyezésre : 0.60 (-40%)  ||  Vízszennyezés : 50 (- 50%)  ||  Hatás a(z) I-D keresletre : 0.85 (- 15%)  ||  Hatás a(z) I-Ht keresletre : 1.05 (+ 5%)  ||  R§ & R§§ & R§§§ közlekedési mód : -5 autóra
+Hatások :
+Bevezetés költsége :
+500 §
+Visszavonás költsége :
+350 §
+Havi költség :
+200 § + 0.008 § lakosonként
+Hatás a légszennyezésre :
+0.8 (- 20%)
+Hatás a közlekedési légszennyezésre :
+0.60 (-40%)
+Vízszennyezés :
+50 (- 50%)
+Hatás a(z) I-D keresletre :
+0.85 (- 15%)
+Hatás a(z) I-Ht keresletre :
+1.05 (+ 5%)
+R§ közlekedési mód :
+-5 autóra
+R§§ közlekedési mód :
+-5 autóra
+R§§§ közlekedési mód :
+-5 autóra
+

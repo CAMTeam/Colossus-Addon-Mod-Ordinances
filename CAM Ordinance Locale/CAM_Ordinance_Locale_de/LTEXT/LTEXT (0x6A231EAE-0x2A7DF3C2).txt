@@ -1,0 +1,18 @@
+Werbekampagne, die die städtischen Mittel für Bibliotheken und Schulen erhöht.  Verstärkt den Einfluss dieser Einrichtungen auf die Bildung Ihrer Sims.
+Monatliche Kosten : 150 § + 0.005 § je 1 § Mittel für Bibliotheken  ||  Anstieg des Bildungsquotienten : 115 (+ 15%)  ||  Abfall des Bildungsquotienten : 200 (+100%)  ||  Auswirkung auf Schulkapazität : 115 (+ 15%)  ||  Auswirkung % auf Versorgungsradius (Schulen) : 115 (+ 15%)
+Auswirkungen :
+Einführungskosten :
+150 §
+Aufhebungskosten :
+50 §
+Monatliche Kosten :
+150 § + 0.005 § je 1 § Mittel für Bibliotheken
+Anstieg des Bildungsquotienten :
+115 (+ 15%)
+Abfall des Bildungsquotienten :
+200 (+100%)
+Auswirkung auf Schulkapazität :
+115 (+ 15%)
+Auswirkung % auf Versorgungsradius (Schulen) :
+115 (+ 15%)
+

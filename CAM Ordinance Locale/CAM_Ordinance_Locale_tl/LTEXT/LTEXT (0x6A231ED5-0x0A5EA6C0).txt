@@ -1,0 +1,17 @@
+Programang pinopondohan ng lungsod para bawasan ang usok ng mga sasakyan.  Pinabababa ang polusyon sa hangin sa mga lungsod na masikip ang trapiko.
+Buwanang gastos : 50 § + 0.004 § bawat tao  ||  Epekto sa polusyon sa hangin : 0.95 (- 5%)  ||  Epekto sa usok ng trapiko : 0.9 (-10%)  ||  Pagtaas ng health quotient : 102 (+ 2%)  ||  Popularidad ng alkalde : +2
+Mga epekto :
+Gastos sa pagpapatupad :
+200 §
+Gastos sa pagbawi :
+100 §
+Buwanang gastos :
+50 § + 0.004 § bawat tao
+Epekto sa polusyon sa hangin :
+0.95 (- 5%)
+Epekto sa usok ng trapiko :
+0.9 (-10%)
+Pagtaas ng health quotient :
+102 (+ 2%)
+Popularidad ng alkalde :
++2

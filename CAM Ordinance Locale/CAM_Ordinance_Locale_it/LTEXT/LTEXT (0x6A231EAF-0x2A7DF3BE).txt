@@ -1,0 +1,19 @@
+Campagna finanziata dal comune che incoraggia i Sim a condividere l'auto per andare al lavoro.  Può aiutare a ridurre il traffico dei pendolari.
+Costo mensile : 50 § + 0.005 § per abitante  ||  Effetto sull'inquinamento atmosferico : 0.98 (- 2%)  ||  Effetto sull'inquinamento da traffico : 0.9 (- 10%)  ||  Strategia di spostamento R§ : +15 per i mezzi pubblici / -15 per l'auto  ||  Strategia di spostamento R§§ : +15 per i mezzi pubblici / -15 per l'auto  ||  Strategia di spostamento R§§§ : +25 per i mezzi pubblici / -25 per l'auto
+Effetti :
+Costo di attivazione :
+800 §
+Costo di revoca :
+100 §
+Costo mensile :
+50 § + 0.005 § per abitante
+Effetto sull'inquinamento atmosferico :
+0.98 (- 2%)
+Effetto sull'inquinamento da traffico :
+0.9 (- 10%)
+Strategia di spostamento R§ :
++15 per i mezzi pubblici / -15 per l'auto
+Strategia di spostamento R§§ :
++15 per i mezzi pubblici / -15 per l'auto
+Strategia di spostamento R§§§ :
++25 per i mezzi pubblici / -25 per l'auto

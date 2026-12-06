@@ -1,0 +1,13 @@
+Consilium quod disciplinam resuscitationis civibus sumptu publico praebet; valetudinem et salutem Simium meliorem facere potest.
+Sumptus menstruus : 50 § + 0.005 § in singulos cives  ||  Index valetudinis auctus : 150 (+ 50%)  ||  Index eruditionis auctus : 110 (+ 10%)
+Effectus :
+Sumptus sanciendi :
+10 §
+Sumptus abrogandi :
+10 §
+Sumptus menstruus :
+50 § + 0.005 § in singulos cives
+Index valetudinis auctus :
+150 (+ 50%)
+Index eruditionis auctus :
+110 (+ 10%)

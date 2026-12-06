@@ -1,0 +1,19 @@
+Kaupungin rahoittama kampanja, joka kannustaa simejä kimppakyyteihin työmatkoilla.  Voi vähentää työmatkaliikenteen ruuhkia.
+Kuukausikustannus : 50 § + 0.005 § asukasta kohden  ||  Vaikutus ilmansaasteisiin : 0.98 (- 2%)  ||  Vaikutus liikenteen päästöihin : 0.9 (- 10%)  ||  R§-kulkutapa : +15 joukkoliikenteelle / -15 autoille  ||  R§§-kulkutapa : +15 joukkoliikenteelle / -15 autoille  ||  R§§§-kulkutapa : +25 joukkoliikenteelle / -25 autoille
+Vaikutukset :
+Käyttöönottokustannus :
+800 §
+Kumoamiskustannus :
+100 §
+Kuukausikustannus :
+50 § + 0.005 § asukasta kohden
+Vaikutus ilmansaasteisiin :
+0.98 (- 2%)
+Vaikutus liikenteen päästöihin :
+0.9 (- 10%)
+R§-kulkutapa :
++15 joukkoliikenteelle / -15 autoille
+R§§-kulkutapa :
++15 joukkoliikenteelle / -15 autoille
+R§§§-kulkutapa :
++25 joukkoliikenteelle / -25 autoille

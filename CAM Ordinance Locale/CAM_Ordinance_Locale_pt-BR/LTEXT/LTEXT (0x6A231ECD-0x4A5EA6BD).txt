@@ -1,0 +1,12 @@
+Programa financiado pela prefeitura para capacitar e apoiar os moradores que atuam na prevenção ao crime.  Aumenta a eficácia do combate ao crime na sua cidade.
+Custo mensal : 100 § + 0.001 § por habitante  ||  Efeito na criminalidade : 0.80 (- 20%)  ||  Requer delegacia
+Efeitos :
+Custo de implantação :
+150 §
+Custo de revogação :
+0 §
+Custo mensal :
+100 § + 0.001 § por habitante
+Efeito na criminalidade :
+0.80 (- 20%)
+Requer delegacia

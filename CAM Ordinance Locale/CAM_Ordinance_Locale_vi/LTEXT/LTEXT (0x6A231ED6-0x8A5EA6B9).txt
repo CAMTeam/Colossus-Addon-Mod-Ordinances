@@ -1,0 +1,19 @@
+Lệnh giới nghiêm thanh thiếu niên do thành phố ban hành.  Một biện pháp cực đoan để giảm tội phạm.
+Chi phí hằng tháng : 250 § + 0.004 § mỗi người  ||  Ảnh hưởng đến nguy cơ cháy : 1.1 (+ 10%)  ||  Tăng chỉ số giáo dục : 90 (- 10%)  ||  Ảnh hưởng đến sức chứa y tế : 90 (- 10%)  ||  Ảnh hưởng đến tội phạm : 0.35 (- 65%)  ||  Mức tín nhiệm thị trưởng : -20
+Hiệu ứng :
+Chi phí ban hành :
+1000 §
+Chi phí bãi bỏ :
+150 §
+Chi phí hằng tháng :
+250 § + 0.004 § mỗi người
+Ảnh hưởng đến nguy cơ cháy :
+1.1 (+ 10%)
+Tăng chỉ số giáo dục :
+90 (- 10%)
+Ảnh hưởng đến sức chứa y tế :
+90 (- 10%)
+Ảnh hưởng đến tội phạm :
+0.35 (- 65%)
+Mức tín nhiệm thị trưởng :
+-20

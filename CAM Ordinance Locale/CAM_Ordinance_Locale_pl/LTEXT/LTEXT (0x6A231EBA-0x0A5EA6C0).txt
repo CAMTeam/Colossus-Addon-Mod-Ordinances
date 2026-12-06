@@ -1,0 +1,17 @@
+Finansowany przez miasto program ograniczania emisji spalin samochodowych.  Zmniejsza zanieczyszczenie powietrza w zakorkowanych miastach.
+Koszt miesięczny : 50 § + 0.004 § na mieszkańca  ||  Wpływ na zanieczyszczenie powietrza : 0.95 (- 5%)  ||  Wpływ na spaliny z ruchu : 0.9 (-10%)  ||  Wzrost wskaźnika zdrowia : 102 (+ 2%)  ||  Popularność burmistrza : +2
+Efekty :
+Koszt wprowadzenia :
+200 §
+Koszt uchylenia :
+100 §
+Koszt miesięczny :
+50 § + 0.004 § na mieszkańca
+Wpływ na zanieczyszczenie powietrza :
+0.95 (- 5%)
+Wpływ na spaliny z ruchu :
+0.9 (-10%)
+Wzrost wskaźnika zdrowia :
+102 (+ 2%)
+Popularność burmistrza :
++2

@@ -1,0 +1,12 @@
+Stadsfinansierat program som utbildar och stöttar invånare som arbetar brottsförebyggande i grannskapet.  Gör brottsbekämpningen i din stad effektivare.
+Månadskostnad : 100 § + 0.001 § per invånare  ||  Effekt på brottslighet : 0.80 (- 20%)  ||  Kräver polisstation
+Effekter :
+Införandekostnad :
+150 §
+Upphävandekostnad :
+0 §
+Månadskostnad :
+100 § + 0.001 § per invånare
+Effekt på brottslighet :
+0.80 (- 20%)
+Kräver polisstation

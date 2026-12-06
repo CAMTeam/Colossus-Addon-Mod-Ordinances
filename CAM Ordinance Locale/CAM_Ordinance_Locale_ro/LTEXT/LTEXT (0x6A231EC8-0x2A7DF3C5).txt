@@ -1,0 +1,21 @@
+Program finanțat de oraș pentru economisirea apei.  Reduce consumul de apă în tot orașul și, astfel, solicitarea rețelei de apă.
+Cost lunar : 50 § + 0.005 § pe locuitor  ||  Reducerea consumului de apă : 0.75 (- 25%)  ||  Efect asupra cererii I-Ag : 0.95 (- 5%)  ||  Efect asupra cererii I-D : 0.98 (- 2%)  ||  Efect asupra cererii I-M : 0.98 (- 2%)  ||  Efect asupra cererii I-Ht : 1.02 (+ 2%)  ||  Popularitatea primarului : -2
+Efecte :
+Cost de adoptare :
+1000 §
+Cost de abrogare :
+150 §
+Cost lunar :
+50 § + 0.005 § pe locuitor
+Reducerea consumului de apă :
+0.75 (- 25%)
+Efect asupra cererii I-Ag :
+0.95 (- 5%)
+Efect asupra cererii I-D :
+0.98 (- 2%)
+Efect asupra cererii I-M :
+0.98 (- 2%)
+Efect asupra cererii I-Ht :
+1.02 (+ 2%)
+Popularitatea primarului :
+-2

@@ -1,0 +1,15 @@
+Programme imposé par la ville pour limiter les déchets de papier des entreprises.  Réduit la quantité de déchets produits.
+Coût mensuel : 20 § + 0.0035 § par habitant  ||  Effet sur les déchets : 0.85 (- 15%)  ||  Effet sur la demande Co§§ : 0.99 (- 1%)  ||  Effet sur la demande Co§§§ : 0.99 (- 1%)
+Effets :
+Coût d'adoption :
+250 §
+Coût d'abrogation :
+50 §
+Coût mensuel :
+20 § + 0.0035 § par habitant
+Effet sur les déchets :
+0.85 (- 15%)
+Effet sur la demande Co§§ :
+0.99 (- 1%)
+Effet sur la demande Co§§§ :
+0.99 (- 1%)

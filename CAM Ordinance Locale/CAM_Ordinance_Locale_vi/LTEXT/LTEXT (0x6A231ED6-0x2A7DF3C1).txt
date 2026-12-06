@@ -1,0 +1,16 @@
+Tuyên bố thành phố của bạn là khu vực phi hạt nhân.  Không thể xây nhà máy điện hạt nhân và các nhà máy hiện có sẽ bị đóng cửa.  Các nhà môi trường rất thích điều này.
+Chi phí hằng tháng : 50 § + 0.001 § mỗi người  ||  Ảnh hưởng đến nhu cầu I-Ag : 1.05 (+ 5%)  ||  Ảnh hưởng đến nhu cầu I-Ht : 0.9 (- 10%)  ||  Mức tín nhiệm thị trưởng : +5
+Hiệu ứng :
+Chi phí ban hành :
+0 §
+Chi phí bãi bỏ :
+100 §
+Chi phí hằng tháng :
+50 § + 0.001 § mỗi người
+Ảnh hưởng đến nhu cầu I-Ag :
+1.05 (+ 5%)
+Ảnh hưởng đến nhu cầu I-Ht :
+0.9 (- 10%)
+Mức tín nhiệm thị trưởng :
++5
+Không thể dùng nhà máy điện hạt nhân

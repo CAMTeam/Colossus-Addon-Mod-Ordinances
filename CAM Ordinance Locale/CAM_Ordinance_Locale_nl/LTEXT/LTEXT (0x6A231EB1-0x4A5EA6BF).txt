@@ -1,0 +1,13 @@
+Programma dat reanimatiecursussen voor burgers financiert; kan de gezondheid en het welzijn van je Sims verbeteren.
+Maandelijkse kosten : 50 § + 0.005 § per inwoner  ||  Stijging gezondheidsquotiënt : 150 (+ 50%)  ||  Stijging onderwijsquotiënt : 110 (+ 10%)
+Effecten :
+Invoeringskosten :
+10 §
+Intrekkingskosten :
+10 §
+Maandelijkse kosten :
+50 § + 0.005 § per inwoner
+Stijging gezondheidsquotiënt :
+150 (+ 50%)
+Stijging onderwijsquotiënt :
+110 (+ 10%)

@@ -1,0 +1,15 @@
+Indices fumi in omnibus aedificiis urbe adiuvante et custodiente ponuntur.  Vigiles ignium efficaciores fiunt.
+Sumptus menstruus : 0 § + 0.002 § in singulos cives  ||  Effectus in periculum ignis : 0.5 (- 50%)  ||  Index valetudinis auctus : 102 (+ 2%)  ||  Effectus in postulationem I-M : 1.02 (+ 2%)
+Effectus :
+Sumptus sanciendi :
+150 §
+Sumptus abrogandi :
+25 §
+Sumptus menstruus :
+0 § + 0.002 § in singulos cives
+Effectus in periculum ignis :
+0.5 (- 50%)
+Index valetudinis auctus :
+102 (+ 2%)
+Effectus in postulationem I-M :
+1.02 (+ 2%)

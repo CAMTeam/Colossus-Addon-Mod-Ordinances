@@ -1,0 +1,12 @@
+Von der Stadt finanziertes Programm, das Bürger in der Verbrechensvorbeugung schult und unterstützt.  Erhöht die Wirksamkeit der Verbrechensbekämpfung in Ihrer Stadt.
+Monatliche Kosten : 100 § + 0.001 § pro Einwohner  ||  Auswirkung auf Kriminalität : 0.80 (- 20%)  ||  Polizeiwache erforderlich
+Auswirkungen :
+Einführungskosten :
+150 §
+Aufhebungskosten :
+0 §
+Monatliche Kosten :
+100 § + 0.001 § pro Einwohner
+Auswirkung auf Kriminalität :
+0.80 (- 20%)
+Polizeiwache erforderlich

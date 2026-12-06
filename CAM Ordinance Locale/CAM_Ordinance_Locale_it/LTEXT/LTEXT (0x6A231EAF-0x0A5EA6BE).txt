@@ -1,0 +1,14 @@
+Programma finanziato dal comune per catturare i gas emessi dalle discariche cittadine.  Riduce l'inquinamento atmosferico prodotto dalle discariche.
+Costo mensile : 20 § + 0.001 § per abitante  ||  Effetto sull'inquinamento atmosferico : 0.95 (- 5%)  ||  Richiede discarica e centrale a gas
+Effetti :
+Costo di attivazione :
+200 §
+Costo di revoca :
+50 §
+Costo mensile :
+20 § + 0.001 § per abitante
+Effetto sull'inquinamento atmosferico :
+0.95 (- 5%)
+Richiede una discarica
+Richiede una centrale a gas
+

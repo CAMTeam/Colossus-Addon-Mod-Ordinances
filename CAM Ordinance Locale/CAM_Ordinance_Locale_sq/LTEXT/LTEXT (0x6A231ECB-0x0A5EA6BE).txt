@@ -1,0 +1,14 @@
+Program i financuar nga qyteti për kapjen e gazeve nga landfillet e qytetit.  Pakëson ndotjen e ajrit nga landfillet.
+Kostoja mujore : 20 § + 0.001 § për banor  ||  Efekti në ndotjen e ajrit : 0.95 (- 5%)  ||  Kërkon landfill dhe central me gaz
+Efektet :
+Kostoja e miratimit :
+200 §
+Kostoja e shfuqizimit :
+50 §
+Kostoja mujore :
+20 § + 0.001 § për banor
+Efekti në ndotjen e ajrit :
+0.95 (- 5%)
+Kërkon landfill
+Kërkon central me gaz
+

@@ -1,0 +1,19 @@
+Von der Stadt finanzierte Kampagne, die Sims zu Fahrgemeinschaften auf dem Weg zur Arbeit anregt.  Kann den Pendlerverkehr verringern.
+Monatliche Kosten : 50 § + 0.005 § pro Einwohner  ||  Auswirkung auf Luftverschmutzung : 0.98 (- 2%)  ||  Auswirkung auf Verkehrsabgase : 0.9 (- 10%)  ||  R§-Verkehrsmittelwahl : +15 für Nahverkehr / -15 für Autos  ||  R§§-Verkehrsmittelwahl : +15 für Nahverkehr / -15 für Autos  ||  R§§§-Verkehrsmittelwahl : +25 für Nahverkehr / -25 für Autos
+Auswirkungen :
+Einführungskosten :
+800 §
+Aufhebungskosten :
+100 §
+Monatliche Kosten :
+50 § + 0.005 § pro Einwohner
+Auswirkung auf Luftverschmutzung :
+0.98 (- 2%)
+Auswirkung auf Verkehrsabgase :
+0.9 (- 10%)
+R§-Verkehrsmittelwahl :
++15 für Nahverkehr / -15 für Autos
+R§§-Verkehrsmittelwahl :
++15 für Nahverkehr / -15 für Autos
+R§§§-Verkehrsmittelwahl :
++25 für Nahverkehr / -25 für Autos

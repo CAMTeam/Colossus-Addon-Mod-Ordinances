@@ -1,0 +1,14 @@
+Şehrin çöp sahalarından çıkan gazı toplamak için şehrin finanse ettiği program.  Çöp sahalarının yol açtığı hava kirliliğini azaltır.
+Aylık maliyet : 20 § + kişi başına 0.001 §  ||  Hava kirliliğine etkisi : 0.95 (- 5%)  ||  Çöp sahası ve doğalgaz santrali gerekir
+Etkiler :
+Yürürlüğe koyma maliyeti :
+200 §
+Kaldırma maliyeti :
+50 §
+Aylık maliyet :
+20 § + kişi başına 0.001 §
+Hava kirliliğine etkisi :
+0.95 (- 5%)
+Çöp sahası gerekir
+Doğalgaz santrali gerekir
+

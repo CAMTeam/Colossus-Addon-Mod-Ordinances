@@ -1,0 +1,14 @@
+Byfinansiert program som fanger opp gassutslipp fra byens deponier.  Reduserer luftforurensningen fra deponier.
+Månedlig kostnad : 20 § + 0.001 § per innbygger  ||  Virkning på luftforurensning : 0.95 (- 5%)  ||  Krever deponi og gasskraftverk
+Virkninger :
+Innføringskostnad :
+200 §
+Opphevingskostnad :
+50 §
+Månedlig kostnad :
+20 § + 0.001 § per innbygger
+Virkning på luftforurensning :
+0.95 (- 5%)
+Krever deponi
+Krever gasskraftverk
+

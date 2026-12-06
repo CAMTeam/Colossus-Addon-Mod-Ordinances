@@ -1,0 +1,19 @@
+Mestom financované kyvadlové autobusy pre dochádzajúcich, ktoré podporujú hromadnú dopravu.  Pomáha znížiť dopravné zápchy spôsobené dochádzaním.
+Mesačné náklady : 50 § + 0.005 § na obyvateľa  ||  Vplyv na znečistenie ovzdušia : 0.98 (- 2%)  ||  Vplyv na výfukové plyny : 0.9 (- 10%)  ||  Voľba dopravy R§ : +15 pre hromadnú dopravu / -15 pre najrýchlejšiu trasu  ||  Voľba dopravy R§§ : +25 pre hromadnú dopravu / -25 pre najrýchlejšiu trasu  ||  Voľba dopravy R§§§ : +15 pre hromadnú dopravu / -15 pre najrýchlejšiu trasu
+Účinky :
+Náklady na zavedenie :
+800 §
+Náklady na zrušenie :
+100 §
+Mesačné náklady :
+50 § + 0.005 § na obyvateľa
+Vplyv na znečistenie ovzdušia :
+0.98 (- 2%)
+Vplyv na výfukové plyny :
+0.9 (- 10%)
+Voľba dopravy R§ :
++15 pre hromadnú dopravu / -15 pre najrýchlejšiu trasu
+Voľba dopravy R§§ :
++25 pre hromadnú dopravu / -25 pre najrýchlejšiu trasu
+Voľba dopravy R§§§ :
++15 pre hromadnú dopravu / -15 pre najrýchlejšiu trasu

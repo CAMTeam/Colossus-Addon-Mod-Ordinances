@@ -1,0 +1,17 @@
+Městem financovaný program snižování výfukových plynů automobilů.  Snižuje znečištění ovzduší v přeplněných městech.
+Měsíční náklady : 50 § + 0.004 § na obyvatele  ||  Vliv na znečištění ovzduší : 0.95 (- 5%)  ||  Vliv na výfukové plyny : 0.9 (-10%)  ||  Zvýšení ukazatele zdraví : 102 (+ 2%)  ||  Obliba starosty : +2
+Účinky :
+Náklady na zavedení :
+200 §
+Náklady na zrušení :
+100 §
+Měsíční náklady :
+50 § + 0.004 § na obyvatele
+Vliv na znečištění ovzduší :
+0.95 (- 5%)
+Vliv na výfukové plyny :
+0.9 (-10%)
+Zvýšení ukazatele zdraví :
+102 (+ 2%)
+Obliba starosty :
++2

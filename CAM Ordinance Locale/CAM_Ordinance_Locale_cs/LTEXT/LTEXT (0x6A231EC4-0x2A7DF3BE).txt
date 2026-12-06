@@ -1,0 +1,19 @@
+Městem financovaná kampaň, která simíky povzbuzuje ke spolujízdě do práce.  Může snížit dopravní zácpy způsobené dojížděním.
+Měsíční náklady : 50 § + 0.005 § na obyvatele  ||  Vliv na znečištění ovzduší : 0.98 (- 2%)  ||  Vliv na výfukové plyny : 0.9 (- 10%)  ||  Volba dopravy R§ : +15 pro hromadnou dopravu / -15 pro auta  ||  Volba dopravy R§§ : +15 pro hromadnou dopravu / -15 pro auta  ||  Volba dopravy R§§§ : +25 pro hromadnou dopravu / -25 pro auta
+Účinky :
+Náklady na zavedení :
+800 §
+Náklady na zrušení :
+100 §
+Měsíční náklady :
+50 § + 0.005 § na obyvatele
+Vliv na znečištění ovzduší :
+0.98 (- 2%)
+Vliv na výfukové plyny :
+0.9 (- 10%)
+Volba dopravy R§ :
++15 pro hromadnou dopravu / -15 pro auta
+Volba dopravy R§§ :
++15 pro hromadnou dopravu / -15 pro auta
+Volba dopravy R§§§ :
++25 pro hromadnou dopravu / -25 pro auta

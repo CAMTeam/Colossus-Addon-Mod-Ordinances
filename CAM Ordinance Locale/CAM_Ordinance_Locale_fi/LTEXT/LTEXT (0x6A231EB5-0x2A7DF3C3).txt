@@ -1,0 +1,19 @@
+Kaupungin rahoittamat bussikuljetukset työmatkalaisille, jotka edistävät joukkoliikenteen käyttöä.  Auttaa vähentämään työmatkaliikenteen ruuhkia.
+Kuukausikustannus : 50 § + 0.005 § asukasta kohden  ||  Vaikutus ilmansaasteisiin : 0.98 (- 2%)  ||  Vaikutus liikenteen päästöihin : 0.9 (- 10%)  ||  R§-kulkutapa : +15 joukkoliikenteelle / -15 nopeimmalle reitille  ||  R§§-kulkutapa : +25 joukkoliikenteelle / -25 nopeimmalle reitille  ||  R§§§-kulkutapa : +15 joukkoliikenteelle / -15 nopeimmalle reitille
+Vaikutukset :
+Käyttöönottokustannus :
+800 §
+Kumoamiskustannus :
+100 §
+Kuukausikustannus :
+50 § + 0.005 § asukasta kohden
+Vaikutus ilmansaasteisiin :
+0.98 (- 2%)
+Vaikutus liikenteen päästöihin :
+0.9 (- 10%)
+R§-kulkutapa :
++15 joukkoliikenteelle / -15 nopeimmalle reitille
+R§§-kulkutapa :
++25 joukkoliikenteelle / -25 nopeimmalle reitille
+R§§§-kulkutapa :
++15 joukkoliikenteelle / -15 nopeimmalle reitille

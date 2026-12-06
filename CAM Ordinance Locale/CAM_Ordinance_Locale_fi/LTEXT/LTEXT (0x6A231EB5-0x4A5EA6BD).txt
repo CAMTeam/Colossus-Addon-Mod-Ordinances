@@ -1,0 +1,12 @@
+Kaupungin rahoittama ohjelma, joka kouluttaa ja tukee rikosten ehkäisyyn osallistuvia asukkaita.  Tehostaa rikollisuuden vähentämistä kaupungissasi.
+Kuukausikustannus : 100 § + 0.001 § asukasta kohden  ||  Vaikutus rikollisuuteen : 0.80 (- 20%)  ||  Vaatii poliisiaseman
+Vaikutukset :
+Käyttöönottokustannus :
+150 §
+Kumoamiskustannus :
+0 §
+Kuukausikustannus :
+100 § + 0.001 § asukasta kohden
+Vaikutus rikollisuuteen :
+0.80 (- 20%)
+Vaatii poliisiaseman

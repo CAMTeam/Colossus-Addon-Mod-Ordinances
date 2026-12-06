@@ -1,0 +1,21 @@
+Von der Stadt finanziertes Programm zum Wassersparen.  Senkt den Wasserverbrauch in der ganzen Stadt und damit die Belastung des Wassernetzes.
+Monatliche Kosten : 50 § + 0.005 § pro Einwohner  ||  Senkung des Wasserverbrauchs : 0.75 (- 25%)  ||  Auswirkung auf I-Ag-Nachfrage : 0.95 (- 5%)  ||  Auswirkung auf I-D-Nachfrage : 0.98 (- 2%)  ||  Auswirkung auf I-M-Nachfrage : 0.98 (- 2%)  ||  Auswirkung auf I-Ht-Nachfrage : 1.02 (+ 2%)  ||  Beliebtheit des Bürgermeisters : -2
+Auswirkungen :
+Einführungskosten :
+1000 §
+Aufhebungskosten :
+150 §
+Monatliche Kosten :
+50 § + 0.005 § pro Einwohner
+Senkung des Wasserverbrauchs :
+0.75 (- 25%)
+Auswirkung auf I-Ag-Nachfrage :
+0.95 (- 5%)
+Auswirkung auf I-D-Nachfrage :
+0.98 (- 2%)
+Auswirkung auf I-M-Nachfrage :
+0.98 (- 2%)
+Auswirkung auf I-Ht-Nachfrage :
+1.02 (+ 2%)
+Beliebtheit des Bürgermeisters :
+-2

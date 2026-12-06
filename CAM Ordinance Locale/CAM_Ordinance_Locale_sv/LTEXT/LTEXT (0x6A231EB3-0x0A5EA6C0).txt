@@ -1,0 +1,17 @@
+Stadsfinansierat program för att minska bilarnas avgasutsläpp.  Minskar luftföroreningarna i hårt trafikerade städer.
+Månadskostnad : 50 § + 0.004 § per invånare  ||  Effekt på luftföroreningar : 0.95 (- 5%)  ||  Effekt på trafikavgaser : 0.9 (-10%)  ||  Ökning av hälsokvot : 102 (+ 2%)  ||  Borgmästarens popularitet : +2
+Effekter :
+Införandekostnad :
+200 §
+Upphävandekostnad :
+100 §
+Månadskostnad :
+50 § + 0.004 § per invånare
+Effekt på luftföroreningar :
+0.95 (- 5%)
+Effekt på trafikavgaser :
+0.9 (-10%)
+Ökning av hälsokvot :
+102 (+ 2%)
+Borgmästarens popularitet :
++2

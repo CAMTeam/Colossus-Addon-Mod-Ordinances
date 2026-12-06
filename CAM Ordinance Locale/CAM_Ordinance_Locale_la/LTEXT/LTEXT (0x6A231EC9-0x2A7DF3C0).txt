@@ -1,0 +1,18 @@
+Consilium ab urbe sumptum quo egentibus cura valetudinis praebetur.  Valetudinem Simium egentissimorum meliorem facit.
+Sumptus menstruus : 150 § + 0.005 § in singulos 1 § pecuniae valetudinariorum  ||  Index valetudinis auctus : 115 (+ 15%)  ||  Index valetudinis deminutus : 200 (+100%)  ||  Effectus in capacitatem valetudinariorum : 115 (+ 15%)  ||  Effectus in ambitum valetudinariorum : 115 (+ 15%)
+Effectus :
+Sumptus sanciendi :
+150 §
+Sumptus abrogandi :
+50 §
+Sumptus menstruus :
+150 § + 0.005 § in singulos 1 § pecuniae valetudinariorum
+Index valetudinis auctus :
+115 (+ 15%)
+Index valetudinis deminutus :
+200 (+100%)
+Effectus in capacitatem valetudinariorum :
+115 (+ 15%)
+Effectus in ambitum valetudinariorum :
+115 (+ 15%)
+

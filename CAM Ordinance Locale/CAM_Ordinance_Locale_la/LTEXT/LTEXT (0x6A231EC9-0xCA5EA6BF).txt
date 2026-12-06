@@ -1,0 +1,26 @@
+Consilium ab urbe impositum quo officinis normae aeris et aquae purorum statuuntur.  Inquinationem aeris et aquae minuit, sed postulationem officinarum afficit.
+Sumptus menstruus : 200 § + 0.008 § in singulos cives  ||  Effectus in aeris inquinationem : 0.8 (- 20%)  ||  Effectus in fumum vehiculorum : 0.60 (-40%)  ||  Aquae inquinatio : 50 (- 50%)  ||  Effectus in postulationem I-D : 0.85 (- 15%)  ||  Effectus in postulationem I-Ht : 1.05 (+ 5%)  ||  Ratio itineris R§ & R§§ & R§§§ : -5 vehiculis privatis
+Effectus :
+Sumptus sanciendi :
+500 §
+Sumptus abrogandi :
+350 §
+Sumptus menstruus :
+200 § + 0.008 § in singulos cives
+Effectus in aeris inquinationem :
+0.8 (- 20%)
+Effectus in fumum vehiculorum :
+0.60 (-40%)
+Aquae inquinatio :
+50 (- 50%)
+Effectus in postulationem I-D :
+0.85 (- 15%)
+Effectus in postulationem I-Ht :
+1.05 (+ 5%)
+Ratio itineris R§ :
+-5 vehiculis privatis
+Ratio itineris R§§ :
+-5 vehiculis privatis
+Ratio itineris R§§§ :
+-5 vehiculis privatis
+

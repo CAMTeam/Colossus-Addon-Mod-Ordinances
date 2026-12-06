@@ -1,0 +1,15 @@
+Campanha promocional para aumentar o turismo.  O comércio agradece o investimento.
+Custo mensal : 250 § + 0.01 § por cada 1 § de verba para os monumentos  ||  Efeito na procura Cs§ : 1.05 (+ 5%)  ||  Efeito na procura Cs§§ : 1.05 (+ 5%)  ||  Efeito na procura Cs§§§ : 1.05 (+ 5%)
+Efeitos :
+Custo de aprovação :
+200 §
+Custo de revogação :
+50 §
+Custo mensal :
+250 § + 0.01 § por cada 1 § de verba para os monumentos
+Efeito na procura Cs§ :
+1.05 (+ 5%)
+Efeito na procura Cs§§ :
+1.05 (+ 5%)
+Efeito na procura Cs§§§ :
+1.05 (+ 5%)

@@ -1,0 +1,14 @@
+Finansowany przez miasto program przybliżający sport miejskiej młodzieży.  Pomaga zmniejszyć przestępczość i zwiększa skuteczność szkół.
+Koszt miesięczny : 100 § + 0.003 § za każde 1 § finansowania parków  ||  Wpływ na przestępczość : 0.85 (- 15%)  ||  Wzrost wskaźnika wykształcenia : 103 (+ 3%)  ||  Wymaga parku
+Efekty :
+Koszt wprowadzenia :
+200 §
+Koszt uchylenia :
+50 §
+Koszt miesięczny :
+100 § + 0.003 § za każde 1 § finansowania parków
+Wpływ na przestępczość :
+0.85 (- 15%)
+Wzrost wskaźnika wykształcenia :
+103 (+ 3%)
+Wymaga parku

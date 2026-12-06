@@ -1,0 +1,19 @@
+Campaña financiada por el ayuntamiento que anima a los Sims a compartir coche para ir al trabajo.  Puede ayudar a reducir los atascos de los desplazamientos diarios.
+Coste mensual : 50 § + 0.005 § por habitante  ||  Efecto en la contaminación del aire : 0.98 (- 2%)  ||  Efecto en la contaminación del tráfico : 0.9 (- 10%)  ||  Estrategia de transporte R§ : +15 para transporte público / -15 para coche  ||  Estrategia de transporte R§§ : +15 para transporte público / -15 para coche  ||  Estrategia de transporte R§§§ : +25 para transporte público / -25 para coche
+Efectos :
+Coste de aprobación :
+800 §
+Coste de derogación :
+100 §
+Coste mensual :
+50 § + 0.005 § por habitante
+Efecto en la contaminación del aire :
+0.98 (- 2%)
+Efecto en la contaminación del tráfico :
+0.9 (- 10%)
+Estrategia de transporte R§ :
++15 para transporte público / -15 para coche
+Estrategia de transporte R§§ :
++15 para transporte público / -15 para coche
+Estrategia de transporte R§§§ :
++25 para transporte público / -25 para coche

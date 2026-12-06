@@ -1,0 +1,14 @@
+Byfinansiert program som gir byens ungdom tilgang til idrett.  Hjelper med å redusere kriminaliteten og øker skolenes effektivitet.
+Månedlig kostnad : 100 § + 0.003 § per 1 § bevilget til parker  ||  Virkning på kriminalitet : 0.85 (- 15%)  ||  Økning i utdanningskvotient : 103 (+ 3%)  ||  Krever park
+Virkninger :
+Innføringskostnad :
+200 §
+Opphevingskostnad :
+50 §
+Månedlig kostnad :
+100 § + 0.003 § per 1 § bevilget til parker
+Virkning på kriminalitet :
+0.85 (- 15%)
+Økning i utdanningskvotient :
+103 (+ 3%)
+Krever park

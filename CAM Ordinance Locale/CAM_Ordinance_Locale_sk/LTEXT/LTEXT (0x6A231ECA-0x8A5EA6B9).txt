@@ -1,0 +1,19 @@
+Zákaz vychádzania mládeže nariadený mestom.  Extrémne opatrenie na zníženie kriminality.
+Mesačné náklady : 250 § + 0.004 § na obyvateľa  ||  Vplyv na horľavosť : 1.1 (+ 10%)  ||  Zvýšenie ukazovateľa vzdelania : 90 (- 10%)  ||  Vplyv na kapacitu zdravotníctva : 90 (- 10%)  ||  Vplyv na kriminalitu : 0.35 (- 65%)  ||  Obľúbenosť starostu : -20
+Účinky :
+Náklady na zavedenie :
+1000 §
+Náklady na zrušenie :
+150 §
+Mesačné náklady :
+250 § + 0.004 § na obyvateľa
+Vplyv na horľavosť :
+1.1 (+ 10%)
+Zvýšenie ukazovateľa vzdelania :
+90 (- 10%)
+Vplyv na kapacitu zdravotníctva :
+90 (- 10%)
+Vplyv na kriminalitu :
+0.35 (- 65%)
+Obľúbenosť starostu :
+-20

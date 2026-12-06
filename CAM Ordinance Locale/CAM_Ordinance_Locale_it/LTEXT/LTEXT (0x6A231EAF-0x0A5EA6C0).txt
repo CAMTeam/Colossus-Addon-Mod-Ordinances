@@ -1,0 +1,17 @@
+Programma finanziato dal comune per ridurre le emissioni inquinanti delle automobili.  Abbassa l'inquinamento atmosferico nelle città più congestionate.
+Costo mensile : 50 § + 0.004 § per abitante  ||  Effetto sull'inquinamento atmosferico : 0.95 (- 5%)  ||  Effetto sull'inquinamento da traffico : 0.9 (-10%)  ||  Aumento del quoziente di salute : 102 (+ 2%)  ||  Gradimento del sindaco : +2
+Effetti :
+Costo di attivazione :
+200 §
+Costo di revoca :
+100 §
+Costo mensile :
+50 § + 0.004 § per abitante
+Effetto sull'inquinamento atmosferico :
+0.95 (- 5%)
+Effetto sull'inquinamento da traffico :
+0.9 (-10%)
+Aumento del quoziente di salute :
+102 (+ 2%)
+Gradimento del sindaco :
++2

@@ -1,0 +1,17 @@
+Byfinansiert program for å redusere bilenes eksosutslipp.  Senker luftforurensningen i byer med mye kø.
+Månedlig kostnad : 50 § + 0.004 § per innbygger  ||  Virkning på luftforurensning : 0.95 (- 5%)  ||  Virkning på trafikkforurensning : 0.9 (-10%)  ||  Økning i helsekvotient : 102 (+ 2%)  ||  Ordførerens popularitet : +2
+Virkninger :
+Innføringskostnad :
+200 §
+Opphevingskostnad :
+100 §
+Månedlig kostnad :
+50 § + 0.004 § per innbygger
+Virkning på luftforurensning :
+0.95 (- 5%)
+Virkning på trafikkforurensning :
+0.9 (-10%)
+Økning i helsekvotient :
+102 (+ 2%)
+Ordførerens popularitet :
++2

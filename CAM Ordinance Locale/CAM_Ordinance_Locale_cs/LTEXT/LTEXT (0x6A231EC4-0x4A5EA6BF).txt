@@ -1,0 +1,13 @@
+Program financující kurzy kardiopulmonální resuscitace pro občany; může zlepšit zdraví a pohodu simíků.
+Měsíční náklady : 50 § + 0.005 § na obyvatele  ||  Zvýšení ukazatele zdraví : 150 (+ 50%)  ||  Zvýšení ukazatele vzdělání : 110 (+ 10%)
+Účinky :
+Náklady na zavedení :
+10 §
+Náklady na zrušení :
+10 §
+Měsíční náklady :
+50 § + 0.005 § na obyvatele
+Zvýšení ukazatele zdraví :
+150 (+ 50%)
+Zvýšení ukazatele vzdělání :
+110 (+ 10%)

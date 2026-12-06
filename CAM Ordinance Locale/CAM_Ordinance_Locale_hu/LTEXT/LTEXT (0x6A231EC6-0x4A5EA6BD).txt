@@ -1,0 +1,12 @@
+A város által finanszírozott program, amely képzi és támogatja a bűnmegelőzésben részt vevő lakókat.  Növeli a bűnözés elleni küzdelem hatékonyságát a városban.
+Havi költség : 100 § + 0.001 § lakosonként  ||  Hatás a bűnözésre : 0.80 (- 20%)  ||  Rendőrség szükséges
+Hatások :
+Bevezetés költsége :
+150 §
+Visszavonás költsége :
+0 §
+Havi költség :
+100 § + 0.001 § lakosonként
+Hatás a bűnözésre :
+0.80 (- 20%)
+Rendőrség szükséges

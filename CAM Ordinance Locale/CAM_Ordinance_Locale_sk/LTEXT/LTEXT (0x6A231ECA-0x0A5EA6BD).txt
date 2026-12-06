@@ -1,0 +1,15 @@
+Mestom nariadený program obmedzujúci papierový odpad firiem.  Znižuje množstvo odpadu.
+Mesačné náklady : 20 § + 0.0035 § na obyvateľa  ||  Vplyv na odpad : 0.85 (- 15%)  ||  Vplyv na dopyt Co§§ : 0.99 (- 1%)  ||  Vplyv na dopyt Co§§§ : 0.99 (- 1%)
+Účinky :
+Náklady na zavedenie :
+250 §
+Náklady na zrušenie :
+50 §
+Mesačné náklady :
+20 § + 0.0035 § na obyvateľa
+Vplyv na odpad :
+0.85 (- 15%)
+Vplyv na dopyt Co§§ :
+0.99 (- 1%)
+Vplyv na dopyt Co§§§ :
+0.99 (- 1%)

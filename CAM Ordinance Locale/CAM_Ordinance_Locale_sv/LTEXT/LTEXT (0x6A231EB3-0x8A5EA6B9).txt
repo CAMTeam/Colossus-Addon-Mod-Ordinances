@@ -1,0 +1,19 @@
+Utegångsförbud för ungdomar som staden inför.  En extrem åtgärd för att minska brottsligheten.
+Månadskostnad : 250 § + 0.004 § per invånare  ||  Effekt på brandrisk : 1.1 (+ 10%)  ||  Ökning av utbildningskvot : 90 (- 10%)  ||  Effekt på vårdkapacitet : 90 (- 10%)  ||  Effekt på brottslighet : 0.35 (- 65%)  ||  Borgmästarens popularitet : -20
+Effekter :
+Införandekostnad :
+1000 §
+Upphävandekostnad :
+150 §
+Månadskostnad :
+250 § + 0.004 § per invånare
+Effekt på brandrisk :
+1.1 (+ 10%)
+Ökning av utbildningskvot :
+90 (- 10%)
+Effekt på vårdkapacitet :
+90 (- 10%)
+Effekt på brottslighet :
+0.35 (- 65%)
+Borgmästarens popularitet :
+-20

@@ -1,0 +1,14 @@
+Program finanțat de oraș care aduce sportul la tinerii orașului.  Ajută la reducerea criminalității și crește eficiența școlilor.
+Cost lunar : 100 § + 0.003 § la fiecare 1 § din fondurile pentru parcuri  ||  Efect asupra criminalității : 0.85 (- 15%)  ||  Creșterea indicelui de educație : 103 (+ 3%)  ||  Necesită parc
+Efecte :
+Cost de adoptare :
+200 §
+Cost de abrogare :
+50 §
+Cost lunar :
+100 § + 0.003 § la fiecare 1 § din fondurile pentru parcuri
+Efect asupra criminalității :
+0.85 (- 15%)
+Creșterea indicelui de educație :
+103 (+ 3%)
+Necesită parc

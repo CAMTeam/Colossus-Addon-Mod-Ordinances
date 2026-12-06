@@ -1,0 +1,13 @@
+Program municipal care încurajează reciclarea anvelopelor vechi.  Reduce poluarea și folosirea lor urâtă ca leagăne pentru copii sau jucării de ros pentru câini.
+Cost lunar : 20 § + 0.001 § pe locuitor  ||  Efect asupra gunoiului : 0.95 (- 5%)  ||  Poluarea apei : 0.95 (- 5%)
+Efecte :
+Cost de adoptare :
+250 §
+Cost de abrogare :
+100 §
+Cost lunar :
+20 § + 0.001 § pe locuitor
+Efect asupra gunoiului :
+0.95 (- 5%)
+Poluarea apei :
+0.95 (- 5%) 

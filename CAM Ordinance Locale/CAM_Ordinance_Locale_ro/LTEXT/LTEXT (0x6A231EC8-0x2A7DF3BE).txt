@@ -1,0 +1,19 @@
+Campanie finanțată de oraș care încurajează simii să meargă la serviciu cu mașina la comun.  Poate reduce ambuteiajele cauzate de navetă.
+Cost lunar : 50 § + 0.005 § pe locuitor  ||  Efect asupra poluării aerului : 0.98 (- 2%)  ||  Efect asupra poluării din trafic : 0.9 (- 10%)  ||  Alegerea transportului R§ : +15 pentru transport public / -15 pentru mașini  ||  Alegerea transportului R§§ : +15 pentru transport public / -15 pentru mașini  ||  Alegerea transportului R§§§ : +25 pentru transport public / -25 pentru mașini
+Efecte :
+Cost de adoptare :
+800 §
+Cost de abrogare :
+100 §
+Cost lunar :
+50 § + 0.005 § pe locuitor
+Efect asupra poluării aerului :
+0.98 (- 2%)
+Efect asupra poluării din trafic :
+0.9 (- 10%)
+Alegerea transportului R§ :
++15 pentru transport public / -15 pentru mașini
+Alegerea transportului R§§ :
++15 pentru transport public / -15 pentru mașini
+Alegerea transportului R§§§ :
++25 pentru transport public / -25 pentru mașini

@@ -1,0 +1,18 @@
+Byfinansieret program, der giver de trængende adgang til sundhedsydelser.  Forbedrer helbredet hos dine mest trængende simmere.
+Månedlig udgift : 150 § + 0.005 § pr. 1 § bevilget til klinikker  ||  Stigning i sundhedskvotient : 115 (+ 15%)  ||  Fald i sundhedskvotient : 200 (+100%)  ||  Virkning på sundhedskapacitet : 115 (+ 15%)  ||  Virkning på sundhedsdækningens radius : 115 (+ 15%)
+Virkninger :
+Indførelsesomkostning :
+150 §
+Ophævelsesomkostning :
+50 §
+Månedlig udgift :
+150 § + 0.005 § pr. 1 § bevilget til klinikker
+Stigning i sundhedskvotient :
+115 (+ 15%)
+Fald i sundhedskvotient :
+200 (+100%)
+Virkning på sundhedskapacitet :
+115 (+ 15%)
+Virkning på sundhedsdækningens radius :
+115 (+ 15%)
+

@@ -1,0 +1,19 @@
+Áætlun sem eykur tekjur borgarinnar og letur simmana til að nota bílinn með stöðumælum á ýmsum svæðum.
+Mánaðarlegar tekjur : 0 § + 0.015 § á íbúa  ||  Áhrif á útblástur umferðar : 1.05 (+ 5%)  ||  R§-ferðamáti : +5 fyrir almenningssamgöngur / -5 fyrir bíla  ||  R§§-ferðamáti : +5 fyrir almenningssamgöngur / -5 fyrir bíla  ||  R§§§-ferðamáti : +5 fyrir almenningssamgöngur / -5 fyrir bíla  ||  Vinsældir borgarstjóra : -10
+Áhrif :
+Kostnaður við setningu :
+150 §
+Kostnaður við afnám :
+0 §
+Mánaðarlegar tekjur :
+0 § + 0.015 § á íbúa
+Áhrif á útblástur umferðar :
+1.05 (+ 5%)
+R§-ferðamáti :
++5 fyrir almenningssamgöngur / -5 fyrir bíla
+R§§-ferðamáti :
++5 fyrir almenningssamgöngur / -5 fyrir bíla
+R§§§-ferðamáti :
++5 fyrir almenningssamgöngur / -5 fyrir bíla
+Vinsældir borgarstjóra :
+-10

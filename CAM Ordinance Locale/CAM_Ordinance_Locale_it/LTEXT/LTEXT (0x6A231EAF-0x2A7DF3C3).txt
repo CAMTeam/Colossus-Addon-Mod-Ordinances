@@ -1,0 +1,19 @@
+Navette finanziate dal comune per i pendolari, che promuovono l'uso dei mezzi pubblici.  Aiuta a ridurre il traffico dei pendolari.
+Costo mensile : 50 § + 0.005 § per abitante  ||  Effetto sull'inquinamento atmosferico : 0.98 (- 2%)  ||  Effetto sull'inquinamento da traffico : 0.9 (- 10%)  ||  Strategia di spostamento R§ : +15 per i mezzi pubblici / -15 per il percorso più rapido  ||  Strategia di spostamento R§§ : +25 per i mezzi pubblici / -25 per il percorso più rapido  ||  Strategia di spostamento R§§§ : +15 per i mezzi pubblici / -15 per il percorso più rapido
+Effetti :
+Costo di attivazione :
+800 §
+Costo di revoca :
+100 §
+Costo mensile :
+50 § + 0.005 § per abitante
+Effetto sull'inquinamento atmosferico :
+0.98 (- 2%)
+Effetto sull'inquinamento da traffico :
+0.9 (- 10%)
+Strategia di spostamento R§ :
++15 per i mezzi pubblici / -15 per il percorso più rapido
+Strategia di spostamento R§§ :
++25 per i mezzi pubblici / -25 per il percorso più rapido
+Strategia di spostamento R§§§ :
++15 per i mezzi pubblici / -15 per il percorso più rapido

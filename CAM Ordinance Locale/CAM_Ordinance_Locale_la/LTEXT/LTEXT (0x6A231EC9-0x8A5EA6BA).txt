@@ -1,0 +1,13 @@
+Consilium urbis quo rotae veteres iterum adhibentur.  Inquinationem minuit et usum deformem earum ut oscilla puerorum aut ludibria canum.
+Sumptus menstruus : 20 § + 0.001 § in singulos cives  ||  Effectus in purgamenta : 0.95 (- 5%)  ||  Aquae inquinatio : 0.95 (- 5%)
+Effectus :
+Sumptus sanciendi :
+250 §
+Sumptus abrogandi :
+100 §
+Sumptus menstruus :
+20 § + 0.001 § in singulos cives
+Effectus in purgamenta :
+0.95 (- 5%)
+Aquae inquinatio :
+0.95 (- 5%) 

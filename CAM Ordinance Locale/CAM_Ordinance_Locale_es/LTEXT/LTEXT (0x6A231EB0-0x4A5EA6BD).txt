@@ -1,0 +1,12 @@
+Programa financiado por el ayuntamiento para formar y apoyar a los vecinos que trabajan en la prevención del delito.  Aumenta la eficacia de la lucha contra el crimen en tu ciudad.
+Coste mensual : 100 § + 0.001 § por habitante  ||  Efecto en la delincuencia : 0.80 (- 20%)  ||  Requiere comisaría
+Efectos :
+Coste de aprobación :
+150 §
+Coste de derogación :
+0 §
+Coste mensual :
+100 § + 0.001 § por habitante
+Efecto en la delincuencia :
+0.80 (- 20%)
+Requiere comisaría

@@ -1,0 +1,14 @@
+Byfinansieret program, der opsamler gasudslip fra byens lossepladser.  Mindsker luftforureningen fra lossepladser.
+Månedlig udgift : 20 § + 0.001 § pr. indbygger  ||  Virkning på luftforurening : 0.95 (- 5%)  ||  Kræver losseplads og gaskraftværk
+Virkninger :
+Indførelsesomkostning :
+200 §
+Ophævelsesomkostning :
+50 §
+Månedlig udgift :
+20 § + 0.001 § pr. indbygger
+Virkning på luftforurening :
+0.95 (- 5%)
+Kræver losseplads
+Kræver gaskraftværk
+

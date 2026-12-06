@@ -1,0 +1,12 @@
+Programang pinopondohan ng lungsod para sanayin at suportahan ang mga residenteng tumutulong sa pag-iwas sa krimen.  Pinahuhusay ang pagbawas ng krimen sa lungsod.
+Buwanang gastos : 100 § + 0.001 § bawat tao  ||  Epekto sa krimen : 0.80 (- 20%)  ||  Kailangan ng istasyon ng pulis
+Mga epekto :
+Gastos sa pagpapatupad :
+150 §
+Gastos sa pagbawi :
+0 §
+Buwanang gastos :
+100 § + 0.001 § bawat tao
+Epekto sa krimen :
+0.80 (- 20%)
+Kailangan ng istasyon ng pulis

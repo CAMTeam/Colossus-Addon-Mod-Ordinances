@@ -1,0 +1,17 @@
+Otomobil egzoz emisyonlarını azaltmak için şehrin finanse ettiği program.  Trafiği yoğun şehirlerde hava kirliliğini azaltır.
+Aylık maliyet : 50 § + kişi başına 0.004 §  ||  Hava kirliliğine etkisi : 0.95 (- 5%)  ||  Trafik kaynaklı kirliliğe etkisi : 0.9 (-10%)  ||  Sağlık endeksinde artış : 102 (+ 2%)  ||  Belediye başkanının popülerliği : +2
+Etkiler :
+Yürürlüğe koyma maliyeti :
+200 §
+Kaldırma maliyeti :
+100 §
+Aylık maliyet :
+50 § + kişi başına 0.004 §
+Hava kirliliğine etkisi :
+0.95 (- 5%)
+Trafik kaynaklı kirliliğe etkisi :
+0.9 (-10%)
+Sağlık endeksinde artış :
+102 (+ 2%)
+Belediye başkanının popülerliği :
++2

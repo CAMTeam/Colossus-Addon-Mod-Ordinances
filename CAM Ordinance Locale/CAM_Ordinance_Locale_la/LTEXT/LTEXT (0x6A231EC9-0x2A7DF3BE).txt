@@ -1,0 +1,19 @@
+Hortatio ab urbe sumpta qua Sims una vehiculo ad opus ire incitantur.  Viarum angustias ex itineribus cotidianis minuere potest.
+Sumptus menstruus : 50 § + 0.005 § in singulos cives  ||  Effectus in aeris inquinationem : 0.98 (- 2%)  ||  Effectus in fumum vehiculorum : 0.9 (- 10%)  ||  Ratio itineris R§ : +15 vehiculis publicis / -15 vehiculis privatis  ||  Ratio itineris R§§ : +15 vehiculis publicis / -15 vehiculis privatis  ||  Ratio itineris R§§§ : +25 vehiculis publicis / -25 vehiculis privatis
+Effectus :
+Sumptus sanciendi :
+800 §
+Sumptus abrogandi :
+100 §
+Sumptus menstruus :
+50 § + 0.005 § in singulos cives
+Effectus in aeris inquinationem :
+0.98 (- 2%)
+Effectus in fumum vehiculorum :
+0.9 (- 10%)
+Ratio itineris R§ :
++15 vehiculis publicis / -15 vehiculis privatis
+Ratio itineris R§§ :
++15 vehiculis publicis / -15 vehiculis privatis
+Ratio itineris R§§§ :
++25 vehiculis publicis / -25 vehiculis privatis

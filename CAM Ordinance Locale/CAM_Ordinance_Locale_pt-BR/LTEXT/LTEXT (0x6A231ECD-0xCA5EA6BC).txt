@@ -1,0 +1,19 @@
+Programa financiado pela prefeitura para incentivar a economia de energia.  Reduz o consumo de eletricidade em toda a cidade.
+Custo mensal : 0 § + 0.005 § por habitante  ||  Redução do consumo de energia : 0.75 (- 25%)  ||  Efeito na demanda I-D : 0.98 (- 2%)  ||  Efeito na demanda I-M : 0.98 (- 2%)  ||  Efeito na demanda I-Ht : 1.02 (+ 2%)  ||  Popularidade do prefeito : -2
+Efeitos :
+Custo de implantação :
+1000 §
+Custo de revogação :
+150 §
+Custo mensal :
+0 § + 0.005 § por habitante
+Redução do consumo de energia :
+0.75 (- 25%)
+Efeito na demanda I-D :
+0.98 (- 2%)
+Efeito na demanda I-M :
+0.98 (- 2%)
+Efeito na demanda I-Ht :
+1.02 (+ 2%)
+Popularidade do prefeito :
+-2

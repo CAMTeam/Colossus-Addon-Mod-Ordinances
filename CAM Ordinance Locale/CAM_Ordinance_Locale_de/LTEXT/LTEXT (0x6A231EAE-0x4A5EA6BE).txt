@@ -1,0 +1,14 @@
+Von der Stadt finanziertes Programm, das die Jugend der Stadt zum Sport bringt.  Hilft, die Kriminalität zu senken, und erhöht die Wirksamkeit der Schulen.
+Monatliche Kosten : 100 § + 0.003 § je 1 § Mittel für Parks  ||  Auswirkung auf Kriminalität : 0.85 (- 15%)  ||  Anstieg des Bildungsquotienten : 103 (+ 3%)  ||  Park erforderlich
+Auswirkungen :
+Einführungskosten :
+200 §
+Aufhebungskosten :
+50 §
+Monatliche Kosten :
+100 § + 0.003 § je 1 § Mittel für Parks
+Auswirkung auf Kriminalität :
+0.85 (- 15%)
+Anstieg des Bildungsquotienten :
+103 (+ 3%)
+Park erforderlich

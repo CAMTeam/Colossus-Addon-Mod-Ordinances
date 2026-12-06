@@ -1,0 +1,14 @@
+Consilium ab urbe sumptum quo iuventuti urbis ludi praebentur.  Scelera minuere adiuvat et scholas efficaciores facit.
+Sumptus menstruus : 100 § + 0.003 § in singulos 1 § pecuniae hortorum publicorum  ||  Effectus in scelera : 0.85 (- 15%)  ||  Index eruditionis auctus : 103 (+ 3%)  ||  Hortus publicus requiritur
+Effectus :
+Sumptus sanciendi :
+200 §
+Sumptus abrogandi :
+50 §
+Sumptus menstruus :
+100 § + 0.003 § in singulos 1 § pecuniae hortorum publicorum
+Effectus in scelera :
+0.85 (- 15%)
+Index eruditionis auctus :
+103 (+ 3%)
+Hortus publicus requiritur

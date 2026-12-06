@@ -1,0 +1,13 @@
+Programa municipal que fomenta el reciclaje de neumáticos viejos.  Reduce la contaminación y su feo uso como columpios infantiles o juguetes para perros.
+Coste mensual : 20 § + 0.001 § por habitante  ||  Efecto en la basura : 0.95 (- 5%)  ||  Contaminación del agua : 0.95 (- 5%)
+Efectos :
+Coste de aprobación :
+250 §
+Coste de derogación :
+100 §
+Coste mensual :
+20 § + 0.001 § por habitante
+Efecto en la basura :
+0.95 (- 5%)
+Contaminación del agua :
+0.95 (- 5%) 

@@ -1,0 +1,19 @@
+Xe đưa đón do thành phố tài trợ cho người đi làm, khuyến khích sử dụng phương tiện công cộng.  Giúp giảm ùn tắc giao thông do đi lại hằng ngày.
+Chi phí hằng tháng : 50 § + 0.005 § mỗi người  ||  Ảnh hưởng đến ô nhiễm không khí : 0.98 (- 2%)  ||  Ảnh hưởng đến khí thải giao thông : 0.9 (- 10%)  ||  Lựa chọn phương tiện R§ : +15 cho phương tiện công cộng / -15 cho tuyến nhanh nhất  ||  Lựa chọn phương tiện R§§ : +25 cho phương tiện công cộng / -25 cho tuyến nhanh nhất  ||  Lựa chọn phương tiện R§§§ : +15 cho phương tiện công cộng / -15 cho tuyến nhanh nhất
+Hiệu ứng :
+Chi phí ban hành :
+800 §
+Chi phí bãi bỏ :
+100 §
+Chi phí hằng tháng :
+50 § + 0.005 § mỗi người
+Ảnh hưởng đến ô nhiễm không khí :
+0.98 (- 2%)
+Ảnh hưởng đến khí thải giao thông :
+0.9 (- 10%)
+Lựa chọn phương tiện R§ :
++15 cho phương tiện công cộng / -15 cho tuyến nhanh nhất
+Lựa chọn phương tiện R§§ :
++25 cho phương tiện công cộng / -25 cho tuyến nhanh nhất
+Lựa chọn phương tiện R§§§ :
++15 cho phương tiện công cộng / -15 cho tuyến nhanh nhất

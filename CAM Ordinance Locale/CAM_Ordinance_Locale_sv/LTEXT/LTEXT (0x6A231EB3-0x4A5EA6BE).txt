@@ -1,0 +1,14 @@
+Stadsfinansierat program som ger stadens ungdomar tillgång till idrott.  Hjälper till att minska brottsligheten och ökar skolornas effektivitet.
+Månadskostnad : 100 § + 0.003 § per 1 § anslag till parker  ||  Effekt på brottslighet : 0.85 (- 15%)  ||  Ökning av utbildningskvot : 103 (+ 3%)  ||  Kräver park
+Effekter :
+Införandekostnad :
+200 §
+Upphävandekostnad :
+50 §
+Månadskostnad :
+100 § + 0.003 § per 1 § anslag till parker
+Effekt på brottslighet :
+0.85 (- 15%)
+Ökning av utbildningskvot :
+103 (+ 3%)
+Kräver park

@@ -1,0 +1,15 @@
+İşletmelerin kâğıt atığını sınırlayan, şehrin zorunlu kıldığı program.  Çöp miktarını azaltır.
+Aylık maliyet : 20 § + kişi başına 0.0035 §  ||  Çöpe etkisi : 0.85 (- 15%)  ||  Co§§ talebine etkisi : 0.99 (- 1%)  ||  Co§§§ talebine etkisi : 0.99 (- 1%)
+Etkiler :
+Yürürlüğe koyma maliyeti :
+250 §
+Kaldırma maliyeti :
+50 §
+Aylık maliyet :
+20 § + kişi başına 0.0035 §
+Çöpe etkisi :
+0.85 (- 15%)
+Co§§ talebine etkisi :
+0.99 (- 1%)
+Co§§§ talebine etkisi :
+0.99 (- 1%)

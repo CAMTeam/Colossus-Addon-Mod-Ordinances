@@ -1,0 +1,13 @@
+Eski lastiklerin geri dönüşümünü teşvik eden belediye programı.  Kirliliği ve lastiklerin salıncak ya da köpek oyuncağı olarak çirkin kullanımını azaltır.
+Aylık maliyet : 20 § + kişi başına 0.001 §  ||  Çöpe etkisi : 0.95 (- 5%)  ||  Su kirliliği : 0.95 (- 5%)
+Etkiler :
+Yürürlüğe koyma maliyeti :
+250 §
+Kaldırma maliyeti :
+100 §
+Aylık maliyet :
+20 § + kişi başına 0.001 §
+Çöpe etkisi :
+0.95 (- 5%)
+Su kirliliği :
+0.95 (- 5%) 

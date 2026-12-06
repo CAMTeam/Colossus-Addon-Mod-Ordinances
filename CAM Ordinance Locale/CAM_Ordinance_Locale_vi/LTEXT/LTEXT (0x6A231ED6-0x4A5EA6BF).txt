@@ -1,0 +1,13 @@
+Chương trình tài trợ các khóa hồi sức tim phổi cho người dân; có thể cải thiện sức khỏe và đời sống của Sim.
+Chi phí hằng tháng : 50 § + 0.005 § mỗi người  ||  Tăng chỉ số sức khỏe : 150 (+ 50%)  ||  Tăng chỉ số giáo dục : 110 (+ 10%)
+Hiệu ứng :
+Chi phí ban hành :
+10 §
+Chi phí bãi bỏ :
+10 §
+Chi phí hằng tháng :
+50 § + 0.005 § mỗi người
+Tăng chỉ số sức khỏe :
+150 (+ 50%)
+Tăng chỉ số giáo dục :
+110 (+ 10%)

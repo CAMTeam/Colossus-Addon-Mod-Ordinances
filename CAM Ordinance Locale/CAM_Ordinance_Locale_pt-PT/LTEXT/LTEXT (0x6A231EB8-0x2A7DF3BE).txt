@@ -1,0 +1,19 @@
+Campanha financiada pela câmara municipal que incentiva os Sims a partilhar o carro para ir para o trabalho.  Pode ajudar a reduzir o trânsito nas deslocações diárias.
+Custo mensal : 50 § + 0.005 § por habitante  ||  Efeito na poluição do ar : 0.98 (- 2%)  ||  Efeito na poluição do trânsito : 0.9 (- 10%)  ||  Escolha de transporte R§ : +15 para transportes públicos / -15 para automóvel  ||  Escolha de transporte R§§ : +15 para transportes públicos / -15 para automóvel  ||  Escolha de transporte R§§§ : +25 para transportes públicos / -25 para automóvel
+Efeitos :
+Custo de aprovação :
+800 §
+Custo de revogação :
+100 §
+Custo mensal :
+50 § + 0.005 § por habitante
+Efeito na poluição do ar :
+0.98 (- 2%)
+Efeito na poluição do trânsito :
+0.9 (- 10%)
+Escolha de transporte R§ :
++15 para transportes públicos / -15 para automóvel
+Escolha de transporte R§§ :
++15 para transportes públicos / -15 para automóvel
+Escolha de transporte R§§§ :
++25 para transportes públicos / -25 para automóvel

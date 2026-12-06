@@ -1,0 +1,13 @@
+Kommunalt program som uppmuntrar återvinning av gamla däck.  Minskar föroreningarna och den fula användningen som gungor eller tuggleksaker för hundar.
+Månadskostnad : 20 § + 0.001 § per invånare  ||  Effekt på avfall : 0.95 (- 5%)  ||  Vattenföroreningar : 0.95 (- 5%)
+Effekter :
+Införandekostnad :
+250 §
+Upphävandekostnad :
+100 §
+Månadskostnad :
+20 § + 0.001 § per invånare
+Effekt på avfall :
+0.95 (- 5%)
+Vattenföroreningar :
+0.95 (- 5%) 

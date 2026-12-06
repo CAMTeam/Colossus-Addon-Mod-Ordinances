@@ -1,0 +1,19 @@
+Program care crește veniturile orașului și îi descurajează pe simi să folosească mașina, instalând parcometre în diverse zone.
+Venit lunar : 0 § + 0.015 § pe locuitor  ||  Efect asupra poluării din trafic : 1.05 (+ 5%)  ||  Alegerea transportului R§ : +5 pentru transport public / -5 pentru mașini  ||  Alegerea transportului R§§ : +5 pentru transport public / -5 pentru mașini  ||  Alegerea transportului R§§§ : +5 pentru transport public / -5 pentru mașini  ||  Popularitatea primarului : -10
+Efecte :
+Cost de adoptare :
+150 §
+Cost de abrogare :
+0 §
+Venit lunar :
+0 § + 0.015 § pe locuitor
+Efect asupra poluării din trafic :
+1.05 (+ 5%)
+Alegerea transportului R§ :
++5 pentru transport public / -5 pentru mașini
+Alegerea transportului R§§ :
++5 pentru transport public / -5 pentru mașini
+Alegerea transportului R§§§ :
++5 pentru transport public / -5 pentru mașini
+Popularitatea primarului :
+-10

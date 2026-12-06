@@ -1,0 +1,16 @@
+Dichiara la tua città zona denuclearizzata.  Non si potranno costruire centrali nucleari e quelle esistenti saranno smantellate.  Gli ambientalisti ne saranno entusiasti.
+Costo mensile : 50 § + 0.001 § per abitante  ||  Effetto sulla domanda I-Ag : 1.05 (+ 5%)  ||  Effetto sulla domanda I-Ht : 0.9 (- 10%)  ||  Gradimento del sindaco : +5
+Effetti :
+Costo di attivazione :
+0 §
+Costo di revoca :
+100 §
+Costo mensile :
+50 § + 0.001 § per abitante
+Effetto sulla domanda I-Ag :
+1.05 (+ 5%)
+Effetto sulla domanda I-Ht :
+0.9 (- 10%)
+Gradimento del sindaco :
++5
+Centrali nucleari non disponibili

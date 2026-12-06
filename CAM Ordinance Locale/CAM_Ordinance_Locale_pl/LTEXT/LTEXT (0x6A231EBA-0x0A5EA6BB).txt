@@ -1,0 +1,15 @@
+Wspierany i nadzorowany przez miasto montaż czujników dymu w każdym budynku.  Zwiększa skuteczność straży pożarnej.
+Koszt miesięczny : 0 § + 0.002 § na mieszkańca  ||  Wpływ na palność : 0.5 (- 50%)  ||  Wzrost wskaźnika zdrowia : 102 (+ 2%)  ||  Wpływ na popyt I-M : 1.02 (+ 2%)
+Efekty :
+Koszt wprowadzenia :
+150 §
+Koszt uchylenia :
+25 §
+Koszt miesięczny :
+0 § + 0.002 § na mieszkańca
+Wpływ na palność :
+0.5 (- 50%)
+Wzrost wskaźnika zdrowia :
+102 (+ 2%)
+Wpływ na popyt I-M :
+1.02 (+ 2%)

@@ -1,0 +1,15 @@
+Narzucony przez miasto program ograniczający odpady papierowe firm.  Zmniejsza ilość śmieci.
+Koszt miesięczny : 20 § + 0.0035 § na mieszkańca  ||  Wpływ na ilość śmieci : 0.85 (- 15%)  ||  Wpływ na popyt Co§§ : 0.99 (- 1%)  ||  Wpływ na popyt Co§§§ : 0.99 (- 1%)
+Efekty :
+Koszt wprowadzenia :
+250 §
+Koszt uchylenia :
+50 §
+Koszt miesięczny :
+20 § + 0.0035 § na mieszkańca
+Wpływ na ilość śmieci :
+0.85 (- 15%)
+Wpływ na popyt Co§§ :
+0.99 (- 1%)
+Wpływ na popyt Co§§§ :
+0.99 (- 1%)

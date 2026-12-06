@@ -1,0 +1,13 @@
+Program som finansierar HLR-utbildning för invånarna; kan förbättra simmarnas hälsa och välbefinnande.
+Månadskostnad : 50 § + 0.005 § per invånare  ||  Ökning av hälsokvot : 150 (+ 50%)  ||  Ökning av utbildningskvot : 110 (+ 10%)
+Effekter :
+Införandekostnad :
+10 §
+Upphävandekostnad :
+10 §
+Månadskostnad :
+50 § + 0.005 § per invånare
+Ökning av hälsokvot :
+150 (+ 50%)
+Ökning av utbildningskvot :
+110 (+ 10%)

@@ -1,0 +1,13 @@
+Áætlun sem fjármagnar námskeið í endurlífgun fyrir íbúa; getur bætt heilsu og vellíðan simmanna.
+Mánaðarlegur kostnaður : 50 § + 0.005 § á íbúa  ||  Hækkun heilsuvísitölu : 150 (+ 50%)  ||  Hækkun menntunarvísitölu : 110 (+ 10%)
+Áhrif :
+Kostnaður við setningu :
+10 §
+Kostnaður við afnám :
+10 §
+Mánaðarlegur kostnaður :
+50 § + 0.005 § á íbúa
+Hækkun heilsuvísitölu :
+150 (+ 50%)
+Hækkun menntunarvísitölu :
+110 (+ 10%)

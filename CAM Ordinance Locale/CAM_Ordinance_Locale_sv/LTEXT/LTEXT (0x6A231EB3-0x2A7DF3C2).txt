@@ -1,0 +1,18 @@
+Kampanj som ökar stadens anslag till bibliotek och skolor.  Förstärker dessa institutioners inverkan på simmarnas utbildning.
+Månadskostnad : 150 § + 0.005 § per 1 § anslag till bibliotek  ||  Ökning av utbildningskvot : 115 (+ 15%)  ||  Minskning av utbildningskvot : 200 (+100%)  ||  Effekt på skolkapacitet : 115 (+ 15%)  ||  Effekt % på skolornas täckningsradie : 115 (+ 15%)
+Effekter :
+Införandekostnad :
+150 §
+Upphävandekostnad :
+50 §
+Månadskostnad :
+150 § + 0.005 § per 1 § anslag till bibliotek
+Ökning av utbildningskvot :
+115 (+ 15%)
+Minskning av utbildningskvot :
+200 (+100%)
+Effekt på skolkapacitet :
+115 (+ 15%)
+Effekt % på skolornas täckningsradie :
+115 (+ 15%)
+

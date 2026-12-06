@@ -1,0 +1,14 @@
+Von der Stadt finanziertes Programm zur Erfassung der Gasemissionen städtischer Deponien.  Verringert die Luftverschmutzung durch Deponien.
+Monatliche Kosten : 20 § + 0.001 § pro Einwohner  ||  Auswirkung auf Luftverschmutzung : 0.95 (- 5%)  ||  Deponie und Gaskraftwerk erforderlich
+Auswirkungen :
+Einführungskosten :
+200 §
+Aufhebungskosten :
+50 §
+Monatliche Kosten :
+20 § + 0.001 § pro Einwohner
+Auswirkung auf Luftverschmutzung :
+0.95 (- 5%)
+Deponie erforderlich
+Gaskraftwerk erforderlich
+

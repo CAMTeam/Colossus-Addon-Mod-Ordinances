@@ -1,0 +1,19 @@
+Program finanțat de oraș pentru economisirea energiei.  Reduce consumul de electricitate în tot orașul.
+Cost lunar : 0 § + 0.005 § pe locuitor  ||  Reducerea consumului de energie : 0.75 (- 25%)  ||  Efect asupra cererii I-D : 0.98 (- 2%)  ||  Efect asupra cererii I-M : 0.98 (- 2%)  ||  Efect asupra cererii I-Ht : 1.02 (+ 2%)  ||  Popularitatea primarului : -2
+Efecte :
+Cost de adoptare :
+1000 §
+Cost de abrogare :
+150 §
+Cost lunar :
+0 § + 0.005 § pe locuitor
+Reducerea consumului de energie :
+0.75 (- 25%)
+Efect asupra cererii I-D :
+0.98 (- 2%)
+Efect asupra cererii I-M :
+0.98 (- 2%)
+Efect asupra cererii I-Ht :
+1.02 (+ 2%)
+Popularitatea primarului :
+-2

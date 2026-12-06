@@ -1,0 +1,19 @@
+Program, ktorý zvyšuje príjmy mesta a odrádza simov od jazdy autom vďaka parkovacím automatom v rôznych oblastiach.
+Mesačný príjem : 0 § + 0.015 § na obyvateľa  ||  Vplyv na výfukové plyny : 1.05 (+ 5%)  ||  Voľba dopravy R§ : +5 pre hromadnú dopravu / -5 pre autá  ||  Voľba dopravy R§§ : +5 pre hromadnú dopravu / -5 pre autá  ||  Voľba dopravy R§§§ : +5 pre hromadnú dopravu / -5 pre autá  ||  Obľúbenosť starostu : -10
+Účinky :
+Náklady na zavedenie :
+150 §
+Náklady na zrušenie :
+0 §
+Mesačný príjem :
+0 § + 0.015 § na obyvateľa
+Vplyv na výfukové plyny :
+1.05 (+ 5%)
+Voľba dopravy R§ :
++5 pre hromadnú dopravu / -5 pre autá
+Voľba dopravy R§§ :
++5 pre hromadnú dopravu / -5 pre autá
+Voľba dopravy R§§§ :
++5 pre hromadnú dopravu / -5 pre autá
+Obľúbenosť starostu :
+-10

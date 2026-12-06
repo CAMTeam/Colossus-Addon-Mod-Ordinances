@@ -1,0 +1,19 @@
+Narzucona przez miasto godzina policyjna dla młodzieży.  Skrajny środek ograniczania przestępczości.
+Koszt miesięczny : 250 § + 0.004 § na mieszkańca  ||  Wpływ na palność : 1.1 (+ 10%)  ||  Wzrost wskaźnika wykształcenia : 90 (- 10%)  ||  Wpływ na pojemność służby zdrowia : 90 (- 10%)  ||  Wpływ na przestępczość : 0.35 (- 65%)  ||  Popularność burmistrza : -20
+Efekty :
+Koszt wprowadzenia :
+1000 §
+Koszt uchylenia :
+150 §
+Koszt miesięczny :
+250 § + 0.004 § na mieszkańca
+Wpływ na palność :
+1.1 (+ 10%)
+Wzrost wskaźnika wykształcenia :
+90 (- 10%)
+Wpływ na pojemność służby zdrowia :
+90 (- 10%)
+Wpływ na przestępczość :
+0.35 (- 65%)
+Popularność burmistrza :
+-20

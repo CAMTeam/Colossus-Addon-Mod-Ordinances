@@ -1,0 +1,15 @@
+Door de stad ondersteunde en gecontroleerde installatie van rookmelders in elk gebouw.  Verhoogt de effectiviteit van je brandweer.
+Maandelijkse kosten : 0 § + 0.002 § per inwoner  ||  Effect op brandbaarheid : 0.5 (- 50%)  ||  Stijging gezondheidsquotiënt : 102 (+ 2%)  ||  Effect op I-M-vraag : 1.02 (+ 2%)
+Effecten :
+Invoeringskosten :
+150 §
+Intrekkingskosten :
+25 §
+Maandelijkse kosten :
+0 § + 0.002 § per inwoner
+Effect op brandbaarheid :
+0.5 (- 50%)
+Stijging gezondheidsquotiënt :
+102 (+ 2%)
+Effect op I-M-vraag :
+1.02 (+ 2%)

@@ -1,0 +1,26 @@
+Door de stad opgelegd programma met normen voor schone lucht en schoon water voor de industrie.  Vermindert lucht- en watervervuiling, maar heeft invloed op de vraag naar industrie.
+Maandelijkse kosten : 200 § + 0.008 § per inwoner  ||  Effect op luchtvervuiling : 0.8 (- 20%)  ||  Effect op verkeersuitstoot : 0.60 (-40%)  ||  Watervervuiling : 50 (- 50%)  ||  Effect op I-D-vraag : 0.85 (- 15%)  ||  Effect op I-Ht-vraag : 1.05 (+ 5%)  ||  R§ & R§§ & R§§§-vervoerskeuze : -5 voor auto's
+Effecten :
+Invoeringskosten :
+500 §
+Intrekkingskosten :
+350 §
+Maandelijkse kosten :
+200 § + 0.008 § per inwoner
+Effect op luchtvervuiling :
+0.8 (- 20%)
+Effect op verkeersuitstoot :
+0.60 (-40%)
+Watervervuiling :
+50 (- 50%)
+Effect op I-D-vraag :
+0.85 (- 15%)
+Effect op I-Ht-vraag :
+1.05 (+ 5%)
+R§-vervoerskeuze :
+-5 voor auto's
+R§§-vervoerskeuze :
+-5 voor auto's
+R§§§-vervoerskeuze :
+-5 voor auto's
+

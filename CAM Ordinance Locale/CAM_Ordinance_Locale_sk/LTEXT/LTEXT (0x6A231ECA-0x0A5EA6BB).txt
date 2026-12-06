@@ -1,0 +1,15 @@
+Inštalácia dymových hlásičov do všetkých budov s podporou a pod dohľadom mesta.  Zvyšuje účinnosť hasičských staníc.
+Mesačné náklady : 0 § + 0.002 § na obyvateľa  ||  Vplyv na horľavosť : 0.5 (- 50%)  ||  Zvýšenie ukazovateľa zdravia : 102 (+ 2%)  ||  Vplyv na dopyt I-M : 1.02 (+ 2%)
+Účinky :
+Náklady na zavedenie :
+150 §
+Náklady na zrušenie :
+25 §
+Mesačné náklady :
+0 § + 0.002 § na obyvateľa
+Vplyv na horľavosť :
+0.5 (- 50%)
+Zvýšenie ukazovateľa zdravia :
+102 (+ 2%)
+Vplyv na dopyt I-M :
+1.02 (+ 2%)

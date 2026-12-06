@@ -1,0 +1,21 @@
+Programma finanziato dal comune per promuovere il risparmio dell'acqua.  Riduce i consumi d'acqua in tutta la città e quindi il carico sulla rete idrica.
+Costo mensile : 50 § + 0.005 § per abitante  ||  Riduzione del consumo d'acqua : 0.75 (- 25%)  ||  Effetto sulla domanda I-Ag : 0.95 (- 5%)  ||  Effetto sulla domanda I-D : 0.98 (- 2%)  ||  Effetto sulla domanda I-M : 0.98 (- 2%)  ||  Effetto sulla domanda I-Ht : 1.02 (+ 2%)  ||  Gradimento del sindaco : -2
+Effetti :
+Costo di attivazione :
+1000 §
+Costo di revoca :
+150 §
+Costo mensile :
+50 § + 0.005 § per abitante
+Riduzione del consumo d'acqua :
+0.75 (- 25%)
+Effetto sulla domanda I-Ag :
+0.95 (- 5%)
+Effetto sulla domanda I-D :
+0.98 (- 2%)
+Effetto sulla domanda I-M :
+0.98 (- 2%)
+Effetto sulla domanda I-Ht :
+1.02 (+ 2%)
+Gradimento del sindaco :
+-2

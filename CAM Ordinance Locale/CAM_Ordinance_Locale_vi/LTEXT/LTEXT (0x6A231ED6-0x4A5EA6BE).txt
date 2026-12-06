@@ -1,0 +1,14 @@
+Chương trình do thành phố tài trợ nhằm đưa thể thao đến với thanh thiếu niên.  Giúp giảm tội phạm và tăng hiệu quả của trường học.
+Chi phí hằng tháng : 100 § + 0.003 § cho mỗi 1 § ngân sách công viên  ||  Ảnh hưởng đến tội phạm : 0.85 (- 15%)  ||  Tăng chỉ số giáo dục : 103 (+ 3%)  ||  Cần công viên
+Hiệu ứng :
+Chi phí ban hành :
+200 §
+Chi phí bãi bỏ :
+50 §
+Chi phí hằng tháng :
+100 § + 0.003 § cho mỗi 1 § ngân sách công viên
+Ảnh hưởng đến tội phạm :
+0.85 (- 15%)
+Tăng chỉ số giáo dục :
+103 (+ 3%)
+Cần công viên

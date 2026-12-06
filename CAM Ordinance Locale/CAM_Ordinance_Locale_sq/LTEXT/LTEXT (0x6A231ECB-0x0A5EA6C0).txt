@@ -1,0 +1,17 @@
+Program i financuar nga qyteti për uljen e gazeve të shkarkimit të makinave.  Ul ndotjen e ajrit në qytetet me trafik të rënduar.
+Kostoja mujore : 50 § + 0.004 § për banor  ||  Efekti në ndotjen e ajrit : 0.95 (- 5%)  ||  Efekti në ndotjen nga trafiku : 0.9 (-10%)  ||  Rritja e treguesit të shëndetit : 102 (+ 2%)  ||  Popullariteti i kryetarit : +2
+Efektet :
+Kostoja e miratimit :
+200 §
+Kostoja e shfuqizimit :
+100 §
+Kostoja mujore :
+50 § + 0.004 § për banor
+Efekti në ndotjen e ajrit :
+0.95 (- 5%)
+Efekti në ndotjen nga trafiku :
+0.9 (-10%)
+Rritja e treguesit të shëndetit :
+102 (+ 2%)
+Popullariteti i kryetarit :
++2

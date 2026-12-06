@@ -1,0 +1,21 @@
+Kaupungin rahoittama ohjelma veden säästämisen edistämiseksi.  Vähentää vedenkulutusta koko kaupungissa ja siten vesijärjestelmän kuormitusta.
+Kuukausikustannus : 50 § + 0.005 § asukasta kohden  ||  Vedenkulutuksen väheneminen : 0.75 (- 25%)  ||  Vaikutus I-Ag-kysyntään : 0.95 (- 5%)  ||  Vaikutus I-D-kysyntään : 0.98 (- 2%)  ||  Vaikutus I-M-kysyntään : 0.98 (- 2%)  ||  Vaikutus I-Ht-kysyntään : 1.02 (+ 2%)  ||  Pormestarin suosio : -2
+Vaikutukset :
+Käyttöönottokustannus :
+1000 §
+Kumoamiskustannus :
+150 §
+Kuukausikustannus :
+50 § + 0.005 § asukasta kohden
+Vedenkulutuksen väheneminen :
+0.75 (- 25%)
+Vaikutus I-Ag-kysyntään :
+0.95 (- 5%)
+Vaikutus I-D-kysyntään :
+0.98 (- 2%)
+Vaikutus I-M-kysyntään :
+0.98 (- 2%)
+Vaikutus I-Ht-kysyntään :
+1.02 (+ 2%)
+Pormestarin suosio :
+-2

@@ -1,0 +1,21 @@
+Byfinansieret program, der fremmer vandbesparelse.  Mindsker vandforbruget i hele byen og dermed belastningen af vandforsyningen.
+Månedlig udgift : 50 § + 0.005 § pr. indbygger  ||  Mindre vandforbrug : 0.75 (- 25%)  ||  Virkning på I-Ag-efterspørgsel : 0.95 (- 5%)  ||  Virkning på I-D-efterspørgsel : 0.98 (- 2%)  ||  Virkning på I-M-efterspørgsel : 0.98 (- 2%)  ||  Virkning på I-Ht-efterspørgsel : 1.02 (+ 2%)  ||  Borgmesterens popularitet : -2
+Virkninger :
+Indførelsesomkostning :
+1000 §
+Ophævelsesomkostning :
+150 §
+Månedlig udgift :
+50 § + 0.005 § pr. indbygger
+Mindre vandforbrug :
+0.75 (- 25%)
+Virkning på I-Ag-efterspørgsel :
+0.95 (- 5%)
+Virkning på I-D-efterspørgsel :
+0.98 (- 2%)
+Virkning på I-M-efterspørgsel :
+0.98 (- 2%)
+Virkning på I-Ht-efterspørgsel :
+1.02 (+ 2%)
+Borgmesterens popularitet :
+-2

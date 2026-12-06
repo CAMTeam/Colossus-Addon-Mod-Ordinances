@@ -1,0 +1,15 @@
+Programma imposto dal comune che limita i rifiuti di carta prodotti dalle aziende.  Riduce la quantità di rifiuti prodotti.
+Costo mensile : 20 § + 0.0035 § per abitante  ||  Effetto sui rifiuti : 0.85 (- 15%)  ||  Effetto sulla domanda Co§§ : 0.99 (- 1%)  ||  Effetto sulla domanda Co§§§ : 0.99 (- 1%)
+Effetti :
+Costo di attivazione :
+250 §
+Costo di revoca :
+50 §
+Costo mensile :
+20 § + 0.0035 § per abitante
+Effetto sui rifiuti :
+0.85 (- 15%)
+Effetto sulla domanda Co§§ :
+0.99 (- 1%)
+Effetto sulla domanda Co§§§ :
+0.99 (- 1%)

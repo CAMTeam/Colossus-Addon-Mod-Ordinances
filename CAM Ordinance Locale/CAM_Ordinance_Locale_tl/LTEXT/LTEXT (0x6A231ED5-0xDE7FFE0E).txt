@@ -1,0 +1,19 @@
+Programang nagpapataas ng kita ng lungsod at humihikayat sa mga Sim na huwag gumamit ng sasakyan, sa pamamagitan ng mga parking meter sa iba't ibang lugar.
+Buwanang kita : 0 § + 0.015 § bawat tao  ||  Epekto sa usok ng trapiko : 1.05 (+ 5%)  ||  Pagpili ng transportasyon ng R§ : +5 para sa pampublikong sasakyan / -5 para sa kotse  ||  Pagpili ng transportasyon ng R§§ : +5 para sa pampublikong sasakyan / -5 para sa kotse  ||  Pagpili ng transportasyon ng R§§§ : +5 para sa pampublikong sasakyan / -5 para sa kotse  ||  Popularidad ng alkalde : -10
+Mga epekto :
+Gastos sa pagpapatupad :
+150 §
+Gastos sa pagbawi :
+0 §
+Buwanang kita :
+0 § + 0.015 § bawat tao
+Epekto sa usok ng trapiko :
+1.05 (+ 5%)
+Pagpili ng transportasyon ng R§ :
++5 para sa pampublikong sasakyan / -5 para sa kotse
+Pagpili ng transportasyon ng R§§ :
++5 para sa pampublikong sasakyan / -5 para sa kotse
+Pagpili ng transportasyon ng R§§§ :
++5 para sa pampublikong sasakyan / -5 para sa kotse
+Popularidad ng alkalde :
+-10

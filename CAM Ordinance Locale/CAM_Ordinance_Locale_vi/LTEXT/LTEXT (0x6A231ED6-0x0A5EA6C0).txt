@@ -1,0 +1,17 @@
+Chương trình do thành phố tài trợ nhằm giảm khí thải của ô tô.  Giảm ô nhiễm không khí ở các thành phố tắc nghẽn.
+Chi phí hằng tháng : 50 § + 0.004 § mỗi người  ||  Ảnh hưởng đến ô nhiễm không khí : 0.95 (- 5%)  ||  Ảnh hưởng đến khí thải giao thông : 0.9 (-10%)  ||  Tăng chỉ số sức khỏe : 102 (+ 2%)  ||  Mức tín nhiệm thị trưởng : +2
+Hiệu ứng :
+Chi phí ban hành :
+200 §
+Chi phí bãi bỏ :
+100 §
+Chi phí hằng tháng :
+50 § + 0.004 § mỗi người
+Ảnh hưởng đến ô nhiễm không khí :
+0.95 (- 5%)
+Ảnh hưởng đến khí thải giao thông :
+0.9 (-10%)
+Tăng chỉ số sức khỏe :
+102 (+ 2%)
+Mức tín nhiệm thị trưởng :
++2

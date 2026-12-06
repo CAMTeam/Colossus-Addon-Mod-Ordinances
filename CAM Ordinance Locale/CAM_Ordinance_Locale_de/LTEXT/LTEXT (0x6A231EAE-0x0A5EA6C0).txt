@@ -1,0 +1,17 @@
+Von der Stadt finanziertes Programm zur Senkung der Abgasemissionen von Autos.  Senkt die Luftverschmutzung in stark verstopften Städten.
+Monatliche Kosten : 50 § + 0.004 § pro Einwohner  ||  Auswirkung auf Luftverschmutzung : 0.95 (- 5%)  ||  Auswirkung auf Verkehrsabgase : 0.9 (-10%)  ||  Anstieg des Gesundheitsquotienten : 102 (+ 2%)  ||  Beliebtheit des Bürgermeisters : +2
+Auswirkungen :
+Einführungskosten :
+200 §
+Aufhebungskosten :
+100 §
+Monatliche Kosten :
+50 § + 0.004 § pro Einwohner
+Auswirkung auf Luftverschmutzung :
+0.95 (- 5%)
+Auswirkung auf Verkehrsabgase :
+0.9 (-10%)
+Anstieg des Gesundheitsquotienten :
+102 (+ 2%)
+Beliebtheit des Bürgermeisters :
++2

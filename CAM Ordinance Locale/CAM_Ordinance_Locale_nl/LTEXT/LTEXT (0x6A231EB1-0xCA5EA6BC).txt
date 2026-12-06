@@ -1,0 +1,19 @@
+Door de stad gefinancierd programma om energie te besparen.  Vermindert het stroomverbruik in de hele stad.
+Maandelijkse kosten : 0 § + 0.005 § per inwoner  ||  Vermindering stroomverbruik : 0.75 (- 25%)  ||  Effect op I-D-vraag : 0.98 (- 2%)  ||  Effect op I-M-vraag : 0.98 (- 2%)  ||  Effect op I-Ht-vraag : 1.02 (+ 2%)  ||  Populariteit burgemeester : -2
+Effecten :
+Invoeringskosten :
+1000 §
+Intrekkingskosten :
+150 §
+Maandelijkse kosten :
+0 § + 0.005 § per inwoner
+Vermindering stroomverbruik :
+0.75 (- 25%)
+Effect op I-D-vraag :
+0.98 (- 2%)
+Effect op I-M-vraag :
+0.98 (- 2%)
+Effect op I-Ht-vraag :
+1.02 (+ 2%)
+Populariteit burgemeester :
+-2

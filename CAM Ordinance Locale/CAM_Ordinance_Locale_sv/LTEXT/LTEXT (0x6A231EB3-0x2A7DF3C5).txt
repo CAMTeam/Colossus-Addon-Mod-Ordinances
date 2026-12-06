@@ -1,0 +1,21 @@
+Stadsfinansierat program som främjar vattenbesparing.  Minskar vattenförbrukningen i hela staden och därmed belastningen på vattennätet.
+Månadskostnad : 50 § + 0.005 § per invånare  ||  Minskad vattenförbrukning : 0.75 (- 25%)  ||  Effekt på I-Ag-efterfrågan : 0.95 (- 5%)  ||  Effekt på I-D-efterfrågan : 0.98 (- 2%)  ||  Effekt på I-M-efterfrågan : 0.98 (- 2%)  ||  Effekt på I-Ht-efterfrågan : 1.02 (+ 2%)  ||  Borgmästarens popularitet : -2
+Effekter :
+Införandekostnad :
+1000 §
+Upphävandekostnad :
+150 §
+Månadskostnad :
+50 § + 0.005 § per invånare
+Minskad vattenförbrukning :
+0.75 (- 25%)
+Effekt på I-Ag-efterfrågan :
+0.95 (- 5%)
+Effekt på I-D-efterfrågan :
+0.98 (- 2%)
+Effekt på I-M-efterfrågan :
+0.98 (- 2%)
+Effekt på I-Ht-efterfrågan :
+1.02 (+ 2%)
+Borgmästarens popularitet :
+-2

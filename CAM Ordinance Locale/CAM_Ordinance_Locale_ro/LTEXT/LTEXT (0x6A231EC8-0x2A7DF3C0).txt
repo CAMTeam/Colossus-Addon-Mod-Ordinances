@@ -1,0 +1,18 @@
+Program finanțat de oraș care oferă îngrijire medicală celor nevoiași.  Îmbunătățește sănătatea celor mai nevoiași simi.
+Cost lunar : 150 § + 0.005 § la fiecare 1 § din fondurile pentru clinici  ||  Creșterea indicelui de sănătate : 115 (+ 15%)  ||  Scăderea indicelui de sănătate : 200 (+100%)  ||  Efect asupra capacității sanitare : 115 (+ 15%)  ||  Efect asupra razei de acoperire sanitare : 115 (+ 15%)
+Efecte :
+Cost de adoptare :
+150 §
+Cost de abrogare :
+50 §
+Cost lunar :
+150 § + 0.005 § la fiecare 1 § din fondurile pentru clinici
+Creșterea indicelui de sănătate :
+115 (+ 15%)
+Scăderea indicelui de sănătate :
+200 (+100%)
+Efect asupra capacității sanitare :
+115 (+ 15%)
+Efect asupra razei de acoperire sanitare :
+115 (+ 15%)
+

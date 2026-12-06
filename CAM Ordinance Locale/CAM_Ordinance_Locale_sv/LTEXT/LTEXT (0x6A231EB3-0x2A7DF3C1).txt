@@ -1,0 +1,16 @@
+Förklarar din stad som kärnkraftsfri zon.  Inga kärnkraftverk kan byggas och befintliga verk avvecklas.  Miljöaktivisterna älskar det.
+Månadskostnad : 50 § + 0.001 § per invånare  ||  Effekt på I-Ag-efterfrågan : 1.05 (+ 5%)  ||  Effekt på I-Ht-efterfrågan : 0.9 (- 10%)  ||  Borgmästarens popularitet : +5
+Effekter :
+Införandekostnad :
+0 §
+Upphävandekostnad :
+100 §
+Månadskostnad :
+50 § + 0.001 § per invånare
+Effekt på I-Ag-efterfrågan :
+1.05 (+ 5%)
+Effekt på I-Ht-efterfrågan :
+0.9 (- 10%)
+Borgmästarens popularitet :
++5
+Kärnkraftverk ej tillgängliga

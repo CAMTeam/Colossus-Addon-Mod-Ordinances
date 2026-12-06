@@ -1,0 +1,26 @@
+Sanayiye temiz hava ve su standartları getiren, şehrin zorunlu kıldığı program.  Hava ve su kirliliğini azaltır, ancak sanayi talebini etkiler.
+Aylık maliyet : 200 § + kişi başına 0.008 §  ||  Hava kirliliğine etkisi : 0.8 (- 20%)  ||  Trafik kaynaklı kirliliğe etkisi : 0.60 (-40%)  ||  Su kirliliği : 50 (- 50%)  ||  I-D talebine etkisi : 0.85 (- 15%)  ||  I-Ht talebine etkisi : 1.05 (+ 5%)  ||  R§ & R§§ & R§§§ ulaşım tercihi : araba için -5
+Etkiler :
+Yürürlüğe koyma maliyeti :
+500 §
+Kaldırma maliyeti :
+350 §
+Aylık maliyet :
+200 § + kişi başına 0.008 §
+Hava kirliliğine etkisi :
+0.8 (- 20%)
+Trafik kaynaklı kirliliğe etkisi :
+0.60 (-40%)
+Su kirliliği :
+50 (- 50%)
+I-D talebine etkisi :
+0.85 (- 15%)
+I-Ht talebine etkisi :
+1.05 (+ 5%)
+R§ ulaşım tercihi :
+araba için -5
+R§§ ulaşım tercihi :
+araba için -5
+R§§§ ulaşım tercihi :
+araba için -5
+

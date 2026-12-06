@@ -1,0 +1,15 @@
+Lắp đặt đầu báo khói trong mọi tòa nhà với sự hỗ trợ và giám sát của thành phố.  Tăng hiệu quả của các trạm cứu hỏa.
+Chi phí hằng tháng : 0 § + 0.002 § mỗi người  ||  Ảnh hưởng đến nguy cơ cháy : 0.5 (- 50%)  ||  Tăng chỉ số sức khỏe : 102 (+ 2%)  ||  Ảnh hưởng đến nhu cầu I-M : 1.02 (+ 2%)
+Hiệu ứng :
+Chi phí ban hành :
+150 §
+Chi phí bãi bỏ :
+25 §
+Chi phí hằng tháng :
+0 § + 0.002 § mỗi người
+Ảnh hưởng đến nguy cơ cháy :
+0.5 (- 50%)
+Tăng chỉ số sức khỏe :
+102 (+ 2%)
+Ảnh hưởng đến nhu cầu I-M :
+1.02 (+ 2%)

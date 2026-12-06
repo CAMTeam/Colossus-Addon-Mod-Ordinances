@@ -1,0 +1,14 @@
+Program finanțat de oraș pentru captarea gazelor emise de gropile de gunoi.  Reduce poluarea aerului cauzată de gropile de gunoi.
+Cost lunar : 20 § + 0.001 § pe locuitor  ||  Efect asupra poluării aerului : 0.95 (- 5%)  ||  Necesită groapă de gunoi și centrală pe gaz
+Efecte :
+Cost de adoptare :
+200 §
+Cost de abrogare :
+50 §
+Cost lunar :
+20 § + 0.001 § pe locuitor
+Efect asupra poluării aerului :
+0.95 (- 5%)
+Necesită groapă de gunoi
+Necesită centrală pe gaz
+

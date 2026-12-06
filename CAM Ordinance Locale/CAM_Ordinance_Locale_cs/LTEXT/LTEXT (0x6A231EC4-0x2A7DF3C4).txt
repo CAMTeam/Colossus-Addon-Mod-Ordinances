@@ -1,0 +1,15 @@
+Propagační kampaň na podporu cestovního ruchu.  Obchody tuto investici oceňují.
+Měsíční náklady : 250 § + 0.01 § za každých 1 § financování na památky  ||  Vliv na poptávku Cs§ : 1.05 (+ 5%)  ||  Vliv na poptávku Cs§§ : 1.05 (+ 5%)  ||  Vliv na poptávku Cs§§§ : 1.05 (+ 5%)
+Účinky :
+Náklady na zavedení :
+200 §
+Náklady na zrušení :
+50 §
+Měsíční náklady :
+250 § + 0.01 § za každých 1 § financování na památky
+Vliv na poptávku Cs§ :
+1.05 (+ 5%)
+Vliv na poptávku Cs§§ :
+1.05 (+ 5%)
+Vliv na poptávku Cs§§§ :
+1.05 (+ 5%)

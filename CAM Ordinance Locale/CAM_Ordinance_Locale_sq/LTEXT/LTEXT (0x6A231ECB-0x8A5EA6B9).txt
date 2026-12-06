@@ -1,0 +1,19 @@
+Ndalim daljeje për të rinjtë i vendosur nga qyteti.  Një masë ekstreme për uljen e krimit.
+Kostoja mujore : 250 § + 0.004 § për banor  ||  Efekti në rrezikun nga zjarri : 1.1 (+ 10%)  ||  Rritja e treguesit të arsimit : 90 (- 10%)  ||  Efekti në kapacitetin shëndetësor : 90 (- 10%)  ||  Efekti në krim : 0.35 (- 65%)  ||  Popullariteti i kryetarit : -20
+Efektet :
+Kostoja e miratimit :
+1000 §
+Kostoja e shfuqizimit :
+150 §
+Kostoja mujore :
+250 § + 0.004 § për banor
+Efekti në rrezikun nga zjarri :
+1.1 (+ 10%)
+Rritja e treguesit të arsimit :
+90 (- 10%)
+Efekti në kapacitetin shëndetësor :
+90 (- 10%)
+Efekti në krim :
+0.35 (- 65%)
+Popullariteti i kryetarit :
+-20

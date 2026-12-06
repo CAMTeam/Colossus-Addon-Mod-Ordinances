@@ -1,0 +1,21 @@
+Áætlun sem borgin fjármagnar til að hvetja til vatnssparnaðar.  Dregur úr vatnsnotkun í allri borginni og þar með álagi á vatnsveituna.
+Mánaðarlegur kostnaður : 50 § + 0.005 § á íbúa  ||  Minni vatnsnotkun : 0.75 (- 25%)  ||  Áhrif á I-Ag-eftirspurn : 0.95 (- 5%)  ||  Áhrif á I-D-eftirspurn : 0.98 (- 2%)  ||  Áhrif á I-M-eftirspurn : 0.98 (- 2%)  ||  Áhrif á I-Ht-eftirspurn : 1.02 (+ 2%)  ||  Vinsældir borgarstjóra : -2
+Áhrif :
+Kostnaður við setningu :
+1000 §
+Kostnaður við afnám :
+150 §
+Mánaðarlegur kostnaður :
+50 § + 0.005 § á íbúa
+Minni vatnsnotkun :
+0.75 (- 25%)
+Áhrif á I-Ag-eftirspurn :
+0.95 (- 5%)
+Áhrif á I-D-eftirspurn :
+0.98 (- 2%)
+Áhrif á I-M-eftirspurn :
+0.98 (- 2%)
+Áhrif á I-Ht-eftirspurn :
+1.02 (+ 2%)
+Vinsældir borgarstjóra :
+-2

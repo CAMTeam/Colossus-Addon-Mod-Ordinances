@@ -1,0 +1,15 @@
+Program som byen pålegger for å begrense bedriftenes papiravfall.  Reduserer mengden avfall.
+Månedlig kostnad : 20 § + 0.0035 § per innbygger  ||  Virkning på avfall : 0.85 (- 15%)  ||  Virkning på Co§§-etterspørsel : 0.99 (- 1%)  ||  Virkning på Co§§§-etterspørsel : 0.99 (- 1%)
+Virkninger :
+Innføringskostnad :
+250 §
+Opphevingskostnad :
+50 §
+Månedlig kostnad :
+20 § + 0.0035 § per innbygger
+Virkning på avfall :
+0.85 (- 15%)
+Virkning på Co§§-etterspørsel :
+0.99 (- 1%)
+Virkning på Co§§§-etterspørsel :
+0.99 (- 1%)

@@ -1,0 +1,21 @@
+Programa financiado pela prefeitura para incentivar a economia de água.  Reduz o consumo de água em toda a cidade e, portanto, a carga sobre a rede de abastecimento.
+Custo mensal : 50 § + 0.005 § por habitante  ||  Redução do consumo de água : 0.75 (- 25%)  ||  Efeito na demanda I-Ag : 0.95 (- 5%)  ||  Efeito na demanda I-D : 0.98 (- 2%)  ||  Efeito na demanda I-M : 0.98 (- 2%)  ||  Efeito na demanda I-Ht : 1.02 (+ 2%)  ||  Popularidade do prefeito : -2
+Efeitos :
+Custo de implantação :
+1000 §
+Custo de revogação :
+150 §
+Custo mensal :
+50 § + 0.005 § por habitante
+Redução do consumo de água :
+0.75 (- 25%)
+Efeito na demanda I-Ag :
+0.95 (- 5%)
+Efeito na demanda I-D :
+0.98 (- 2%)
+Efeito na demanda I-M :
+0.98 (- 2%)
+Efeito na demanda I-Ht :
+1.02 (+ 2%)
+Popularidade do prefeito :
+-2

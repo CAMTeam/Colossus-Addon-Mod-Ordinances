@@ -1,0 +1,13 @@
+Programme qui finance des formations aux gestes de premiers secours pour la population et peut améliorer la santé et le bien-être de vos Sims.
+Coût mensuel : 50 § + 0.005 § par habitant  ||  Hausse du quotient de santé : 150 (+ 50%)  ||  Hausse du QE scolaire : 110 (+ 10%)
+Effets :
+Coût d'adoption :
+10 §
+Coût d'abrogation :
+10 §
+Coût mensuel :
+50 § + 0.005 § par habitant
+Hausse du quotient de santé :
+150 (+ 50%)
+Hausse du QE scolaire :
+110 (+ 10%)

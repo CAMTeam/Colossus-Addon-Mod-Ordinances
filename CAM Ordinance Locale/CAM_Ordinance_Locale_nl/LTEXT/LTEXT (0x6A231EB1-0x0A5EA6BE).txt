@@ -1,0 +1,14 @@
+Door de stad gefinancierd programma om de gasuitstoot van stortplaatsen op te vangen.  Vermindert de luchtvervuiling door stortplaatsen.
+Maandelijkse kosten : 20 § + 0.001 § per inwoner  ||  Effect op luchtvervuiling : 0.95 (- 5%)  ||  Stortplaats en gascentrale vereist
+Effecten :
+Invoeringskosten :
+200 §
+Intrekkingskosten :
+50 §
+Maandelijkse kosten :
+20 § + 0.001 § per inwoner
+Effect op luchtvervuiling :
+0.95 (- 5%)
+Stortplaats vereist
+Gascentrale vereist
+

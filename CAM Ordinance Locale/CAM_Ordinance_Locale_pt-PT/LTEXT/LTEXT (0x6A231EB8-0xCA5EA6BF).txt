@@ -1,0 +1,26 @@
+Programa imposto pela câmara municipal que fixa normas de qualidade do ar e da água para a indústria.  Reduz a poluição do ar e da água, mas afeta a procura industrial.
+Custo mensal : 200 § + 0.008 § por habitante  ||  Efeito na poluição do ar : 0.8 (- 20%)  ||  Efeito na poluição do trânsito : 0.60 (-40%)  ||  Poluição da água : 50 (- 50%)  ||  Efeito na procura I-D : 0.85 (- 15%)  ||  Efeito na procura I-Ht : 1.05 (+ 5%)  ||  Escolha de transporte R§ & R§§ & R§§§ : -5 para automóvel
+Efeitos :
+Custo de aprovação :
+500 §
+Custo de revogação :
+350 §
+Custo mensal :
+200 § + 0.008 § por habitante
+Efeito na poluição do ar :
+0.8 (- 20%)
+Efeito na poluição do trânsito :
+0.60 (-40%)
+Poluição da água :
+50 (- 50%)
+Efeito na procura I-D :
+0.85 (- 15%)
+Efeito na procura I-Ht :
+1.05 (+ 5%)
+Escolha de transporte R§ :
+-5 para automóvel
+Escolha de transporte R§§ :
+-5 para automóvel
+Escolha de transporte R§§§ :
+-5 para automóvel
+

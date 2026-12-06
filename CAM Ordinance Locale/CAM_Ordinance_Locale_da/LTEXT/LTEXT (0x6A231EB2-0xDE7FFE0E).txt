@@ -1,0 +1,19 @@
+Program, der øger byens indtægter og afholder simmerne fra at tage bilen ved at opsætte parkeringsautomater i forskellige områder.
+Månedlig indtægt : 0 § + 0.015 § pr. indbygger  ||  Virkning på trafikforurening : 1.05 (+ 5%)  ||  R§-transportvalg : +5 for kollektiv trafik / -5 for biler  ||  R§§-transportvalg : +5 for kollektiv trafik / -5 for biler  ||  R§§§-transportvalg : +5 for kollektiv trafik / -5 for biler  ||  Borgmesterens popularitet : -10
+Virkninger :
+Indførelsesomkostning :
+150 §
+Ophævelsesomkostning :
+0 §
+Månedlig indtægt :
+0 § + 0.015 § pr. indbygger
+Virkning på trafikforurening :
+1.05 (+ 5%)
+R§-transportvalg :
++5 for kollektiv trafik / -5 for biler
+R§§-transportvalg :
++5 for kollektiv trafik / -5 for biler
+R§§§-transportvalg :
++5 for kollektiv trafik / -5 for biler
+Borgmesterens popularitet :
+-10

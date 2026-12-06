@@ -1,0 +1,19 @@
+Programma finanziato dal comune per promuovere il risparmio energetico.  Riduce i consumi di elettricità in tutta la città.
+Costo mensile : 0 § + 0.005 § per abitante  ||  Riduzione del consumo di elettricità : 0.75 (- 25%)  ||  Effetto sulla domanda I-D : 0.98 (- 2%)  ||  Effetto sulla domanda I-M : 0.98 (- 2%)  ||  Effetto sulla domanda I-Ht : 1.02 (+ 2%)  ||  Gradimento del sindaco : -2
+Effetti :
+Costo di attivazione :
+1000 §
+Costo di revoca :
+150 §
+Costo mensile :
+0 § + 0.005 § per abitante
+Riduzione del consumo di elettricità :
+0.75 (- 25%)
+Effetto sulla domanda I-D :
+0.98 (- 2%)
+Effetto sulla domanda I-M :
+0.98 (- 2%)
+Effetto sulla domanda I-Ht :
+1.02 (+ 2%)
+Gradimento del sindaco :
+-2

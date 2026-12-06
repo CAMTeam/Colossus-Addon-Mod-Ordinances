@@ -1,0 +1,15 @@
+Campaña de promoción para aumentar el turismo.  Los comercios agradecen la inversión.
+Coste mensual : 250 § + 0.01 § por cada 1 § de fondos para los monumentos  ||  Efecto en la demanda Cs§ : 1.05 (+ 5%)  ||  Efecto en la demanda Cs§§ : 1.05 (+ 5%)  ||  Efecto en la demanda Cs§§§ : 1.05 (+ 5%)
+Efectos :
+Coste de aprobación :
+200 §
+Coste de derogación :
+50 §
+Coste mensual :
+250 § + 0.01 § por cada 1 § de fondos para los monumentos
+Efecto en la demanda Cs§ :
+1.05 (+ 5%)
+Efecto en la demanda Cs§§ :
+1.05 (+ 5%)
+Efecto en la demanda Cs§§§ :
+1.05 (+ 5%)

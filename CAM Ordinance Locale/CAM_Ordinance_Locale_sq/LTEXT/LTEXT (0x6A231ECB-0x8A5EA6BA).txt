@@ -1,0 +1,13 @@
+Program i qytetit që nxit riciklimin e gomave të vjetra.  Pakëson ndotjen dhe përdorimin e shëmtuar të tyre si kolovajza për fëmijë ose lodra për qen.
+Kostoja mujore : 20 § + 0.001 § për banor  ||  Efekti në mbeturina : 0.95 (- 5%)  ||  Ndotja e ujit : 0.95 (- 5%)
+Efektet :
+Kostoja e miratimit :
+250 §
+Kostoja e shfuqizimit :
+100 §
+Kostoja mujore :
+20 § + 0.001 § për banor
+Efekti në mbeturina :
+0.95 (- 5%)
+Ndotja e ujit :
+0.95 (- 5%) 

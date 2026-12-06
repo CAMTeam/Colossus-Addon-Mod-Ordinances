@@ -1,0 +1,19 @@
+Útivistarbann ungmenna sem borgin setur.  Öfgafull ráðstöfun til að draga úr glæpum.
+Mánaðarlegur kostnaður : 250 § + 0.004 § á íbúa  ||  Áhrif á eldhættu : 1.1 (+ 10%)  ||  Hækkun menntunarvísitölu : 90 (- 10%)  ||  Áhrif á afkastagetu heilbrigðisþjónustu : 90 (- 10%)  ||  Áhrif á glæpi : 0.35 (- 65%)  ||  Vinsældir borgarstjóra : -20
+Áhrif :
+Kostnaður við setningu :
+1000 §
+Kostnaður við afnám :
+150 §
+Mánaðarlegur kostnaður :
+250 § + 0.004 § á íbúa
+Áhrif á eldhættu :
+1.1 (+ 10%)
+Hækkun menntunarvísitölu :
+90 (- 10%)
+Áhrif á afkastagetu heilbrigðisþjónustu :
+90 (- 10%)
+Áhrif á glæpi :
+0.35 (- 65%)
+Vinsældir borgarstjóra :
+-20

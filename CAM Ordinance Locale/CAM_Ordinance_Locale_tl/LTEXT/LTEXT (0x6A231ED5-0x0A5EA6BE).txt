@@ -1,0 +1,14 @@
+Programang pinopondohan ng lungsod para hulihin ang gas mula sa mga tambakan ng lungsod.  Binabawasan ang polusyon sa hangin mula sa mga tambakan.
+Buwanang gastos : 20 § + 0.001 § bawat tao  ||  Epekto sa polusyon sa hangin : 0.95 (- 5%)  ||  Kailangan ng tambakan at gas power plant
+Mga epekto :
+Gastos sa pagpapatupad :
+200 §
+Gastos sa pagbawi :
+50 §
+Buwanang gastos :
+20 § + 0.001 § bawat tao
+Epekto sa polusyon sa hangin :
+0.95 (- 5%)
+Kailangan ng tambakan
+Kailangan ng gas power plant
+

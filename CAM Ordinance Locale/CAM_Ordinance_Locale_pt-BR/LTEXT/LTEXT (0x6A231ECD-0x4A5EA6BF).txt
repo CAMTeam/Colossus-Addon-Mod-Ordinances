@@ -1,0 +1,13 @@
+Programa que financia cursos de reanimação cardiopulmonar para a população e pode melhorar a saúde e o bem-estar dos seus Sims.
+Custo mensal : 50 § + 0.005 § por habitante  ||  Aumento do quociente de saúde : 150 (+ 50%)  ||  Aumento do QE escolar : 110 (+ 10%)
+Efeitos :
+Custo de implantação :
+10 §
+Custo de revogação :
+10 §
+Custo mensal :
+50 § + 0.005 § por habitante
+Aumento do quociente de saúde :
+150 (+ 50%)
+Aumento do QE escolar :
+110 (+ 10%)

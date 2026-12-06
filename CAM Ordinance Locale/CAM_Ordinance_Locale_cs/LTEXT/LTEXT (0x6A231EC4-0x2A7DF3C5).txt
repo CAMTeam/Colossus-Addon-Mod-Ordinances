@@ -1,0 +1,21 @@
+Městem financovaný program na podporu úspory vody.  Snižuje spotřebu vody v celém městě, a tím i zátěž vodovodní sítě.
+Měsíční náklady : 50 § + 0.005 § na obyvatele  ||  Snížení spotřeby vody : 0.75 (- 25%)  ||  Vliv na poptávku I-Ag : 0.95 (- 5%)  ||  Vliv na poptávku I-D : 0.98 (- 2%)  ||  Vliv na poptávku I-M : 0.98 (- 2%)  ||  Vliv na poptávku I-Ht : 1.02 (+ 2%)  ||  Obliba starosty : -2
+Účinky :
+Náklady na zavedení :
+1000 §
+Náklady na zrušení :
+150 §
+Měsíční náklady :
+50 § + 0.005 § na obyvatele
+Snížení spotřeby vody :
+0.75 (- 25%)
+Vliv na poptávku I-Ag :
+0.95 (- 5%)
+Vliv na poptávku I-D :
+0.98 (- 2%)
+Vliv na poptávku I-M :
+0.98 (- 2%)
+Vliv na poptávku I-Ht :
+1.02 (+ 2%)
+Obliba starosty :
+-2

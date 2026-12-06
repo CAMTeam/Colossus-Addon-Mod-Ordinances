@@ -1,0 +1,26 @@
+Městem nařízený program, který průmyslu stanovuje normy čistoty ovzduší a vody.  Snižuje znečištění ovzduší a vody, ale ovlivní poptávku po průmyslu.
+Měsíční náklady : 200 § + 0.008 § na obyvatele  ||  Vliv na znečištění ovzduší : 0.8 (- 20%)  ||  Vliv na výfukové plyny : 0.60 (-40%)  ||  Znečištění vody : 50 (- 50%)  ||  Vliv na poptávku I-D : 0.85 (- 15%)  ||  Vliv na poptávku I-Ht : 1.05 (+ 5%)  ||  Volba dopravy R§ & R§§ & R§§§ : -5 pro auta
+Účinky :
+Náklady na zavedení :
+500 §
+Náklady na zrušení :
+350 §
+Měsíční náklady :
+200 § + 0.008 § na obyvatele
+Vliv na znečištění ovzduší :
+0.8 (- 20%)
+Vliv na výfukové plyny :
+0.60 (-40%)
+Znečištění vody :
+50 (- 50%)
+Vliv na poptávku I-D :
+0.85 (- 15%)
+Vliv na poptávku I-Ht :
+1.05 (+ 5%)
+Volba dopravy R§ :
+-5 pro auta
+Volba dopravy R§§ :
+-5 pro auta
+Volba dopravy R§§§ :
+-5 pro auta
+
