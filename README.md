@@ -101,6 +101,8 @@ PropCount=0x00000010
 0x6A416B21:{"Name Key"}=Uint32:3:{0x2026960B,0x6A231EAA,0x119E3854}
 ```
 
+The `ParentCohort` key is written in **Group, Instance, Type** order (as in Reader and other SC4 tools), not the usual Type, Group, Instance; `tools/build_dat.py` reorders it to Type, Group, Instance when writing the binary header.
+
 Each property line follows the pattern `0xPROPERTYID:{"Name"}=Type:Reps:{values}`, where `Reps` is `0` for a single value and the number of values for a list.
 
 - Property names come from [New_Properties.xml-patches](https://github.com/UlisseWolf/New_Properties.xml-patches).
