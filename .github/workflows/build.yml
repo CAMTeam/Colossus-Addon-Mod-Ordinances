@@ -42,6 +42,7 @@ jobs:
             "a_CAM/CAM_Ordinance.dat" \
             "a_CAM/CAM_Maxis_Ordinance_Overhaul_Mod.dat" \
             "a_CAM/CAM Ordinance Locale/CAM_Ordinance_Locale_en.dat" \
+            "a_CAM/CAM Ordinance Locale/CAM_Ordinance_Locale_zh-CN.dat" \
             "readme_Colossus_Addon_Mod_Ordinances.html"; do
             path="release-package/$FOLDER/$f"
             if [ ! -s "$path" ]; then
