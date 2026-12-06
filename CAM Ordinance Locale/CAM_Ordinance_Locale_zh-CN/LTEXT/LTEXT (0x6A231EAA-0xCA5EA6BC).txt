@@ -1,0 +1,19 @@
+City funded program promoting the conservation of power.  Reduces power consumption city-wide.
+Monthly Cost : 0 § + 0.005 § per person  ||  Power Reduction Effect : 0.75 (- 25%)  ||  I-D Demand Effect : 0.98 (- 2%)  ||  I-M Demand Effect : 0.98 (- 2%)  ||  I-Ht Demand Effect : 1.02 (+ 2%)  ||  Mayor Rating : -2
+Effects :
+Enactment Cost :
+1000 §
+Retractment Cost :
+150 §
+Monthly Cost :
+0 § + 0.005 § per person
+Power Reduction Effect :
+0.75 (- 25%)
+I-D Demand Effect :
+0.98 (- 2%)
+I-M Demand Effect :
+0.98 (- 2%)
+I-Ht Demand Effect :
+1.02 (+ 2%)
+Mayor Rating :
+-2

@@ -1,0 +1,16 @@
+Declares your city a Nuclear Free Zone.  No Nuclear Power Plants can be built and existing plants will be decommissioned.  The environmentalists love this.
+Monthly Cost : 50 § + 0.001 § per person  ||  I-Ag Demand Effect : 1.05 (+ 5%)  ||  I-Ht Demand Effect : 0.9 (- 10%)  ||  Mayor Rating : +5
+Effects :
+Enactment Cost :
+0 §
+Retractment Cost :
+100 §
+Monthly Cost :
+50 § + 0.001 § per person
+I-Ag Demand Effect :
+1.05 (+ 5%)
+I-Ht Demand Effect :
+0.9 (- 10%)
+Mayor Rating :
++5
+Nuclear Plants unavailable

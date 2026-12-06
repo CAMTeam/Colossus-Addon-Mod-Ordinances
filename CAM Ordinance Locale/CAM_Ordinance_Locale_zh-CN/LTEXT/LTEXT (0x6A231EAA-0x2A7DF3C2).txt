@@ -1,0 +1,18 @@
+Promotional campaign that increases city funding for libraries and schools.  Improves the impact of these institutions on the education of your city's Sims.
+Monthly Cost : 150 § + 0.005 § per 1 § funding of Libraries  ||  School EQ Boost Effect : 115 (+ 15%)  ||  School Quotient Decay Effect : 200 (+100%)  ||  School Capacity Effect : 115 (+ 15%)  ||  School Coverage Radius % Effect : 115 (+ 15%)
+Effects :
+Enactment Cost :
+150 §
+Retractment Cost :
+50 §
+Monthly Cost :
+150 § + 0.005 § per 1 § funding of Libraries
+School EQ Boost Effect :
+115 (+ 15%)
+School Quotient Decay Effect :
+200 (+100%)
+School Capacity Effect :
+115 (+ 15%)
+School Coverage Radius % Effect :
+115 (+ 15%)
+

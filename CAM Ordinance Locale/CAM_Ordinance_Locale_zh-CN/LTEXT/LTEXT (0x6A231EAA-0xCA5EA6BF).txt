@@ -1,0 +1,26 @@
+City enforced program establishing clean air and water standards on industry.  Reduces air and water pollution but will have an impact on industrial demand.
+Monthly Cost : 200 § + 0.008 § per person  ||  Air Pollution Effect : 0.8 (- 20%)  ||  Traffic Air Pollution Effect : 0.60 (-40%)  ||  Water Pollution : 50 (- 50%)  ||  I-D Demand Effect : 0.85 (- 15%)  ||  I-Ht Demand Effect : 1.05 (+ 5%)  ||  R§ & R§§ & R§§§ Travel Strategy : -5 for cars
+Effects :
+Enactment Cost :
+500 §
+Retractment Cost :
+350 §
+Monthly Cost :
+200 § + 0.008 § per person
+Air Pollution Effect :
+0.8 (- 20%)
+Traffic Air Pollution Effect :
+0.60 (-40%)
+Water Pollution :
+50 (- 50%)
+I-D Demand Effect :
+0.85 (- 15%)
+I-Ht Demand Effect :
+1.05 (+ 5%)
+R§ Travel Strategy :
+-5 for cars
+R§§ Travel Strategy :
+-5 for cars
+R§§§ Travel Strategy :
+-5 for cars
+

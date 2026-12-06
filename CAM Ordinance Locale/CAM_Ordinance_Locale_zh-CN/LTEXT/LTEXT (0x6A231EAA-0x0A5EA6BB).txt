@@ -1,0 +1,15 @@
+City assisted and monitored installation of smoke detectors in every building.  This increases the effectiveness of your fire departments.
+Monthly Cost : 0 § + 0.002 § per person  ||  Flammability Effect : 0.5 (- 50%)  ||  Health Quotient Boost Effect : 102 (+ 2%)  ||  I-M Demand Effect : 1.02 (+ 2%)
+Effects :
+Enactment Cost :
+150 §
+Retractment Cost :
+25 §
+Monthly Cost :
+0 § + 0.002 § per person
+Flammability Effect :
+0.5 (- 50%)
+Health Quotient Boost Effect :
+102 (+ 2%)
+I-M Demand Effect :
+1.02 (+ 2%)
