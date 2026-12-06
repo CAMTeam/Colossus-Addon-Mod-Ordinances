@@ -1,0 +1,14 @@
+Campagna finanziata dal comune per la raccolta differenziata, che rende più efficiente lo smaltimento dei rifiuti. Riduce i rifiuti portati in discarica o negli inceneritori con recupero energetico. Per questa ordinanza è necessario un impianto di riciclaggio comunale.
+Costo mensile : 150 § + 0.003 § ogni 1 § di fondi per il riciclaggio  ||  Inquinamento idrico : 0.9 (- 10%)  ||  Effetto sui rifiuti : 0.85 (- 15%)  ||  Richiede un centro di riciclaggio
+Effetti :
+Costo di attivazione :
+150 §
+Costo di revoca :
+50 §
+Costo mensile :
+150 § + 0.003 § ogni 1 § di fondi per il riciclaggio
+Inquinamento idrico :
+0.9 (- 10%)
+Effetto sui rifiuti :
+0.85 (- 15%)
+Richiede un centro di riciclaggio

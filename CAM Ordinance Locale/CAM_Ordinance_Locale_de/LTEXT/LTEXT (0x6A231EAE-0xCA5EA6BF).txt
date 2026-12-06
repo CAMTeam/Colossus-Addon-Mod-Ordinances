@@ -1,0 +1,26 @@
+Von der Stadt vorgeschriebenes Programm, das der Industrie Normen für saubere Luft und sauberes Wasser auferlegt.  Verringert Luft- und Wasserverschmutzung, wirkt sich aber auf die Industrienachfrage aus.
+Monatliche Kosten : 200 § + 0.008 § pro Einwohner  ||  Auswirkung auf Luftverschmutzung : 0.8 (- 20%)  ||  Auswirkung auf Verkehrsabgase : 0.60 (-40%)  ||  Wasserverschmutzung : 50 (- 50%)  ||  Auswirkung auf I-D-Nachfrage : 0.85 (- 15%)  ||  Auswirkung auf I-Ht-Nachfrage : 1.05 (+ 5%)  ||  R§ & R§§ & R§§§-Verkehrsmittelwahl : -5 für Autos
+Auswirkungen :
+Einführungskosten :
+500 §
+Aufhebungskosten :
+350 §
+Monatliche Kosten :
+200 § + 0.008 § pro Einwohner
+Auswirkung auf Luftverschmutzung :
+0.8 (- 20%)
+Auswirkung auf Verkehrsabgase :
+0.60 (-40%)
+Wasserverschmutzung :
+50 (- 50%)
+Auswirkung auf I-D-Nachfrage :
+0.85 (- 15%)
+Auswirkung auf I-Ht-Nachfrage :
+1.05 (+ 5%)
+R§-Verkehrsmittelwahl :
+-5 für Autos
+R§§-Verkehrsmittelwahl :
+-5 für Autos
+R§§§-Verkehrsmittelwahl :
+-5 für Autos
+

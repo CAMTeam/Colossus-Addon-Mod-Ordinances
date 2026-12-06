@@ -1,0 +1,15 @@
+Instalação de detectores de fumaça em todos os edifícios, apoiada e fiscalizada pela prefeitura.  Aumenta a eficiência dos seus quartéis de bombeiros.
+Custo mensal : 0 § + 0.002 § por habitante  ||  Efeito na inflamabilidade : 0.5 (- 50%)  ||  Aumento do quociente de saúde : 102 (+ 2%)  ||  Efeito na demanda I-M : 1.02 (+ 2%)
+Efeitos :
+Custo de implantação :
+150 §
+Custo de revogação :
+25 §
+Custo mensal :
+0 § + 0.002 § por habitante
+Efeito na inflamabilidade :
+0.5 (- 50%)
+Aumento do quociente de saúde :
+102 (+ 2%)
+Efeito na demanda I-M :
+1.02 (+ 2%)

@@ -1,0 +1,26 @@
+Programa impuesto por el ayuntamiento que fija normas de calidad del aire y del agua para la industria.  Reduce la contaminación del aire y del agua, pero afecta a la demanda industrial.
+Coste mensual : 200 § + 0.008 § por habitante  ||  Efecto en la contaminación del aire : 0.8 (- 20%)  ||  Efecto en la contaminación del tráfico : 0.60 (-40%)  ||  Contaminación del agua : 50 (- 50%)  ||  Efecto en la demanda I-D : 0.85 (- 15%)  ||  Efecto en la demanda I-Ht : 1.05 (+ 5%)  ||  Estrategia de transporte R§ & R§§ & R§§§ : -5 para coche
+Efectos :
+Coste de aprobación :
+500 §
+Coste de derogación :
+350 §
+Coste mensual :
+200 § + 0.008 § por habitante
+Efecto en la contaminación del aire :
+0.8 (- 20%)
+Efecto en la contaminación del tráfico :
+0.60 (-40%)
+Contaminación del agua :
+50 (- 50%)
+Efecto en la demanda I-D :
+0.85 (- 15%)
+Efecto en la demanda I-Ht :
+1.05 (+ 5%)
+Estrategia de transporte R§ :
+-5 para coche
+Estrategia de transporte R§§ :
+-5 para coche
+Estrategia de transporte R§§§ :
+-5 para coche
+

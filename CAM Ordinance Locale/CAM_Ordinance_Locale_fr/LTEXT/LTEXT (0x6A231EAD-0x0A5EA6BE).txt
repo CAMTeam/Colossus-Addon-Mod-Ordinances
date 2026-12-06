@@ -1,0 +1,14 @@
+Programme financé par la ville pour capter les gaz émis par les décharges.  Réduit la pollution de l'air due aux décharges.
+Coût mensuel : 20 § + 0.001 § par habitant  ||  Effet sur la pollution de l'air : 0.95 (- 5%)  ||  Décharge et centrale au gaz requises
+Effets :
+Coût d'adoption :
+200 §
+Coût d'abrogation :
+50 §
+Coût mensuel :
+20 § + 0.001 § par habitant
+Effet sur la pollution de l'air :
+0.95 (- 5%)
+Décharge requise
+Centrale au gaz requise
+

@@ -1,0 +1,19 @@
+Toque de queda juvenil impuesto por el ayuntamiento.  Una medida extrema para reducir la delincuencia en la ciudad.
+Coste mensual : 250 § + 0.004 § por habitante  ||  Efecto en la inflamabilidad : 1.1 (+ 10%)  ||  Aumento del CE escolar : 90 (- 10%)  ||  Efecto en la capacidad sanitaria : 90 (- 10%)  ||  Efecto en la delincuencia : 0.35 (- 65%)  ||  Popularidad del alcalde : -20
+Efectos :
+Coste de aprobación :
+1000 §
+Coste de derogación :
+150 §
+Coste mensual :
+250 § + 0.004 § por habitante
+Efecto en la inflamabilidad :
+1.1 (+ 10%)
+Aumento del CE escolar :
+90 (- 10%)
+Efecto en la capacidad sanitaria :
+90 (- 10%)
+Efecto en la delincuencia :
+0.35 (- 65%)
+Popularidad del alcalde :
+-20

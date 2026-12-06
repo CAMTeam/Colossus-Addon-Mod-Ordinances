@@ -1,0 +1,15 @@
+Programa imposto pela prefeitura que limita o desperdício de papel das empresas.  Reduz a quantidade de lixo produzida.
+Custo mensal : 20 § + 0.0035 § por habitante  ||  Efeito no lixo : 0.85 (- 15%)  ||  Efeito na demanda Co§§ : 0.99 (- 1%)  ||  Efeito na demanda Co§§§ : 0.99 (- 1%)
+Efeitos :
+Custo de implantação :
+250 §
+Custo de revogação :
+50 §
+Custo mensal :
+20 § + 0.0035 § por habitante
+Efeito no lixo :
+0.85 (- 15%)
+Efeito na demanda Co§§ :
+0.99 (- 1%)
+Efeito na demanda Co§§§ :
+0.99 (- 1%)

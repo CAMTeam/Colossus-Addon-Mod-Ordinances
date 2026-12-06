@@ -1,0 +1,19 @@
+Campanha financiada pela prefeitura que incentiva os Sims a dar carona para ir ao trabalho.  Pode ajudar a reduzir os congestionamentos do deslocamento diário.
+Custo mensal : 50 § + 0.005 § por habitante  ||  Efeito na poluição do ar : 0.98 (- 2%)  ||  Efeito na poluição do trânsito : 0.9 (- 10%)  ||  Estratégia de transporte R§ : +15 para transporte público / -15 para carros  ||  Estratégia de transporte R§§ : +15 para transporte público / -15 para carros  ||  Estratégia de transporte R§§§ : +25 para transporte público / -25 para carros
+Efeitos :
+Custo de implantação :
+800 §
+Custo de revogação :
+100 §
+Custo mensal :
+50 § + 0.005 § por habitante
+Efeito na poluição do ar :
+0.98 (- 2%)
+Efeito na poluição do trânsito :
+0.9 (- 10%)
+Estratégia de transporte R§ :
++15 para transporte público / -15 para carros
+Estratégia de transporte R§§ :
++15 para transporte público / -15 para carros
+Estratégia de transporte R§§§ :
++25 para transporte público / -25 para carros

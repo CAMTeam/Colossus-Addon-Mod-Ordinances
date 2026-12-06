@@ -1,0 +1,13 @@
+Gemeentelijk programma om het recyclen van oude banden te stimuleren.  Vermindert vervuiling en het lelijke gebruik ervan als schommels of kauwspeelgoed voor honden.
+Maandelijkse kosten : 20 § + 0.001 § per inwoner  ||  Effect op afval : 0.95 (- 5%)  ||  Watervervuiling : 0.95 (- 5%)
+Effecten :
+Invoeringskosten :
+250 §
+Intrekkingskosten :
+100 §
+Maandelijkse kosten :
+20 § + 0.001 § per inwoner
+Effect op afval :
+0.95 (- 5%)
+Watervervuiling :
+0.95 (- 5%) 

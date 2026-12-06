@@ -1,0 +1,15 @@
+Werbekampagne zur Förderung des Tourismus.  Die Geschäfte schätzen die Investition.
+Monatliche Kosten : 250 § + 0.01 § je 1 § Mittel für Wahrzeichen  ||  Auswirkung auf Cs§-Nachfrage : 1.05 (+ 5%)  ||  Auswirkung auf Cs§§-Nachfrage : 1.05 (+ 5%)  ||  Auswirkung auf Cs§§§-Nachfrage : 1.05 (+ 5%)
+Auswirkungen :
+Einführungskosten :
+200 §
+Aufhebungskosten :
+50 §
+Monatliche Kosten :
+250 § + 0.01 § je 1 § Mittel für Wahrzeichen
+Auswirkung auf Cs§-Nachfrage :
+1.05 (+ 5%)
+Auswirkung auf Cs§§-Nachfrage :
+1.05 (+ 5%)
+Auswirkung auf Cs§§§-Nachfrage :
+1.05 (+ 5%)

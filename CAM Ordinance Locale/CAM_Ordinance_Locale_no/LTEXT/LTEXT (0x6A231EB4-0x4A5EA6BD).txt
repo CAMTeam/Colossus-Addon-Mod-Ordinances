@@ -1,0 +1,12 @@
+Byfinansiert program som lærer opp og støtter innbyggere som arbeider med kriminalitetsforebygging i nabolaget.  Gjør kriminalitetsbekjempelsen i byen din mer effektiv.
+Månedlig kostnad : 100 § + 0.001 § per innbygger  ||  Virkning på kriminalitet : 0.80 (- 20%)  ||  Krever politistasjon
+Virkninger :
+Innføringskostnad :
+150 §
+Opphevingskostnad :
+0 §
+Månedlig kostnad :
+100 § + 0.001 § per innbygger
+Virkning på kriminalitet :
+0.80 (- 20%)
+Krever politistasjon

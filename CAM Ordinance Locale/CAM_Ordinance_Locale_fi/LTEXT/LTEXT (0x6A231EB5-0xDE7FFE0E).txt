@@ -1,0 +1,19 @@
+Ohjelma, joka lisää kaupungin tuloja ja hillitsee autoilua asentamalla pysäköintimittareita eri alueille.
+Kuukausitulo : 0 § + 0.015 § asukasta kohden  ||  Vaikutus liikenteen päästöihin : 1.05 (+ 5%)  ||  R§-kulkutapa : +5 joukkoliikenteelle / -5 autoille  ||  R§§-kulkutapa : +5 joukkoliikenteelle / -5 autoille  ||  R§§§-kulkutapa : +5 joukkoliikenteelle / -5 autoille  ||  Pormestarin suosio : -10
+Vaikutukset :
+Käyttöönottokustannus :
+150 §
+Kumoamiskustannus :
+0 §
+Kuukausitulo :
+0 § + 0.015 § asukasta kohden
+Vaikutus liikenteen päästöihin :
+1.05 (+ 5%)
+R§-kulkutapa :
++5 joukkoliikenteelle / -5 autoille
+R§§-kulkutapa :
++5 joukkoliikenteelle / -5 autoille
+R§§§-kulkutapa :
++5 joukkoliikenteelle / -5 autoille
+Pormestarin suosio :
+-10

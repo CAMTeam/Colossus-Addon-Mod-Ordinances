@@ -1,0 +1,16 @@
+Ogłasza miasto strefą wolną od atomu.  Nie można budować elektrowni jądrowych, a istniejące zostaną wyłączone.  Ekolodzy są zachwyceni.
+Koszt miesięczny : 50 § + 0.001 § na mieszkańca  ||  Wpływ na popyt I-Ag : 1.05 (+ 5%)  ||  Wpływ na popyt I-Ht : 0.9 (- 10%)  ||  Popularność burmistrza : +5
+Efekty :
+Koszt wprowadzenia :
+0 §
+Koszt uchylenia :
+100 §
+Koszt miesięczny :
+50 § + 0.001 § na mieszkańca
+Wpływ na popyt I-Ag :
+1.05 (+ 5%)
+Wpływ na popyt I-Ht :
+0.9 (- 10%)
+Popularność burmistrza :
++5
+Elektrownie jądrowe niedostępne

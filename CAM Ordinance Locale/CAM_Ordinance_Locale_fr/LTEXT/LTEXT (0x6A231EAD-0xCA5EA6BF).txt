@@ -1,0 +1,26 @@
+Programme imposé par la ville fixant des normes de qualité de l'air et de l'eau pour l'industrie.  Réduit la pollution de l'air et de l'eau, mais pèse sur la demande industrielle.
+Coût mensuel : 200 § + 0.008 § par habitant  ||  Effet sur la pollution de l'air : 0.8 (- 20%)  ||  Effet sur la pollution due au trafic : 0.60 (-40%)  ||  Pollution de l'eau : 50 (- 50%)  ||  Effet sur la demande I-D : 0.85 (- 15%)  ||  Effet sur la demande I-Ht : 1.05 (+ 5%)  ||  Mode de déplacement R§ & R§§ & R§§§ : -5 pour la voiture
+Effets :
+Coût d'adoption :
+500 §
+Coût d'abrogation :
+350 §
+Coût mensuel :
+200 § + 0.008 § par habitant
+Effet sur la pollution de l'air :
+0.8 (- 20%)
+Effet sur la pollution due au trafic :
+0.60 (-40%)
+Pollution de l'eau :
+50 (- 50%)
+Effet sur la demande I-D :
+0.85 (- 15%)
+Effet sur la demande I-Ht :
+1.05 (+ 5%)
+Mode de déplacement R§ :
+-5 pour la voiture
+Mode de déplacement R§§ :
+-5 pour la voiture
+Mode de déplacement R§§§ :
+-5 pour la voiture
+

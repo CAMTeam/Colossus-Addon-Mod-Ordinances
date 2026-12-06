@@ -1,0 +1,15 @@
+Installation af røgalarmer i alle bygninger med støtte og tilsyn fra byen.  Øger effektiviteten af dine brandstationer.
+Månedlig udgift : 0 § + 0.002 § pr. indbygger  ||  Virkning på brandfare : 0.5 (- 50%)  ||  Stigning i sundhedskvotient : 102 (+ 2%)  ||  Virkning på I-M-efterspørgsel : 1.02 (+ 2%)
+Virkninger :
+Indførelsesomkostning :
+150 §
+Ophævelsesomkostning :
+25 §
+Månedlig udgift :
+0 § + 0.002 § pr. indbygger
+Virkning på brandfare :
+0.5 (- 50%)
+Stigning i sundhedskvotient :
+102 (+ 2%)
+Virkning på I-M-efterspørgsel :
+1.02 (+ 2%)

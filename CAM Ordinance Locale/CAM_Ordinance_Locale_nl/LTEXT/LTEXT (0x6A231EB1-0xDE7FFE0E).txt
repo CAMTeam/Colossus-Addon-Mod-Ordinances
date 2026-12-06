@@ -1,0 +1,19 @@
+Programma dat de inkomsten van de stad verhoogt en Sims ontmoedigt de auto te nemen door op verschillende plaatsen parkeermeters te plaatsen.
+Maandelijkse inkomsten : 0 § + 0.015 § per inwoner  ||  Effect op verkeersuitstoot : 1.05 (+ 5%)  ||  R§-vervoerskeuze : +5 voor openbaar vervoer / -5 voor auto's  ||  R§§-vervoerskeuze : +5 voor openbaar vervoer / -5 voor auto's  ||  R§§§-vervoerskeuze : +5 voor openbaar vervoer / -5 voor auto's  ||  Populariteit burgemeester : -10
+Effecten :
+Invoeringskosten :
+150 §
+Intrekkingskosten :
+0 §
+Maandelijkse inkomsten :
+0 § + 0.015 § per inwoner
+Effect op verkeersuitstoot :
+1.05 (+ 5%)
+R§-vervoerskeuze :
++5 voor openbaar vervoer / -5 voor auto's
+R§§-vervoerskeuze :
++5 voor openbaar vervoer / -5 voor auto's
+R§§§-vervoerskeuze :
++5 voor openbaar vervoer / -5 voor auto's
+Populariteit burgemeester :
+-10

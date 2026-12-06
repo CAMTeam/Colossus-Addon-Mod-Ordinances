@@ -1,0 +1,19 @@
+Programma che aumenta le entrate del comune e scoraggia i Sim dall'usare l'auto, installando parchimetri in varie zone.
+Entrata mensile : 0 § + 0.015 § per abitante  ||  Effetto sull'inquinamento da traffico : 1.05 (+ 5%)  ||  Strategia di spostamento R§ : +5 per i mezzi pubblici / -5 per l'auto  ||  Strategia di spostamento R§§ : +5 per i mezzi pubblici / -5 per l'auto  ||  Strategia di spostamento R§§§ : +5 per i mezzi pubblici / -5 per l'auto  ||  Gradimento del sindaco : -10
+Effetti :
+Costo di attivazione :
+150 §
+Costo di revoca :
+0 §
+Entrata mensile :
+0 § + 0.015 § per abitante
+Effetto sull'inquinamento da traffico :
+1.05 (+ 5%)
+Strategia di spostamento R§ :
++5 per i mezzi pubblici / -5 per l'auto
+Strategia di spostamento R§§ :
++5 per i mezzi pubblici / -5 per l'auto
+Strategia di spostamento R§§§ :
++5 per i mezzi pubblici / -5 per l'auto
+Gradimento del sindaco :
+-10

@@ -1,0 +1,16 @@
+Erklärt Ihre Stadt zur atomfreien Zone.  Es können keine Kernkraftwerke gebaut werden, bestehende Kraftwerke werden stillgelegt.  Umweltschützer lieben das.
+Monatliche Kosten : 50 § + 0.001 § pro Einwohner  ||  Auswirkung auf I-Ag-Nachfrage : 1.05 (+ 5%)  ||  Auswirkung auf I-Ht-Nachfrage : 0.9 (- 10%)  ||  Beliebtheit des Bürgermeisters : +5
+Auswirkungen :
+Einführungskosten :
+0 §
+Aufhebungskosten :
+100 §
+Monatliche Kosten :
+50 § + 0.001 § pro Einwohner
+Auswirkung auf I-Ag-Nachfrage :
+1.05 (+ 5%)
+Auswirkung auf I-Ht-Nachfrage :
+0.9 (- 10%)
+Beliebtheit des Bürgermeisters :
++5
+Kernkraftwerke nicht verfügbar

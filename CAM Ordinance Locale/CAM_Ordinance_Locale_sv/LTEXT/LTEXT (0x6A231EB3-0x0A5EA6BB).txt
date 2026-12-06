@@ -1,0 +1,15 @@
+Installation av brandvarnare i alla byggnader med stöd och tillsyn från staden.  Ökar effektiviteten hos dina brandstationer.
+Månadskostnad : 0 § + 0.002 § per invånare  ||  Effekt på brandrisk : 0.5 (- 50%)  ||  Ökning av hälsokvot : 102 (+ 2%)  ||  Effekt på I-M-efterfrågan : 1.02 (+ 2%)
+Effekter :
+Införandekostnad :
+150 §
+Upphävandekostnad :
+25 §
+Månadskostnad :
+0 § + 0.002 § per invånare
+Effekt på brandrisk :
+0.5 (- 50%)
+Ökning av hälsokvot :
+102 (+ 2%)
+Effekt på I-M-efterfrågan :
+1.02 (+ 2%)

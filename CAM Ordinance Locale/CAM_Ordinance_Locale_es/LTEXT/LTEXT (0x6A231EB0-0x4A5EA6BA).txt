@@ -1,0 +1,14 @@
+Campaña financiada por el ayuntamiento para separar la basura, lo que hace más eficiente su eliminación. Reduce la basura que llega a los vertederos o a las plantas de incineración. Esta ordenanza necesita un centro de reciclaje municipal.
+Coste mensual : 150 § + 0.003 § por cada 1 § de fondos para el reciclaje  ||  Contaminación del agua : 0.9 (- 10%)  ||  Efecto en la basura : 0.85 (- 15%)  ||  Requiere centro de reciclaje
+Efectos :
+Coste de aprobación :
+150 §
+Coste de derogación :
+50 §
+Coste mensual :
+150 § + 0.003 § por cada 1 § de fondos para el reciclaje
+Contaminación del agua :
+0.9 (- 10%)
+Efecto en la basura :
+0.85 (- 15%)
+Requiere centro de reciclaje

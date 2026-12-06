@@ -1,0 +1,15 @@
+Von der Stadt vorgeschriebenes Programm zur Begrenzung des Papiermülls von Unternehmen.  Verringert die Müllmenge.
+Monatliche Kosten : 20 § + 0.0035 § pro Einwohner  ||  Auswirkung auf Müll : 0.85 (- 15%)  ||  Auswirkung auf Co§§-Nachfrage : 0.99 (- 1%)  ||  Auswirkung auf Co§§§-Nachfrage : 0.99 (- 1%)
+Auswirkungen :
+Einführungskosten :
+250 §
+Aufhebungskosten :
+50 §
+Monatliche Kosten :
+20 § + 0.0035 § pro Einwohner
+Auswirkung auf Müll :
+0.85 (- 15%)
+Auswirkung auf Co§§-Nachfrage :
+0.99 (- 1%)
+Auswirkung auf Co§§§-Nachfrage :
+0.99 (- 1%)

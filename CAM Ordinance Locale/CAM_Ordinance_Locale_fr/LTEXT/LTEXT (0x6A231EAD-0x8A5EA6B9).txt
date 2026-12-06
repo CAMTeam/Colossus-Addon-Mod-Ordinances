@@ -1,0 +1,19 @@
+Couvre-feu pour les jeunes imposé par la ville.  Une mesure extrême pour réduire la criminalité.
+Coût mensuel : 250 § + 0.004 § par habitant  ||  Effet sur l'inflammabilité : 1.1 (+ 10%)  ||  Hausse du QE scolaire : 90 (- 10%)  ||  Effet sur la capacité des soins : 90 (- 10%)  ||  Effet sur la criminalité : 0.35 (- 65%)  ||  Popularité du maire : -20
+Effets :
+Coût d'adoption :
+1000 §
+Coût d'abrogation :
+150 §
+Coût mensuel :
+250 § + 0.004 § par habitant
+Effet sur l'inflammabilité :
+1.1 (+ 10%)
+Hausse du QE scolaire :
+90 (- 10%)
+Effet sur la capacité des soins :
+90 (- 10%)
+Effet sur la criminalité :
+0.35 (- 65%)
+Popularité du maire :
+-20

@@ -1,0 +1,15 @@
+Campagne de promotion visant à développer le tourisme.  Les commerces apprécient l'investissement.
+Coût mensuel : 250 § + 0.01 § par tranche de 1 § de budget pour les monuments  ||  Effet sur la demande Cs§ : 1.05 (+ 5%)  ||  Effet sur la demande Cs§§ : 1.05 (+ 5%)  ||  Effet sur la demande Cs§§§ : 1.05 (+ 5%)
+Effets :
+Coût d'adoption :
+200 §
+Coût d'abrogation :
+50 §
+Coût mensuel :
+250 § + 0.01 § par tranche de 1 § de budget pour les monuments
+Effet sur la demande Cs§ :
+1.05 (+ 5%)
+Effet sur la demande Cs§§ :
+1.05 (+ 5%)
+Effet sur la demande Cs§§§ :
+1.05 (+ 5%)

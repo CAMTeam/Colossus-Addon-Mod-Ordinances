@@ -1,0 +1,19 @@
+Lanzaderas financiadas por el ayuntamiento para los trabajadores, que fomentan el transporte público.  Ayuda a reducir los atascos de los desplazamientos diarios.
+Coste mensual : 50 § + 0.005 § por habitante  ||  Efecto en la contaminación del aire : 0.98 (- 2%)  ||  Efecto en la contaminación del tráfico : 0.9 (- 10%)  ||  Estrategia de transporte R§ : +15 para transporte público / -15 para la ruta más rápida  ||  Estrategia de transporte R§§ : +25 para transporte público / -25 para la ruta más rápida  ||  Estrategia de transporte R§§§ : +15 para transporte público / -15 para la ruta más rápida
+Efectos :
+Coste de aprobación :
+800 §
+Coste de derogación :
+100 §
+Coste mensual :
+50 § + 0.005 § por habitante
+Efecto en la contaminación del aire :
+0.98 (- 2%)
+Efecto en la contaminación del tráfico :
+0.9 (- 10%)
+Estrategia de transporte R§ :
++15 para transporte público / -15 para la ruta más rápida
+Estrategia de transporte R§§ :
++25 para transporte público / -25 para la ruta más rápida
+Estrategia de transporte R§§§ :
++15 para transporte público / -15 para la ruta más rápida

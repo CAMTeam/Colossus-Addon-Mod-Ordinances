@@ -1,0 +1,12 @@
+Door de stad gefinancierd programma dat buurtbewoners die zich inzetten voor misdaadpreventie opleidt en ondersteunt.  Maakt de misdaadbestrijding in je stad effectiever.
+Maandelijkse kosten : 100 § + 0.001 § per inwoner  ||  Effect op criminaliteit : 0.80 (- 20%)  ||  Politiebureau vereist
+Effecten :
+Invoeringskosten :
+150 §
+Intrekkingskosten :
+0 §
+Maandelijkse kosten :
+100 § + 0.001 § per inwoner
+Effect op criminaliteit :
+0.80 (- 20%)
+Politiebureau vereist

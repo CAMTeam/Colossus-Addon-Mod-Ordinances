@@ -1,0 +1,19 @@
+Coprifuoco giovanile imposto dal comune.  Una misura estrema per ridurre il crimine in città.
+Costo mensile : 250 § + 0.004 § per abitante  ||  Effetto sull'infiammabilità : 1.1 (+ 10%)  ||  Aumento del QI scolastico : 90 (- 10%)  ||  Effetto sulla capienza sanitaria : 90 (- 10%)  ||  Effetto sul crimine : 0.35 (- 65%)  ||  Gradimento del sindaco : -20
+Effetti :
+Costo di attivazione :
+1000 §
+Costo di revoca :
+150 §
+Costo mensile :
+250 § + 0.004 § per abitante
+Effetto sull'infiammabilità :
+1.1 (+ 10%)
+Aumento del QI scolastico :
+90 (- 10%)
+Effetto sulla capienza sanitaria :
+90 (- 10%)
+Effetto sul crimine :
+0.35 (- 65%)
+Gradimento del sindaco :
+-20

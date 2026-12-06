@@ -1,0 +1,18 @@
+Kampagne, der øger byens støtte til biblioteker og skoler.  Styrker disse institutioners betydning for simmernes uddannelse.
+Månedlig udgift : 150 § + 0.005 § pr. 1 § bevilget til biblioteker  ||  Stigning i uddannelseskvotient : 115 (+ 15%)  ||  Fald i uddannelseskvotient : 200 (+100%)  ||  Virkning på skolekapacitet : 115 (+ 15%)  ||  Virkning % på skoledækningens radius : 115 (+ 15%)
+Virkninger :
+Indførelsesomkostning :
+150 §
+Ophævelsesomkostning :
+50 §
+Månedlig udgift :
+150 § + 0.005 § pr. 1 § bevilget til biblioteker
+Stigning i uddannelseskvotient :
+115 (+ 15%)
+Fald i uddannelseskvotient :
+200 (+100%)
+Virkning på skolekapacitet :
+115 (+ 15%)
+Virkning % på skoledækningens radius :
+115 (+ 15%)
+

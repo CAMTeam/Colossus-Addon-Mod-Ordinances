@@ -1,0 +1,15 @@
+Von der Stadt unterstützter und überwachter Einbau von Rauchmeldern in allen Gebäuden.  Erhöht die Wirksamkeit Ihrer Feuerwehr.
+Monatliche Kosten : 0 § + 0.002 § pro Einwohner  ||  Auswirkung auf Brandgefahr : 0.5 (- 50%)  ||  Anstieg des Gesundheitsquotienten : 102 (+ 2%)  ||  Auswirkung auf I-M-Nachfrage : 1.02 (+ 2%)
+Auswirkungen :
+Einführungskosten :
+150 §
+Aufhebungskosten :
+25 §
+Monatliche Kosten :
+0 § + 0.002 § pro Einwohner
+Auswirkung auf Brandgefahr :
+0.5 (- 50%)
+Anstieg des Gesundheitsquotienten :
+102 (+ 2%)
+Auswirkung auf I-M-Nachfrage :
+1.02 (+ 2%)

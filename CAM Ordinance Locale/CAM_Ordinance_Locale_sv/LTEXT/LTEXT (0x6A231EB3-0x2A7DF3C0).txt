@@ -1,0 +1,18 @@
+Stadsfinansierat program som ger vård åt behövande.  Förbättrar hälsan hos dina mest behövande simmar.
+Månadskostnad : 150 § + 0.005 § per 1 § anslag till kliniker  ||  Ökning av hälsokvot : 115 (+ 15%)  ||  Minskning av hälsokvot : 200 (+100%)  ||  Effekt på vårdkapacitet : 115 (+ 15%)  ||  Effekt på vårdens täckningsradie : 115 (+ 15%)
+Effekter :
+Införandekostnad :
+150 §
+Upphävandekostnad :
+50 §
+Månadskostnad :
+150 § + 0.005 § per 1 § anslag till kliniker
+Ökning av hälsokvot :
+115 (+ 15%)
+Minskning av hälsokvot :
+200 (+100%)
+Effekt på vårdkapacitet :
+115 (+ 15%)
+Effekt på vårdens täckningsradie :
+115 (+ 15%)
+

@@ -1,0 +1,14 @@
+Kaupungin rahoittama ohjelma kaatopaikkojen kaasupäästöjen talteen ottamiseksi.  Vähentää kaatopaikkojen aiheuttamia ilmansaasteita.
+Kuukausikustannus : 20 § + 0.001 § asukasta kohden  ||  Vaikutus ilmansaasteisiin : 0.95 (- 5%)  ||  Vaatii kaatopaikan ja kaasuvoimalan
+Vaikutukset :
+Käyttöönottokustannus :
+200 §
+Kumoamiskustannus :
+50 §
+Kuukausikustannus :
+20 § + 0.001 § asukasta kohden
+Vaikutus ilmansaasteisiin :
+0.95 (- 5%)
+Vaatii kaatopaikan
+Vaatii kaasuvoimalan
+

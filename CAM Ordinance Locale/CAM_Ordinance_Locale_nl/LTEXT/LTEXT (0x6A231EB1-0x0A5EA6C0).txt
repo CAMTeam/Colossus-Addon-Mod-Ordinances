@@ -1,0 +1,17 @@
+Door de stad gefinancierd programma om de uitstoot van auto's te verminderen.  Verlaagt de luchtvervuiling in drukke steden.
+Maandelijkse kosten : 50 § + 0.004 § per inwoner  ||  Effect op luchtvervuiling : 0.95 (- 5%)  ||  Effect op verkeersuitstoot : 0.9 (-10%)  ||  Stijging gezondheidsquotiënt : 102 (+ 2%)  ||  Populariteit burgemeester : +2
+Effecten :
+Invoeringskosten :
+200 §
+Intrekkingskosten :
+100 §
+Maandelijkse kosten :
+50 § + 0.004 § per inwoner
+Effect op luchtvervuiling :
+0.95 (- 5%)
+Effect op verkeersuitstoot :
+0.9 (-10%)
+Stijging gezondheidsquotiënt :
+102 (+ 2%)
+Populariteit burgemeester :
++2

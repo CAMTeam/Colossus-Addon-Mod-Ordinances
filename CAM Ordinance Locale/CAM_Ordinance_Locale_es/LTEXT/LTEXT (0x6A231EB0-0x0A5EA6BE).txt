@@ -1,0 +1,14 @@
+Programa financiado por el ayuntamiento para captar los gases que emiten los vertederos.  Reduce la contaminación del aire producida por los vertederos.
+Coste mensual : 20 § + 0.001 § por habitante  ||  Efecto en la contaminación del aire : 0.95 (- 5%)  ||  Requiere vertedero y central de gas
+Efectos :
+Coste de aprobación :
+200 §
+Coste de derogación :
+50 §
+Coste mensual :
+20 § + 0.001 § por habitante
+Efecto en la contaminación del aire :
+0.95 (- 5%)
+Requiere vertedero
+Requiere central de gas
+

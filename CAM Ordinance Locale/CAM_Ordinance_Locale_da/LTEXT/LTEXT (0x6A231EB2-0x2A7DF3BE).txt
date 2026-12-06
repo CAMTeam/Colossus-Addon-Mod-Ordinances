@@ -1,0 +1,19 @@
+Byfinansieret kampagne, der opfordrer simmerne til at køre sammen på arbejde.  Kan mindske trængslen fra pendlertrafikken.
+Månedlig udgift : 50 § + 0.005 § pr. indbygger  ||  Virkning på luftforurening : 0.98 (- 2%)  ||  Virkning på trafikforurening : 0.9 (- 10%)  ||  R§-transportvalg : +15 for kollektiv trafik / -15 for biler  ||  R§§-transportvalg : +15 for kollektiv trafik / -15 for biler  ||  R§§§-transportvalg : +25 for kollektiv trafik / -25 for biler
+Virkninger :
+Indførelsesomkostning :
+800 §
+Ophævelsesomkostning :
+100 §
+Månedlig udgift :
+50 § + 0.005 § pr. indbygger
+Virkning på luftforurening :
+0.98 (- 2%)
+Virkning på trafikforurening :
+0.9 (- 10%)
+R§-transportvalg :
++15 for kollektiv trafik / -15 for biler
+R§§-transportvalg :
++15 for kollektiv trafik / -15 for biler
+R§§§-transportvalg :
++25 for kollektiv trafik / -25 for biler

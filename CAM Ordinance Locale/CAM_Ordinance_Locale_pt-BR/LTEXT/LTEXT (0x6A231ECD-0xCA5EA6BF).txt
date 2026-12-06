@@ -1,0 +1,26 @@
+Programa imposto pela prefeitura que define padrões de qualidade do ar e da água para a indústria.  Reduz a poluição do ar e da água, mas afeta a demanda industrial.
+Custo mensal : 200 § + 0.008 § por habitante  ||  Efeito na poluição do ar : 0.8 (- 20%)  ||  Efeito na poluição do trânsito : 0.60 (-40%)  ||  Poluição da água : 50 (- 50%)  ||  Efeito na demanda I-D : 0.85 (- 15%)  ||  Efeito na demanda I-Ht : 1.05 (+ 5%)  ||  Estratégia de transporte R§ & R§§ & R§§§ : -5 para carros
+Efeitos :
+Custo de implantação :
+500 §
+Custo de revogação :
+350 §
+Custo mensal :
+200 § + 0.008 § por habitante
+Efeito na poluição do ar :
+0.8 (- 20%)
+Efeito na poluição do trânsito :
+0.60 (-40%)
+Poluição da água :
+50 (- 50%)
+Efeito na demanda I-D :
+0.85 (- 15%)
+Efeito na demanda I-Ht :
+1.05 (+ 5%)
+Estratégia de transporte R§ :
+-5 para carros
+Estratégia de transporte R§§ :
+-5 para carros
+Estratégia de transporte R§§§ :
+-5 para carros
+

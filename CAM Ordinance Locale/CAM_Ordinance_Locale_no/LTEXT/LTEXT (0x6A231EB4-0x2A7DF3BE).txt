@@ -1,0 +1,19 @@
+Byfinansiert kampanje som oppfordrer simmene til å samkjøre til jobben.  Kan redusere køene fra pendlingen.
+Månedlig kostnad : 50 § + 0.005 § per innbygger  ||  Virkning på luftforurensning : 0.98 (- 2%)  ||  Virkning på trafikkforurensning : 0.9 (- 10%)  ||  R§-transportvalg : +15 for kollektivtransport / -15 for bil  ||  R§§-transportvalg : +15 for kollektivtransport / -15 for bil  ||  R§§§-transportvalg : +25 for kollektivtransport / -25 for bil
+Virkninger :
+Innføringskostnad :
+800 §
+Opphevingskostnad :
+100 §
+Månedlig kostnad :
+50 § + 0.005 § per innbygger
+Virkning på luftforurensning :
+0.98 (- 2%)
+Virkning på trafikkforurensning :
+0.9 (- 10%)
+R§-transportvalg :
++15 for kollektivtransport / -15 for bil
+R§§-transportvalg :
++15 for kollektivtransport / -15 for bil
+R§§§-transportvalg :
++25 for kollektivtransport / -25 for bil

@@ -42,14 +42,13 @@ This repository stores the content of the mod's `.dat` files as **plain text**, 
 
 ## Packages
 
-The mod is made of four `.dat` files, all installed together:
+The mod is made of three `.dat` files and one locale `.dat` per language, all installed together:
 
 | Package | `.dat` file | Entries | Description |
 |---|---|:---:|---|
 | [CAM Ordinance](CAM_Ordinance) | `CAM_Ordinance.dat` | 20 | New CAM ordinances and the Exemplar Patch cohorts that apply the CAM effects to the Maxis ordinances. |
 | [Maxis Ordinance Overhaul](CAM_Maxis_Ordinance_Overhaul_Mod) | `CAM_Maxis_Ordinance_Overhaul_Mod.dat` | 19 | Revised Maxis ordinance exemplars (costs, income, availability and effects), based on the Ordinance Overhaul Mod. |
-| [CAM Ordinance Locale](CAM%20Ordinance%20Locale/CAM_Ordinance_Locale_en) | `CAM Ordinance Locale/CAM_Ordinance_Locale_en.dat` | 40 | English names and descriptions of every ordinance, with the updated costs and effects. Used for every game language that has no translation. |
-| [CAM Ordinance Locale (zh-CN)](CAM%20Ordinance%20Locale/CAM_Ordinance_Locale_zh-CN) | `CAM Ordinance Locale/CAM_Ordinance_Locale_zh-CN.dat` | 40 | Simplified Chinese translation, shown when the game runs in Simplified Chinese. |
+| [CAM Ordinance Locale](CAM%20Ordinance%20Locale) | `CAM Ordinance Locale/CAM_Ordinance_Locale_<code>.dat` | 40 each | Names and descriptions of every ordinance, with the updated costs and effects, in every language of the game (see [Languages](#languages)). |
 
 ## Ordinances
 
@@ -71,9 +70,9 @@ Each `.dat` file is stored as a folder with the same name, with one subfolder pe
 │   └── Exemplar/
 ├── CAM Ordinance Locale/
 │   ├── CAM_Ordinance_Locale_en/           → a_CAM/CAM Ordinance Locale/CAM_Ordinance_Locale_en.dat
-│   │   └── LTEXT/                           Group 0x6A231EAA (default)
-│   └── CAM_Ordinance_Locale_zh-CN/        → a_CAM/CAM Ordinance Locale/CAM_Ordinance_Locale_zh-CN.dat
-│       └── LTEXT/                           Group 0x6A231EBB (+0x11, Simplified Chinese)
+│   │   └── LTEXT/                           default text (English)
+│   └── CAM_Ordinance_Locale_<code>/       → a_CAM/CAM Ordinance Locale/CAM_Ordinance_Locale_<code>.dat
+│       └── LTEXT/                           one folder per language
 ├── package/                               → copied unchanged into the release archive
 │   └── readme_Colossus_Addon_Mod_Ordinances.html   opens the online documentation
 ├── tools/
@@ -121,14 +120,31 @@ LTEXT entries (localized strings) are stored as UTF-8 text. Some descriptions us
 
 #### Languages
 
-SC4 picks the LTEXT for the game's language by adding a language offset to the Group ID of the pointer; the Instance ID stays the same. If there is no LTEXT at the offset of the game's language, it uses the one at offset `0x00`. The exemplars point to Group `0x6A231EAA`, so:
+SC4 picks the LTEXT for the game's language by adding a language offset to the Group ID of the pointer; the Instance ID stays the same. If there is no LTEXT at the offset of the game's language, it uses the one at offset `0x00`. The exemplars point to Group `0x6A231EAA`, so every language has its own TGIs and all the locale `.dat` files are installed together:
 
 | Language | Offset | Group | Folder |
 |---|:---:|---|---|
-| Default (every language without a translation) | `0x00` | `0x6A231EAA` | `CAM_Ordinance_Locale_en` |
+| Default (English) | `0x00` | `0x6A231EAA` | `CAM_Ordinance_Locale_en` |
+| French | `0x03` | `0x6A231EAD` | `CAM_Ordinance_Locale_fr` |
+| German | `0x04` | `0x6A231EAE` | `CAM_Ordinance_Locale_de` |
+| Italian | `0x05` | `0x6A231EAF` | `CAM_Ordinance_Locale_it` |
+| Spanish | `0x06` | `0x6A231EB0` | `CAM_Ordinance_Locale_es` |
+| Dutch | `0x07` | `0x6A231EB1` | `CAM_Ordinance_Locale_nl` |
+| Danish | `0x08` | `0x6A231EB2` | `CAM_Ordinance_Locale_da` |
+| Swedish | `0x09` | `0x6A231EB3` | `CAM_Ordinance_Locale_sv` |
+| Norwegian | `0x0A` | `0x6A231EB4` | `CAM_Ordinance_Locale_no` |
+| Finnish | `0x0B` | `0x6A231EB5` | `CAM_Ordinance_Locale_fi` |
+| Japanese | `0x0F` | `0x6A231EB9` | `CAM_Ordinance_Locale_ja` |
+| Polish | `0x10` | `0x6A231EBA` | `CAM_Ordinance_Locale_pl` |
 | Simplified Chinese | `0x11` | `0x6A231EBB` | `CAM_Ordinance_Locale_zh-CN` |
+| Traditional Chinese | `0x12` | `0x6A231EBC` | `CAM_Ordinance_Locale_zh-TW` |
+| Thai | `0x13` | `0x6A231EBD` | `CAM_Ordinance_Locale_th` |
+| Korean | `0x14` | `0x6A231EBE` | `CAM_Ordinance_Locale_ko` |
+| Brazilian Portuguese | `0x23` | `0x6A231ECD` | `CAM_Ordinance_Locale_pt-BR` |
 
-A new translation goes in its own `CAM_Ordinance_Locale_<code>` folder, with the same Instance IDs as the English files and Group `0x6A231EAA` plus the offset of its language (for example `0x03` French, `0x04` German, `0x05` Italian, `0x06` Spanish, `0x12` Traditional Chinese). Every language then has its own TGIs, so all the locale `.dat` files can be installed together.
+US and UK English (`0x01`, `0x02`) use the default text. The offsets are the ones documented on [SC4 Devotion](https://www.sc4devotion.com/forums/index.php?topic=532.0) and used by [SC4LTEXTT](https://github.com/noah-severyn/SC4LTEXTT); those of Thai and Korean have not been confirmed in game.
+
+The Simplified Chinese text is a translation by a contributor; Traditional Chinese is converted from it. The other languages are machine translations made from the English text, with the same numbers and layout: corrections by native speakers are welcome.
 
 ### TGI files
 
@@ -161,8 +177,7 @@ The output goes to `build/a_CAM/`, the same layout as the release archive, so th
 
 ```text
 build/a_CAM/
-├── CAM Ordinance Locale/CAM_Ordinance_Locale_en.dat
-├── CAM Ordinance Locale/CAM_Ordinance_Locale_zh-CN.dat
+├── CAM Ordinance Locale/CAM_Ordinance_Locale_<code>.dat   (one per language)
 ├── CAM_Maxis_Ordinance_Overhaul_Mod.dat
 └── CAM_Ordinance.dat
 ```

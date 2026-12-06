@@ -1,0 +1,19 @@
+Finansowana przez miasto kampania zachęcająca Simów do wspólnych dojazdów do pracy.  Może zmniejszyć korki związane z dojazdami.
+Koszt miesięczny : 50 § + 0.005 § na mieszkańca  ||  Wpływ na zanieczyszczenie powietrza : 0.98 (- 2%)  ||  Wpływ na spaliny z ruchu : 0.9 (- 10%)  ||  Wybór środka transportu R§ : +15 dla transportu publicznego / -15 dla samochodów  ||  Wybór środka transportu R§§ : +15 dla transportu publicznego / -15 dla samochodów  ||  Wybór środka transportu R§§§ : +25 dla transportu publicznego / -25 dla samochodów
+Efekty :
+Koszt wprowadzenia :
+800 §
+Koszt uchylenia :
+100 §
+Koszt miesięczny :
+50 § + 0.005 § na mieszkańca
+Wpływ na zanieczyszczenie powietrza :
+0.98 (- 2%)
+Wpływ na spaliny z ruchu :
+0.9 (- 10%)
+Wybór środka transportu R§ :
++15 dla transportu publicznego / -15 dla samochodów
+Wybór środka transportu R§§ :
++15 dla transportu publicznego / -15 dla samochodów
+Wybór środka transportu R§§§ :
++25 dla transportu publicznego / -25 dla samochodów

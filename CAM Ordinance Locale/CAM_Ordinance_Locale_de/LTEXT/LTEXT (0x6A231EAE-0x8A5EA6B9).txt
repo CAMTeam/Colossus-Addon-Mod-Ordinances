@@ -1,0 +1,19 @@
+Von der Stadt verhängte Ausgangssperre für Jugendliche.  Eine extreme Maßnahme zur Senkung der Kriminalität.
+Monatliche Kosten : 250 § + 0.004 § pro Einwohner  ||  Auswirkung auf Brandgefahr : 1.1 (+ 10%)  ||  Anstieg des Bildungsquotienten : 90 (- 10%)  ||  Auswirkung auf Gesundheitskapazität : 90 (- 10%)  ||  Auswirkung auf Kriminalität : 0.35 (- 65%)  ||  Beliebtheit des Bürgermeisters : -20
+Auswirkungen :
+Einführungskosten :
+1000 §
+Aufhebungskosten :
+150 §
+Monatliche Kosten :
+250 § + 0.004 § pro Einwohner
+Auswirkung auf Brandgefahr :
+1.1 (+ 10%)
+Anstieg des Bildungsquotienten :
+90 (- 10%)
+Auswirkung auf Gesundheitskapazität :
+90 (- 10%)
+Auswirkung auf Kriminalität :
+0.35 (- 65%)
+Beliebtheit des Bürgermeisters :
+-20

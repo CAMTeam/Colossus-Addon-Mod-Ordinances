@@ -1,0 +1,16 @@
+Erklærer din by for atomfri zone.  Der kan ikke bygges atomkraftværker, og eksisterende værker bliver nedlagt.  Miljøforkæmperne elsker det.
+Månedlig udgift : 50 § + 0.001 § pr. indbygger  ||  Virkning på I-Ag-efterspørgsel : 1.05 (+ 5%)  ||  Virkning på I-Ht-efterspørgsel : 0.9 (- 10%)  ||  Borgmesterens popularitet : +5
+Virkninger :
+Indførelsesomkostning :
+0 §
+Ophævelsesomkostning :
+100 §
+Månedlig udgift :
+50 § + 0.001 § pr. indbygger
+Virkning på I-Ag-efterspørgsel :
+1.05 (+ 5%)
+Virkning på I-Ht-efterspørgsel :
+0.9 (- 10%)
+Borgmesterens popularitet :
++5
+Atomkraftværker ikke tilgængelige

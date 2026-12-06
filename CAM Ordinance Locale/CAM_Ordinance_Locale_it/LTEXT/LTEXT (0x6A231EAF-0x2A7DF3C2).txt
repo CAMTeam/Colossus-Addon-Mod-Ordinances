@@ -1,0 +1,18 @@
+Campagna promozionale che aumenta i fondi comunali per biblioteche e scuole.  Migliora l'effetto di queste istituzioni sull'istruzione dei Sim.
+Costo mensile : 150 § + 0.005 § ogni 1 § di fondi per le biblioteche  ||  Aumento del QI scolastico : 115 (+ 15%)  ||  Decadimento del QI scolastico : 200 (+100%)  ||  Effetto sulla capienza scolastica : 115 (+ 15%)  ||  Effetto % sul raggio di copertura scolastica : 115 (+ 15%)
+Effetti :
+Costo di attivazione :
+150 §
+Costo di revoca :
+50 §
+Costo mensile :
+150 § + 0.005 § ogni 1 § di fondi per le biblioteche
+Aumento del QI scolastico :
+115 (+ 15%)
+Decadimento del QI scolastico :
+200 (+100%)
+Effetto sulla capienza scolastica :
+115 (+ 15%)
+Effetto % sul raggio di copertura scolastica :
+115 (+ 15%)
+

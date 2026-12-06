@@ -1,0 +1,16 @@
+Julistaa kaupunkisi ydinvoimattomaksi alueeksi.  Ydinvoimaloita ei voi rakentaa, ja nykyiset voimalat puretaan.  Ympäristöaktivistit rakastavat tätä.
+Kuukausikustannus : 50 § + 0.001 § asukasta kohden  ||  Vaikutus I-Ag-kysyntään : 1.05 (+ 5%)  ||  Vaikutus I-Ht-kysyntään : 0.9 (- 10%)  ||  Pormestarin suosio : +5
+Vaikutukset :
+Käyttöönottokustannus :
+0 §
+Kumoamiskustannus :
+100 §
+Kuukausikustannus :
+50 § + 0.001 § asukasta kohden
+Vaikutus I-Ag-kysyntään :
+1.05 (+ 5%)
+Vaikutus I-Ht-kysyntään :
+0.9 (- 10%)
+Pormestarin suosio :
++5
+Ydinvoimalat eivät ole käytettävissä

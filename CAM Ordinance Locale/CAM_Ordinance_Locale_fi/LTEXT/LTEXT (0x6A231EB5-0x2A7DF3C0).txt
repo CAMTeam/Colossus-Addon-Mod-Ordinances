@@ -1,0 +1,18 @@
+Kaupungin rahoittama ohjelma, joka tuo terveyspalvelut vähävaraisille.  Parantaa vähävaraisimpien simiesi terveyttä.
+Kuukausikustannus : 150 § + 0.005 § per 1 § klinikoiden rahoitusta  ||  Terveysosamäärän nousu : 115 (+ 15%)  ||  Terveysosamäärän lasku : 200 (+100%)  ||  Vaikutus terveydenhuollon kapasiteettiin : 115 (+ 15%)  ||  Vaikutus terveydenhuollon kattavuussäteeseen : 115 (+ 15%)
+Vaikutukset :
+Käyttöönottokustannus :
+150 §
+Kumoamiskustannus :
+50 §
+Kuukausikustannus :
+150 § + 0.005 § per 1 § klinikoiden rahoitusta
+Terveysosamäärän nousu :
+115 (+ 15%)
+Terveysosamäärän lasku :
+200 (+100%)
+Vaikutus terveydenhuollon kapasiteettiin :
+115 (+ 15%)
+Vaikutus terveydenhuollon kattavuussäteeseen :
+115 (+ 15%)
+

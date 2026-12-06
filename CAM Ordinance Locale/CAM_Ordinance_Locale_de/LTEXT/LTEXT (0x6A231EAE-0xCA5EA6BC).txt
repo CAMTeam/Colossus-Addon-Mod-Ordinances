@@ -1,0 +1,19 @@
+Von der Stadt finanziertes Programm zum Stromsparen.  Senkt den Stromverbrauch in der ganzen Stadt.
+Monatliche Kosten : 0 § + 0.005 § pro Einwohner  ||  Senkung des Stromverbrauchs : 0.75 (- 25%)  ||  Auswirkung auf I-D-Nachfrage : 0.98 (- 2%)  ||  Auswirkung auf I-M-Nachfrage : 0.98 (- 2%)  ||  Auswirkung auf I-Ht-Nachfrage : 1.02 (+ 2%)  ||  Beliebtheit des Bürgermeisters : -2
+Auswirkungen :
+Einführungskosten :
+1000 §
+Aufhebungskosten :
+150 §
+Monatliche Kosten :
+0 § + 0.005 § pro Einwohner
+Senkung des Stromverbrauchs :
+0.75 (- 25%)
+Auswirkung auf I-D-Nachfrage :
+0.98 (- 2%)
+Auswirkung auf I-M-Nachfrage :
+0.98 (- 2%)
+Auswirkung auf I-Ht-Nachfrage :
+1.02 (+ 2%)
+Beliebtheit des Bürgermeisters :
+-2

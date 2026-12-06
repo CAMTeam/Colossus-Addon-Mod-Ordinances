@@ -1,0 +1,13 @@
+Programme municipal encourageant le recyclage des vieux pneus.  Réduit la pollution et leur usage disgracieux comme balançoires ou jouets à mâcher pour chiens.
+Coût mensuel : 20 § + 0.001 § par habitant  ||  Effet sur les déchets : 0.95 (- 5%)  ||  Pollution de l'eau : 0.95 (- 5%)
+Effets :
+Coût d'adoption :
+250 §
+Coût d'abrogation :
+100 §
+Coût mensuel :
+20 § + 0.001 § par habitant
+Effet sur les déchets :
+0.95 (- 5%)
+Pollution de l'eau :
+0.95 (- 5%) 

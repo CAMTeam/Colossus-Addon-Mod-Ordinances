@@ -1,0 +1,15 @@
+Kampanj för att öka turismen.  Handeln uppskattar investeringen.
+Månadskostnad : 250 § + 0.01 § per 1 § anslag till landmärken  ||  Effekt på Cs§-efterfrågan : 1.05 (+ 5%)  ||  Effekt på Cs§§-efterfrågan : 1.05 (+ 5%)  ||  Effekt på Cs§§§-efterfrågan : 1.05 (+ 5%)
+Effekter :
+Införandekostnad :
+200 §
+Upphävandekostnad :
+50 §
+Månadskostnad :
+250 § + 0.01 § per 1 § anslag till landmärken
+Effekt på Cs§-efterfrågan :
+1.05 (+ 5%)
+Effekt på Cs§§-efterfrågan :
+1.05 (+ 5%)
+Effekt på Cs§§§-efterfrågan :
+1.05 (+ 5%)

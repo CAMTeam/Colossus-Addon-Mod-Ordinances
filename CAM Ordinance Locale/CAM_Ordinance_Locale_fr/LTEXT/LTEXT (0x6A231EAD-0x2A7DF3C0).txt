@@ -1,0 +1,18 @@
+Programme financé par la ville pour offrir des soins aux plus démunis.  Améliore la santé de vos Sims les plus démunis.
+Coût mensuel : 150 § + 0.005 § par tranche de 1 § de budget pour les dispensaires  ||  Hausse du quotient de santé : 115 (+ 15%)  ||  Baisse du quotient de santé : 200 (+100%)  ||  Effet sur la capacité des soins : 115 (+ 15%)  ||  Effet sur le rayon de couverture des soins : 115 (+ 15%)
+Effets :
+Coût d'adoption :
+150 §
+Coût d'abrogation :
+50 §
+Coût mensuel :
+150 § + 0.005 § par tranche de 1 § de budget pour les dispensaires
+Hausse du quotient de santé :
+115 (+ 15%)
+Baisse du quotient de santé :
+200 (+100%)
+Effet sur la capacité des soins :
+115 (+ 15%)
+Effet sur le rayon de couverture des soins :
+115 (+ 15%)
+

@@ -1,0 +1,19 @@
+Stadsfinansierade pendlarbussar som främjar kollektivtrafiken.  Hjälper till att minska trängseln från pendlingen.
+Månadskostnad : 50 § + 0.005 § per invånare  ||  Effekt på luftföroreningar : 0.98 (- 2%)  ||  Effekt på trafikavgaser : 0.9 (- 10%)  ||  R§-färdsättsval : +15 för kollektivtrafik / -15 för snabbaste vägen  ||  R§§-färdsättsval : +25 för kollektivtrafik / -25 för snabbaste vägen  ||  R§§§-färdsättsval : +15 för kollektivtrafik / -15 för snabbaste vägen
+Effekter :
+Införandekostnad :
+800 §
+Upphävandekostnad :
+100 §
+Månadskostnad :
+50 § + 0.005 § per invånare
+Effekt på luftföroreningar :
+0.98 (- 2%)
+Effekt på trafikavgaser :
+0.9 (- 10%)
+R§-färdsättsval :
++15 för kollektivtrafik / -15 för snabbaste vägen
+R§§-färdsättsval :
++25 för kollektivtrafik / -25 för snabbaste vägen
+R§§§-färdsättsval :
++15 för kollektivtrafik / -15 för snabbaste vägen

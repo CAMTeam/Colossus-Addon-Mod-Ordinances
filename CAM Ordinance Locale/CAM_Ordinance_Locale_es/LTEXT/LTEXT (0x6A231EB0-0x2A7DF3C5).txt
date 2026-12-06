@@ -1,0 +1,21 @@
+Programa financiado por el ayuntamiento para fomentar el ahorro de agua.  Reduce el consumo de agua en toda la ciudad y, por tanto, la carga de la red de agua.
+Coste mensual : 50 § + 0.005 § por habitante  ||  Reducción del consumo de agua : 0.75 (- 25%)  ||  Efecto en la demanda I-Ag : 0.95 (- 5%)  ||  Efecto en la demanda I-D : 0.98 (- 2%)  ||  Efecto en la demanda I-M : 0.98 (- 2%)  ||  Efecto en la demanda I-Ht : 1.02 (+ 2%)  ||  Popularidad del alcalde : -2
+Efectos :
+Coste de aprobación :
+1000 §
+Coste de derogación :
+150 §
+Coste mensual :
+50 § + 0.005 § por habitante
+Reducción del consumo de agua :
+0.75 (- 25%)
+Efecto en la demanda I-Ag :
+0.95 (- 5%)
+Efecto en la demanda I-D :
+0.98 (- 2%)
+Efecto en la demanda I-M :
+0.98 (- 2%)
+Efecto en la demanda I-Ht :
+1.02 (+ 2%)
+Popularidad del alcalde :
+-2

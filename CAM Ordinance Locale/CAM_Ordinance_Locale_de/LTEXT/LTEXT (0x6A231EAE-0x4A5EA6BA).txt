@@ -1,0 +1,14 @@
+Von der Stadt finanzierte Förderung der Mülltrennung für eine effizientere Entsorgung. Verringert die Müllmenge, die auf Deponien oder in Müllverbrennungskraftwerke gelangt. Für diese Verordnung ist ein städtisches Recyclingzentrum erforderlich.
+Monatliche Kosten : 150 § + 0.003 § je 1 § Mittel für Recycling  ||  Wasserverschmutzung : 0.9 (- 10%)  ||  Auswirkung auf Müll : 0.85 (- 15%)  ||  Recyclingzentrum erforderlich
+Auswirkungen :
+Einführungskosten :
+150 §
+Aufhebungskosten :
+50 §
+Monatliche Kosten :
+150 § + 0.003 § je 1 § Mittel für Recycling
+Wasserverschmutzung :
+0.9 (- 10%)
+Auswirkung auf Müll :
+0.85 (- 15%)
+Recyclingzentrum erforderlich

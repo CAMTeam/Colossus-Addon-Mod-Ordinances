@@ -1,0 +1,19 @@
+Door de stad gefinancierde campagne die Sims aanspoort om samen naar het werk te rijden.  Kan files door woon-werkverkeer helpen verminderen.
+Maandelijkse kosten : 50 § + 0.005 § per inwoner  ||  Effect op luchtvervuiling : 0.98 (- 2%)  ||  Effect op verkeersuitstoot : 0.9 (- 10%)  ||  R§-vervoerskeuze : +15 voor openbaar vervoer / -15 voor auto's  ||  R§§-vervoerskeuze : +15 voor openbaar vervoer / -15 voor auto's  ||  R§§§-vervoerskeuze : +25 voor openbaar vervoer / -25 voor auto's
+Effecten :
+Invoeringskosten :
+800 §
+Intrekkingskosten :
+100 §
+Maandelijkse kosten :
+50 § + 0.005 § per inwoner
+Effect op luchtvervuiling :
+0.98 (- 2%)
+Effect op verkeersuitstoot :
+0.9 (- 10%)
+R§-vervoerskeuze :
++15 voor openbaar vervoer / -15 voor auto's
+R§§-vervoerskeuze :
++15 voor openbaar vervoer / -15 voor auto's
+R§§§-vervoerskeuze :
++25 voor openbaar vervoer / -25 voor auto's

@@ -1,0 +1,12 @@
+Finansowany przez miasto program szkolenia i wspierania mieszkańców działających na rzecz zapobiegania przestępczości.  Zwiększa skuteczność walki z przestępczością w mieście.
+Koszt miesięczny : 100 § + 0.001 § na mieszkańca  ||  Wpływ na przestępczość : 0.80 (- 20%)  ||  Wymaga posterunku policji
+Efekty :
+Koszt wprowadzenia :
+150 §
+Koszt uchylenia :
+0 §
+Koszt miesięczny :
+100 § + 0.001 § na mieszkańca
+Wpływ na przestępczość :
+0.80 (- 20%)
+Wymaga posterunku policji

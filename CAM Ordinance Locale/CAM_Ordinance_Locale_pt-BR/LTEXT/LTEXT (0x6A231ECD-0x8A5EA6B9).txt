@@ -1,0 +1,19 @@
+Toque de recolher para jovens imposto pela prefeitura.  Uma medida extrema para reduzir a criminalidade na cidade.
+Custo mensal : 250 § + 0.004 § por habitante  ||  Efeito na inflamabilidade : 1.1 (+ 10%)  ||  Aumento do QE escolar : 90 (- 10%)  ||  Efeito na capacidade de saúde : 90 (- 10%)  ||  Efeito na criminalidade : 0.35 (- 65%)  ||  Popularidade do prefeito : -20
+Efeitos :
+Custo de implantação :
+1000 §
+Custo de revogação :
+150 §
+Custo mensal :
+250 § + 0.004 § por habitante
+Efeito na inflamabilidade :
+1.1 (+ 10%)
+Aumento do QE escolar :
+90 (- 10%)
+Efeito na capacidade de saúde :
+90 (- 10%)
+Efeito na criminalidade :
+0.35 (- 65%)
+Popularidade do prefeito :
+-20

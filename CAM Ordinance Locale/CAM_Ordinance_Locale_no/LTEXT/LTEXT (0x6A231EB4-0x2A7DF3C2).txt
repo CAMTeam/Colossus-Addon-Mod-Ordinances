@@ -1,0 +1,18 @@
+Kampanje som øker byens bevilgninger til biblioteker og skoler.  Styrker disse institusjonenes betydning for simmenes utdanning.
+Månedlig kostnad : 150 § + 0.005 § per 1 § bevilget til biblioteker  ||  Økning i utdanningskvotient : 115 (+ 15%)  ||  Fall i utdanningskvotient : 200 (+100%)  ||  Virkning på skolekapasitet : 115 (+ 15%)  ||  Virkning % på skoledekningens radius : 115 (+ 15%)
+Virkninger :
+Innføringskostnad :
+150 §
+Opphevingskostnad :
+50 §
+Månedlig kostnad :
+150 § + 0.005 § per 1 § bevilget til biblioteker
+Økning i utdanningskvotient :
+115 (+ 15%)
+Fall i utdanningskvotient :
+200 (+100%)
+Virkning på skolekapasitet :
+115 (+ 15%)
+Virkning % på skoledekningens radius :
+115 (+ 15%)
+

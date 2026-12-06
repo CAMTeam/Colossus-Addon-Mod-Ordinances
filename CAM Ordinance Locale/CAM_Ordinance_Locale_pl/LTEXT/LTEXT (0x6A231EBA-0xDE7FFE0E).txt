@@ -1,0 +1,19 @@
+Program zwiększający dochody miasta i zniechęcający Simów do jazdy samochodem dzięki parkometrom w różnych dzielnicach.
+Dochód miesięczny : 0 § + 0.015 § na mieszkańca  ||  Wpływ na spaliny z ruchu : 1.05 (+ 5%)  ||  Wybór środka transportu R§ : +5 dla transportu publicznego / -5 dla samochodów  ||  Wybór środka transportu R§§ : +5 dla transportu publicznego / -5 dla samochodów  ||  Wybór środka transportu R§§§ : +5 dla transportu publicznego / -5 dla samochodów  ||  Popularność burmistrza : -10
+Efekty :
+Koszt wprowadzenia :
+150 §
+Koszt uchylenia :
+0 §
+Dochód miesięczny :
+0 § + 0.015 § na mieszkańca
+Wpływ na spaliny z ruchu :
+1.05 (+ 5%)
+Wybór środka transportu R§ :
++5 dla transportu publicznego / -5 dla samochodów
+Wybór środka transportu R§§ :
++5 dla transportu publicznego / -5 dla samochodów
+Wybór środka transportu R§§§ :
++5 dla transportu publicznego / -5 dla samochodów
+Popularność burmistrza :
+-10

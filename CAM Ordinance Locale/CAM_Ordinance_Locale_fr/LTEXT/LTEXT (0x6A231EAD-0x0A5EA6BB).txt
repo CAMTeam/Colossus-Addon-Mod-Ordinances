@@ -1,0 +1,15 @@
+Installation de détecteurs de fumée dans chaque bâtiment, aidée et contrôlée par la ville.  Accroît l'efficacité de vos casernes de pompiers.
+Coût mensuel : 0 § + 0.002 § par habitant  ||  Effet sur l'inflammabilité : 0.5 (- 50%)  ||  Hausse du quotient de santé : 102 (+ 2%)  ||  Effet sur la demande I-M : 1.02 (+ 2%)
+Effets :
+Coût d'adoption :
+150 §
+Coût d'abrogation :
+25 §
+Coût mensuel :
+0 § + 0.002 § par habitant
+Effet sur l'inflammabilité :
+0.5 (- 50%)
+Hausse du quotient de santé :
+102 (+ 2%)
+Effet sur la demande I-M :
+1.02 (+ 2%)

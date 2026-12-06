@@ -1,0 +1,15 @@
+Campagna promozionale per aumentare il turismo.  Le attività commerciali apprezzano l'investimento.
+Costo mensile : 250 § + 0.01 § ogni 1 § di fondi per i monumenti  ||  Effetto sulla domanda Cs§ : 1.05 (+ 5%)  ||  Effetto sulla domanda Cs§§ : 1.05 (+ 5%)  ||  Effetto sulla domanda Cs§§§ : 1.05 (+ 5%)
+Effetti :
+Costo di attivazione :
+200 §
+Costo di revoca :
+50 §
+Costo mensile :
+250 § + 0.01 § ogni 1 § di fondi per i monumenti
+Effetto sulla domanda Cs§ :
+1.05 (+ 5%)
+Effetto sulla domanda Cs§§ :
+1.05 (+ 5%)
+Effetto sulla domanda Cs§§§ :
+1.05 (+ 5%)

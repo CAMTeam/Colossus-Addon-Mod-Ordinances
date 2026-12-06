@@ -1,0 +1,14 @@
+Byfinansiert satsing på kildesortering som gir mer effektiv avfallshåndtering. Reduserer mengden avfall som kjøres til deponier eller forbrenningsanlegg. Denne forskriften krever et kommunalt gjenvinningsanlegg.
+Månedlig kostnad : 150 § + 0.003 § per 1 § bevilget til gjenvinning  ||  Vannforurensning : 0.9 (- 10%)  ||  Virkning på avfall : 0.85 (- 15%)  ||  Krever gjenvinningsstasjon
+Virkninger :
+Innføringskostnad :
+150 §
+Opphevingskostnad :
+50 §
+Månedlig kostnad :
+150 § + 0.003 § per 1 § bevilget til gjenvinning
+Vannforurensning :
+0.9 (- 10%)
+Virkning på avfall :
+0.85 (- 15%)
+Krever gjenvinningsstasjon

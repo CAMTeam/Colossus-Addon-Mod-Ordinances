@@ -1,0 +1,12 @@
+Programma finanziato dal comune per formare e sostenere i cittadini impegnati nella prevenzione del crimine nei quartieri.  Aumenta l'efficacia nella riduzione del crimine.
+Costo mensile : 100 § + 0.001 § per abitante  ||  Effetto sul crimine : 0.80 (- 20%)  ||  Richiede una stazione di polizia
+Effetti :
+Costo di attivazione :
+150 §
+Costo di revoca :
+0 §
+Costo mensile :
+100 § + 0.001 § per abitante
+Effetto sul crimine :
+0.80 (- 20%)
+Richiede una stazione di polizia

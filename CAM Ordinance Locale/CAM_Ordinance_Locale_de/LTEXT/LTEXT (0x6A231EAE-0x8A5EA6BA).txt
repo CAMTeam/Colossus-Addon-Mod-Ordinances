@@ -1,0 +1,13 @@
+Städtisches Programm zur Förderung des Recyclings von Altreifen.  Verringert die Verschmutzung und ihre unschöne Nutzung als Kinderschaukeln oder Kauspielzeug für Hunde.
+Monatliche Kosten : 20 § + 0.001 § pro Einwohner  ||  Auswirkung auf Müll : 0.95 (- 5%)  ||  Wasserverschmutzung : 0.95 (- 5%)
+Auswirkungen :
+Einführungskosten :
+250 §
+Aufhebungskosten :
+100 §
+Monatliche Kosten :
+20 § + 0.001 § pro Einwohner
+Auswirkung auf Müll :
+0.95 (- 5%)
+Wasserverschmutzung :
+0.95 (- 5%) 

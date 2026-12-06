@@ -1,0 +1,15 @@
+Installasjon av røykvarslere i alle bygninger med støtte og tilsyn fra byen.  Øker effektiviteten til brannstasjonene dine.
+Månedlig kostnad : 0 § + 0.002 § per innbygger  ||  Virkning på brannfare : 0.5 (- 50%)  ||  Økning i helsekvotient : 102 (+ 2%)  ||  Virkning på I-M-etterspørsel : 1.02 (+ 2%)
+Virkninger :
+Innføringskostnad :
+150 §
+Opphevingskostnad :
+25 §
+Månedlig kostnad :
+0 § + 0.002 § per innbygger
+Virkning på brannfare :
+0.5 (- 50%)
+Økning i helsekvotient :
+102 (+ 2%)
+Virkning på I-M-etterspørsel :
+1.02 (+ 2%)

@@ -1,0 +1,13 @@
+Miejski program zachęcający do recyklingu starych opon.  Zmniejsza zanieczyszczenie i szpecące używanie ich jako huśtawek dla dzieci lub gryzaków dla psów.
+Koszt miesięczny : 20 § + 0.001 § na mieszkańca  ||  Wpływ na ilość śmieci : 0.95 (- 5%)  ||  Zanieczyszczenie wody : 0.95 (- 5%)
+Efekty :
+Koszt wprowadzenia :
+250 §
+Koszt uchylenia :
+100 §
+Koszt miesięczny :
+20 § + 0.001 § na mieszkańca
+Wpływ na ilość śmieci :
+0.95 (- 5%)
+Zanieczyszczenie wody :
+0.95 (- 5%) 

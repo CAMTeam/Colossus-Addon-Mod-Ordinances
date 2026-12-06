@@ -1,0 +1,13 @@
+Kommunalt program, der fremmer genbrug af gamle dæk.  Mindsker forureningen og den grimme brug af dem som gynger eller tyggelegetøj til hunde.
+Månedlig udgift : 20 § + 0.001 § pr. indbygger  ||  Virkning på affald : 0.95 (- 5%)  ||  Vandforurening : 0.95 (- 5%)
+Virkninger :
+Indførelsesomkostning :
+250 §
+Ophævelsesomkostning :
+100 §
+Månedlig udgift :
+20 § + 0.001 § pr. indbygger
+Virkning på affald :
+0.95 (- 5%)
+Vandforurening :
+0.95 (- 5%) 

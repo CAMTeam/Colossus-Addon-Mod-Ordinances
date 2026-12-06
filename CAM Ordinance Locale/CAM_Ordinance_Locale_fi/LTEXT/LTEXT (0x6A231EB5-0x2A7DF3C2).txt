@@ -1,0 +1,18 @@
+Kampanja, joka lisää kaupungin rahoitusta kirjastoille ja kouluille.  Vahvistaa näiden laitosten vaikutusta simiesi koulutukseen.
+Kuukausikustannus : 150 § + 0.005 § per 1 § kirjastojen rahoitusta  ||  Koulutusosamäärän nousu : 115 (+ 15%)  ||  Koulutusosamäärän lasku : 200 (+100%)  ||  Vaikutus koulujen kapasiteettiin : 115 (+ 15%)  ||  Vaikutus % koulujen kattavuussäteeseen : 115 (+ 15%)
+Vaikutukset :
+Käyttöönottokustannus :
+150 §
+Kumoamiskustannus :
+50 §
+Kuukausikustannus :
+150 § + 0.005 § per 1 § kirjastojen rahoitusta
+Koulutusosamäärän nousu :
+115 (+ 15%)
+Koulutusosamäärän lasku :
+200 (+100%)
+Vaikutus koulujen kapasiteettiin :
+115 (+ 15%)
+Vaikutus % koulujen kattavuussäteeseen :
+115 (+ 15%)
+

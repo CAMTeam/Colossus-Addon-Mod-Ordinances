@@ -1,0 +1,15 @@
+Kaupungin määräämä ohjelma, joka rajoittaa yritysten paperijätettä.  Vähentää jätteen määrää.
+Kuukausikustannus : 20 § + 0.0035 § asukasta kohden  ||  Vaikutus jätteisiin : 0.85 (- 15%)  ||  Vaikutus Co§§-kysyntään : 0.99 (- 1%)  ||  Vaikutus Co§§§-kysyntään : 0.99 (- 1%)
+Vaikutukset :
+Käyttöönottokustannus :
+250 §
+Kumoamiskustannus :
+50 §
+Kuukausikustannus :
+20 § + 0.0035 § asukasta kohden
+Vaikutus jätteisiin :
+0.85 (- 15%)
+Vaikutus Co§§-kysyntään :
+0.99 (- 1%)
+Vaikutus Co§§§-kysyntään :
+0.99 (- 1%)

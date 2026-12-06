@@ -1,0 +1,16 @@
+Verklaart je stad tot kernenergievrije zone.  Er kunnen geen kerncentrales worden gebouwd en bestaande centrales worden ontmanteld.  Milieuactivisten zijn er dol op.
+Maandelijkse kosten : 50 § + 0.001 § per inwoner  ||  Effect op I-Ag-vraag : 1.05 (+ 5%)  ||  Effect op I-Ht-vraag : 0.9 (- 10%)  ||  Populariteit burgemeester : +5
+Effecten :
+Invoeringskosten :
+0 §
+Intrekkingskosten :
+100 §
+Maandelijkse kosten :
+50 § + 0.001 § per inwoner
+Effect op I-Ag-vraag :
+1.05 (+ 5%)
+Effect op I-Ht-vraag :
+0.9 (- 10%)
+Populariteit burgemeester :
++5
+Kerncentrales niet beschikbaar

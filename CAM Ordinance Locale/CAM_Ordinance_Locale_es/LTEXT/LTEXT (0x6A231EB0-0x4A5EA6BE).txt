@@ -1,0 +1,14 @@
+Programa financiado por el ayuntamiento para acercar el deporte a los jóvenes de la ciudad.  Ayuda a reducir la delincuencia y aumenta la eficacia de las escuelas.
+Coste mensual : 100 § + 0.003 § por cada 1 § de fondos para los parques  ||  Efecto en la delincuencia : 0.85 (- 15%)  ||  Aumento del CE escolar : 103 (+ 3%)  ||  Requiere parque
+Efectos :
+Coste de aprobación :
+200 §
+Coste de derogación :
+50 §
+Coste mensual :
+100 § + 0.003 § por cada 1 § de fondos para los parques
+Efecto en la delincuencia :
+0.85 (- 15%)
+Aumento del CE escolar :
+103 (+ 3%)
+Requiere parque

@@ -1,0 +1,19 @@
+Programme financé par la ville pour encourager les économies d'électricité.  Réduit la consommation d'électricité dans toute la ville.
+Coût mensuel : 0 § + 0.005 § par habitant  ||  Réduction de la consommation d'électricité : 0.75 (- 25%)  ||  Effet sur la demande I-D : 0.98 (- 2%)  ||  Effet sur la demande I-M : 0.98 (- 2%)  ||  Effet sur la demande I-Ht : 1.02 (+ 2%)  ||  Popularité du maire : -2
+Effets :
+Coût d'adoption :
+1000 §
+Coût d'abrogation :
+150 §
+Coût mensuel :
+0 § + 0.005 § par habitant
+Réduction de la consommation d'électricité :
+0.75 (- 25%)
+Effet sur la demande I-D :
+0.98 (- 2%)
+Effet sur la demande I-M :
+0.98 (- 2%)
+Effet sur la demande I-Ht :
+1.02 (+ 2%)
+Popularité du maire :
+-2
