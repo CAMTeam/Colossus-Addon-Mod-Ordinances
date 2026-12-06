@@ -1,5 +1,21 @@
 # Changelog
 
+## 4.0.0
+
+The ordinance names and descriptions are now available in every language of SimCity 4. `CAM_Ordinance.dat`, `CAM_Maxis_Ordinance_Overhaul_Mod.dat` and `CAM_Ordinance_Locale_en.dat` are the same as in 3.3.2.
+
+### Added
+
+- **Languages:** one `CAM_Ordinance_Locale_<code>.dat` per language in `a_CAM/CAM Ordinance Locale/`, 35 new files in all. The game shows the text of its own language and falls back to English. Each language uses the Group ID offset of its language ID in the game, so all the files are installed together. See [Languages](README.md#languages).
+  - The 16 other languages of the official editions: French, German, Italian, Spanish, Dutch, Danish, Swedish, Norwegian, Finnish, Japanese, Polish, Simplified Chinese, Traditional Chinese, Thai, Korean and Brazilian Portuguese.
+  - The other language IDs of the game, for fan translations: Hebrew, Russian, European Portuguese, Hindi, Arabic, Bulgarian, Cyrillic (Russian text), Ukrainian, Czech, Greek, Hungarian, Icelandic, Romanian, Latin, Slovak, Albanian, Turkish, Tagalog and Vietnamese.
+  - US and UK English and the regional variants (Swiss, Canadian and Belgian French, Swiss German, Swiss Italian, Belgian Dutch, Mexican Spanish) keep the English text.
+- The Simplified Chinese text is a translation by Frenda and Traditional Chinese is converted from it. The other languages are machine translations with the same numbers as the English text; corrections by native speakers are welcome.
+
+### Fixed
+
+- **Build script:** `tools/build_dat.py` read the `ParentCohort` key of text exemplars as Type, Group, Instance, but the text format lists it as Group, Instance, Type. No exemplar or cohort of the mod uses a parent cohort, so the built files are unchanged.
+
 ## 3.3.2
 
 No change to the mod's files: the `.dat` files are the same as in 3.3.1.
